@@ -71,7 +71,13 @@ The **Timeline** button (top bar of the home screen) shows the elevation of ever
 ## Planning and printing
 
 - **⋮ › Filter by dates**: pick a departure and a return date, the list shows only that period.
-- **⋮ › Selection for export**: tick passes, then PDF — 6 passes per A4 page, polar plot, RX/TX frequencies, passband or CTCSS.
+- **⋮ › Selection for export**: tick passes, then **Save** or **PDF**. A window asks how many passes to put in: **Ticked only**, or the next **1, 2, 3, 5, 10 or 20** passes of each selected satellite (looked for up to two weeks ahead, beyond the 48 h of the list). Tick one pass of each satellite you want, choose the number, **Create the PDF**. The last answer is offered again next time.
+  - The PDF: 6 passes per A4 page, polar plot, RX/TX frequencies, passband or CTCSS.
+
+<p><img src="images/en-35-pdf.webp" width="270" alt="Passes in the PDF"></p>
+
+*How many coming passes for the selected satellites.*
+
 - **Settings › PDF sheets**: one sheet per followed satellite with its next pass and upcoming passes.
 
 ## Tips

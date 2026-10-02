@@ -71,7 +71,13 @@ Le bouton **Timeline** (barre du haut de l'accueil) montre l'élévation de chaq
 ## Préparer et imprimer
 
 - **⋮ › Filtrer par dates** : choisis une date de départ et de retour, la liste ne montre que cette période.
-- **⋮ › Sélection pour export** : coche des passages, puis PDF — 6 passages par page A4, carte polaire, fréquences RX/TX, bande passante ou CTCSS.
+- **⋮ › Sélection pour export** : coche des passages, puis **Enregistrer** ou **PDF**. Une fenêtre demande combien de passages mettre : **Cochés seulement**, ou les **1, 2, 3, 5, 10 ou 20** prochains passages de chaque satellite sélectionné (cherchés jusqu'à deux semaines, au-delà des 48 h de la liste). Coche un passage de chaque satellite voulu, choisis le nombre, **Créer le PDF**. Le dernier choix est reproposé la fois suivante.
+  - Le PDF : 6 passages par page A4, carte polaire, fréquences RX/TX, bande passante ou CTCSS.
+
+<p><img src="images/fr-35-pdf.webp" width="270" alt="Passages dans le PDF"></p>
+
+*Combien de prochains passages pour les satellites sélectionnés.*
+
 - **Paramètres › Fiches PDF** : une fiche par satellite suivi, avec son prochain passage et les passages à venir.
 
 ## Astuces

@@ -54,7 +54,7 @@ Au QRA, saisis tes contacts dans Wavelog en choisissant la radio **SatMe** : sat
 
 ## Fiches PDF et sauvegarde
 
-- **PDF** : coche des passages dans la liste, puis PDF : une fiche imprimable, six passages par page A4, avec carte polaire, fréquences RX/TX, bande passante ou CTCSS.
+- **PDF** : dans **⋮ › Sélection pour export**, coche des passages, puis PDF ; choisis **Cochés seulement** ou les 1 à 20 prochains passages de chaque satellite sélectionné. Une fiche imprimable, six passages par page A4, avec carte polaire, fréquences RX/TX, bande passante ou CTCSS. Voir [Passages et suivi](Passages-et-suivi).
 - **Sauvegarde** : exporte toute la configuration (satellites suivis, QTH, CAT, réglages par satellite, carnet) en un fichier JSON, et réimporte-la sur un autre téléphone.
 
 ## Astuces

@@ -54,7 +54,7 @@ At home, enter your contacts in Wavelog choosing the **SatMe** radio: satellite,
 
 ## PDF sheets and backup
 
-- **PDF**: tick passes on the list, then PDF: a printable sheet, six passes per A4 page, with polar plot, RX/TX frequencies, passband or CTCSS.
+- **PDF**: in **⋮ › Selection for export**, tick passes, then PDF; choose **Ticked only** or the next 1 to 20 passes of each selected satellite. A printable sheet, six passes per A4 page, with polar plot, RX/TX frequencies, passband or CTCSS. See [Passes and tracking](Passes-and-tracking).
 - **Backup**: export the whole configuration (followed satellites, QTH, CAT, per-satellite settings, log) as one JSON file, and import it on another phone.
 
 ## Tips
