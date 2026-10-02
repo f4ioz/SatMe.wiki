@@ -1,0 +1,80 @@
+🇫🇷 [Version française](Passages-et-suivi)
+
+# Passes and tracking
+
+Everything about one pass on one page: where to point, when, on which frequencies, and the next passes of the same satellite. Passes are computed on the phone (SGP4) from the [orbital elements](Orbital-elements).
+
+<p>
+<img src="images/en-02-pass.webp" width="270" alt="Pass page"> <img src="images/en-03-pass-freq.webp" width="270" alt="Frequencies and map"> <img src="images/en-05-pass-doppler.webp" width="270" alt="Next passes">
+</p>
+
+*Live pass · frequencies, offsets and world map · the satellite's next passes*
+
+## Opening a pass
+
+Tap a pass on the home screen. The top bar holds:
+
+| Icon | Action |
+|---|---|
+| 📷 | QRV photo: a picture with the satellite, your grid and callsign on it |
+| ★ | follow / unfollow the satellite |
+| 🔒 | lock the screen against stray touches in the field |
+| ● (red) | start recording the pass — see [Audio recording](Audio-recording) |
+| ⚙ | settings for this page |
+
+Under it: the satellite's status badge and NORAD number, then the pass date and times. The calendar icon adds the pass to the phone's calendar (AOS/LOS, azimuths, max elevation — no permission needed).
+
+## The polar plot and aiming
+
+The polar plot shows the track across your sky, from AOS (●) to LOS (○), and where the satellite is now.
+
+- **TIME**: countdown to AOS before the pass, to LOS during it. **MAX EL**: the highest elevation.
+- **AZ / EL**: live azimuth and elevation of the satellite.
+- The needle is where your phone points. The arrow tells you how far you are: **magenta** = far, **amber** = close, **green** = on target, with the remaining azimuth and elevation (`←151° ↓48°`). A short vibration confirms alignment.
+- **Settings › Aiming**: *Slab* (phone flat, aim along the top edge) or *Back* (viewfinder style), on-screen mode buttons, full-screen aiming.
+
+With a rotator, the plot follows the mast instead — see the Rotator settings.
+
+## Transponder and frequencies
+
+The transponder card names the selected transmitter (from SatNOGS), shows **NORMAL** or **INVERSE**, and how many transmitters the satellite has. Tap it to pick another one (beacon, FM repeater, linear transponder, APRS, SSTV…).
+
+| Field | Meaning |
+|---|---|
+| Passband bar | where you are inside a linear transponder |
+| **RX ↓ / TX ↑** | downlink and uplink, **Doppler-corrected live** |
+| Doppler RX / calibration | the current shift, and your own correction for this satellite |
+| **RX offset / TX shift** | nudge the frequencies by ±10 Hz to ±1 kHz; kept per satellite |
+| **Pass Doppler** | the Doppler curve of the whole pass |
+
+With a rig connected, SatMe tunes it for you — see [Rig control (CAT)](Rig-control-CAT).
+
+## World map and next passes
+
+Further down, a world map shows the **ground track** over one orbit, the **footprint** (where the satellite can be heard) and your QTH. Below it, the **next passes of this satellite**, with LIVE on the current one and 👁 on visual passes.
+
+## Timeline
+
+The **Timeline** button (top bar of the home screen) shows the elevation of every followed satellite over the next **3 h, 6 h, 12 h or 24 h**, one row each, with the peak elevation. Satellites that stay too low are listed at the bottom.
+
+<p><img src="images/en-31-timeline.webp" width="270" alt="Timeline"></p>
+
+*Timeline over 6 hours*
+
+## Notifications
+
+**Settings › Notifications › Notify passes**: an alert 5, 10 or 15 minutes before AOS.
+
+- All followed satellites, or **Targeted passes**: tap the 🔔 on the passes you care about, only those ring.
+- Tapping the notification opens the satellite.
+
+## Planning and printing
+
+- **⋮ › Filter by dates**: pick a departure and a return date, the list shows only that period.
+- **⋮ › Selection for export**: tick passes, then PDF — 6 passes per A4 page, polar plot, RX/TX frequencies, passband or CTCSS.
+- **Settings › PDF sheets**: one sheet per followed satellite with its next pass and upcoming passes.
+
+## Tips
+
+- **Settings › Time & elevation › Past passes** keeps finished passes in the list, tagged *past*.
+- The 👁 icon is worth a look at dusk: you can watch the satellite while you work it.

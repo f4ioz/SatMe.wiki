@@ -1,0 +1,122 @@
+🇬🇧 [English version](Rig-control-CAT)
+
+# Pilotage du poste (CAT)
+
+SatMe pilote ton transceiver par l'USB : il envoie les fréquences de réception et d'émission corrigées du Doppler, le mode et la tonalité CTCSS, et règle le poste avant le lever du satellite. Tout se passe sur le téléphone, par un adaptateur USB-OTG.
+
+<p>
+<img src="images/fr-08-cat-rigs.webp" width="270" alt="Liste des postes">
+<img src="images/fr-12-cat-card.webp" width="270" alt="Réglages CAT">
+<img src="images/fr-02-pass.webp" width="270" alt="Page du passage">
+</p>
+
+*À gauche : le choix du poste. Au milieu : liaison et réglages pendant le passage. À droite : la page du passage, RX et TX corrigés du Doppler.*
+
+## Postes pris en charge
+
+| Choix dans **Paramètres › Radio (CAT) › Poste radio** | Ce que fait SatMe | État |
+|---|---|---|
+| **Icom IC-9700** | Mode satellite, MAIN/SUB, Doppler sur les deux VFO, mode et CTCSS | Essayé sur le vrai poste |
+| **Kenwood TH-D72 (FM, full duplex)** | Un câble, deux bandes : l'une reçoit la descente, l'autre émet la montée | Essayé depuis un PC ; pas encore depuis le téléphone en OTG |
+| **Yaesu FT-817 / Icom IC-705 (un poste par côté)** | Un poste reçoit, l'autre émet, chacun sur son câble | Paire de FT-817 essayée ; IC-705 ¹ |
+| Même entrée, réception **Clé SDR** | Un FT-817 ou un IC-705 émet, une clé RTL-SDR reçoit | FT-817 essayé ; IC-705 ¹ |
+
+¹ *Écrit et éprouvé avec un poste simulé, pas encore essayé sur un vrai IC-705.*
+
+## Brancher
+
+1. Branche le câble USB du poste sur un **adaptateur USB-OTG** (deux postes : un petit hub USB sur l'adaptateur).
+2. Dans **Paramètres › Radio (CAT)**, choisis le **Poste radio**.
+3. Active **Activer le pilotage CAT**. Android demande l'autorisation USB : accepte.
+4. **Connecter**, puis **Tester liaison** : SatMe relit la fréquence du poste.
+5. Ouvre un satellite : le poste suit le Doppler tout seul.
+
+## Icom IC-9700
+
+- **Adresse CI-V (hex)** : `A2` par défaut.
+- **Débit USB** : le *CI-V USB Baud Rate* du poste (19200 à 115200).
+- **Chercher le bon port** : l'IC-9700 présente deux ports USB ; SatMe essaie celui choisi puis son voisin, et retient celui qui répond.
+- SatMe pose le mode satellite, les modes des deux jambes et la tonalité CTCSS quand il arme un transpondeur.
+
+## FT-817 ou IC-705 de chaque côté
+
+<p>
+<img src="images/fr-09-cat-sides.webp" width="270" alt="Réception et émission">
+<img src="images/fr-10-cat-pair-card.webp" width="270" alt="Réglages de la paire">
+</p>
+
+*On choisit ce qui reçoit et ce qui émet ; la carte en dessous donne la liaison de chaque poste.*
+
+Sous **Yaesu FT-817 / Icom IC-705 (un poste par côté)** :
+
+- **Réception (descente)** : FT-817, IC-705 ou **Clé SDR**.
+- **Émission (montée)** : FT-817 ou IC-705.
+
+Cela couvre deux FT-817, deux IC-705, les deux mélanges, ou un poste en émission pendant que la clé reçoit.
+
+| Poste | Liaison | Débit |
+|---|---|---|
+| FT-817 | 8N2 | menu n°14 (4800 / 9600 / 38400), le même sur les deux postes |
+| IC-705 | CI-V 8N1, adresse `A4` | son *CI-V USB Baud Rate* ; sur « Auto », n'importe lequel convient |
+
+Sur l'IC-705 : **Set › Connectors › CI-V › CI-V USB Port** = « Link to [REMOTE] » ou « Unlink », adresse **A4**, vitesse USB **Auto**.
+
+**Préparer les postes** fait tout dans l'ordre : liste les adaptateurs, demande les autorisations, reconnaît quel poste reçoit et lequel émet, puis connecte.
+
+- Une paire mixte se reconnaît au protocole : le câble qui répond en CI-V est l'IC-705.
+- Deux postes de même marque se reconnaissent à leur bande : celui réglé près de la descente reçoit.
+- L'attribution est mémorisée par le numéro de série du câble quand il en a un.
+
+Avec la **Clé SDR** en réception, la cascade choisit le point d'écoute et le poste d'émission le suit (à l'envers sur un transpondeur inverseur). Voir [Extensions](Extensions-fr).
+
+## Kenwood TH-D72
+
+<p>
+<img src="images/fr-11-cat-thd72.webp" width="270" alt="Pupitre du TH-D72">
+</p>
+
+*La bande d'émission, puis les deux bandes une fois connecté.*
+
+- Un seul câble USB, les deux bandes : l'une reçoit, l'autre émet, Doppler compris.
+- Sur le poste : les deux bandes affichées, le **full duplex** activé (menu), FM.
+- Les fréquences suivent le pas de la bande : le TH-D72 refuse tout ce qui n'est pas sur sa grille de 5 kHz, le Doppler avance donc par pas de 5 kHz — suffisant pour les satellites FM.
+- **Bande d'émission (montée)** : « émission A, réception B » ou l'inverse.
+- Une fois connecté, le pupitre montre chaque bande : un pas de plus ou de moins, une fréquence tapée, la puissance (5 W, 0,5 W, 50 mW).
+- Le même câble sert aussi au KISS APRS ([Guide APRS](Guide-APRS)), mais pas les deux à la fois.
+
+## Pendant le passage
+
+| Réglage | Effet |
+|---|---|
+| **Envoyer même sous l'horizon** | Le poste est réglé avant l'AOS : il est prêt dès le lever du satellite. Désactivé, le CAT attend que le satellite soit levé. |
+| **Doppler en réception** | Passé le délai depuis ton dernier tour de molette, le téléphone accorde aussi la réception pour tenir la fréquence choisie. |
+| **Reprise de la molette** | Silence exigé après ton dernier geste avant que SatMe reprenne le VFO de réception. |
+| **Émission recalée immédiatement** | La montée suit la molette de réception sans attendre. |
+| **Molette TX = décalage** | Duplex à deux postes : tourner le VFO d'émission revient à appuyer sur les boutons de décalage. |
+| **Tonalité CTCSS (FM)** · **Auto depuis le nom du transpondeur** | Détecte « CTCSS 67.0 » dans le nom du transpondeur et applique la tonalité ; ou une tonalité choisie à la main. |
+
+Modes : les transpondeurs FM et les modes numériques entendus en FM (APRS en AFSK, packet, SSTV…) mettent le poste en FM ; un transpondeur linéaire passe en USB à la descente et en LSB à la montée s'il est inverseur, ou en CW.
+
+Sur la page du passage, **Offset RX** et **Shift TX** affinent chaque jambe ; le bouton de pause du Doppler (« DOPPLER EN PAUSE ») gèle toute écriture vers le poste, le suivi continue.
+
+## Banc d'essai
+
+<p>
+<img src="images/fr-13-cat-bench.webp" width="270" alt="Banc d'essai">
+</p>
+
+*La séquence de début de passage rejouée contre un poste simulé.*
+
+Replié en bas des réglages CAT :
+
+- **Poste simulé** : le poste choisi, en mémoire. Tout l'enchaînement tourne, rien n'est émis.
+- **Journal des trames** : les 200 dernières trames, traduites en clair.
+- **Lancer le banc** : rejoue la séquence de début de passage. Un poste simulé refuse ce que le vrai refuse : une séquence saine ne produit aucun refus.
+
+## Astuces
+
+- Rien ne se passe ? Vérifie que l'OTG est activé, que l'autorisation USB a été donnée, et utilise **Tester liaison**.
+- Fréquences inversées sur une station à deux postes ? Relance **Préparer les postes**, chaque poste sur sa bande.
+- Si le journal des trames montre des refus, envoie-les à F4IOZ : ils disent exactement ce qui n'a pas marché.
+
+Voir aussi : [Passages et suivi](Passages-et-suivi) · [QO-100](QO-100-fr) · [Guide APRS](Guide-APRS)

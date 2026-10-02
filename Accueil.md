@@ -1,0 +1,44 @@
+🇬🇧 [English version](Home)
+
+<p align="center"><img src="images/icon.png" width="96" alt="SatMe"></p>
+
+# Documentation de SatMe
+
+SatMe est une application Android pour les radioamateurs qui trafiquent par satellite : prédiction des passages, pointage de l'antenne, pilotage du poste avec correction Doppler, enregistrement, SSTV, APRS et carnet de trafic. Tout se calcule sur le téléphone, sans compte et sans publicité. Logiciel libre (GPL), fait par F4IOZ.
+
+<p align="center">
+<img src="images/fr-01-passes.webp" width="200" alt="Passages">
+<img src="images/fr-02-pass.webp" width="200" alt="Page d'un passage">
+<img src="images/fr-17-sstv-auto.webp" width="200" alt="SSTV ISS automatique">
+<img src="images/fr-19-aprs-map.webp" width="200" alt="Carte APRS">
+</p>
+
+## Pour commencer
+
+1. [Installer SatMe](Installer-SatMe) — Google Play, autorisations, premier lancement
+2. [Premiers pas](Premiers-pas) — ta station, les sources orbitales, les satellites suivis
+
+## Utiliser SatMe
+
+| | |
+|---|---|
+| 🛰 [Passages et suivi](Passages-et-suivi) | Prédictions, page d'un passage, boussole, carte du monde, timeline, notifications |
+| 📡 [Éléments orbitaux](Elements-orbitaux) | AMSAT, CelesTrak, SatNOGS, le serveur GP SatMe, noms et statuts AMSAT |
+| 📻 [Pilotage du poste (CAT)](Pilotage-CAT) | IC-9700, TH-D72, FT-817 / IC-705, clé SDR, Doppler, banc d'essai |
+| 🎙 [Enregistrement audio](Enregistrement-audio) | Micro, Bluetooth, carte son USB du poste, câblage |
+| 🖼 [Images SSTV](Images-SSTV) | Décodage en direct, redécodage, SSTV de l'ISS automatique |
+| 📍 [APRS](Guide-APRS) | ISS et terrestre, postes KISS, FT3D, carte, messages, trophées |
+| 📒 [Carnet de trafic](Carnet-de-trafic) | Contacts, ADIF, Wavelog / Cloudlog, le pupitre du PC |
+| 🗺 [Carrés et skeds](Carres-et-skeds) | Carte Maidenhead, POTA, hams.at, sked mutuel |
+| 🌍 [QO-100](QO-100-fr) | Le transpondeur géostationnaire à bande étroite |
+| 🧩 [Extensions](Extensions-fr) | FT8 / FT4, radiosondes, clé RTL-SDR |
+
+## Référence
+
+- [Serveur GP SatMe](Serveur-GP-SatMe) — le relais d'éléments qu'utilise SatMe, et comment héberger le tien
+- [FAQ et dépannage](FAQ-fr)
+- [Confidentialité](Confidentialite)
+
+Les fonctions marquées **bêta** marchent mais sont encore jeunes ; certains postes sont signalés *pas encore essayés sur le matériel réel*. Les retours sont les bienvenus dans les [issues](https://github.com/f4ioz/SatMe/issues).
+
+73 de F4IOZ

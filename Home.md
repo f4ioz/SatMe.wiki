@@ -1,1 +1,44 @@
-Welcome to the SatMe wiki!
+🇫🇷 [Version française](Accueil)
+
+<p align="center"><img src="images/icon.png" width="96" alt="SatMe"></p>
+
+# SatMe documentation
+
+SatMe is an Android app for radio amateurs working satellites: pass predictions, antenna aiming, Doppler-corrected rig control, recording, SSTV, APRS and logging — computed on the phone, with no account and no ads. Free software (GPL), made by F4IOZ.
+
+<p align="center">
+<img src="images/en-01-passes.webp" width="200" alt="Passes">
+<img src="images/en-02-pass.webp" width="200" alt="Pass page">
+<img src="images/en-17-sstv-auto.webp" width="200" alt="Automatic ISS SSTV">
+<img src="images/en-19-aprs-map.webp" width="200" alt="APRS map">
+</p>
+
+## Start here
+
+1. [Installation](Installation) — Google Play, permissions, first launch
+2. [Getting started](Getting-started) — your station, orbital sources, the satellites you follow
+
+## Using SatMe
+
+| | |
+|---|---|
+| 🛰 [Passes and tracking](Passes-and-tracking) | Predictions, pass page, compass, world map, timeline, notifications |
+| 📡 [Orbital elements](Orbital-elements) | AMSAT, CelesTrak, SatNOGS, the SatMe GP server, AMSAT names and status |
+| 📻 [Rig control (CAT)](Rig-control-CAT) | IC-9700, TH-D72, FT-817 / IC-705, SDR dongle, Doppler, test bench |
+| 🎙 [Audio recording](Audio-recording) | Microphone, Bluetooth, the rig's USB sound card, wiring |
+| 🖼 [SSTV](SSTV) | Live decoding, re-decoding, automatic ISS SSTV |
+| 📍 [APRS](APRS) | ISS and terrestrial, KISS radios, FT3D, map, messages, trophies |
+| 📒 [Logbook](Logbook) | Contacts, ADIF, Wavelog / Cloudlog, the PC desk |
+| 🗺 [Grid squares and skeds](Grid-squares-and-skeds) | Maidenhead map, POTA, hams.at, mutual sked |
+| 🌍 [QO-100](QO-100) | The geostationary narrowband transponder |
+| 🧩 [Extensions](Extensions) | FT8 / FT4, radiosondes, RTL-SDR dongle |
+
+## Reference
+
+- [SatMe GP server](SatMe-GP-server) — the element relay SatMe uses, and how to host your own
+- [FAQ and troubleshooting](FAQ)
+- [Privacy](Privacy)
+
+Features marked **beta** work but are still young; some radios are marked *not yet tried on the real hardware*. Reports are welcome in the [issues](https://github.com/f4ioz/SatMe/issues).
+
+73 de F4IOZ
