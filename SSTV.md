@@ -6,11 +6,11 @@ SatMe decodes SSTV pictures straight from the pass audio: as soon as a recording
 
 <p>
 <img src="images/en-16-sstv.webp" width="270" alt="Live reception">
-<img src="images/en-17-sstv-auto.webp" width="270" alt="Automatic ISS SSTV">
+<img src="images/en-17-sstv-auto.webp" width="270" alt="Automatic SSTV">
 <img src="images/en-18-sstv-gallery.webp" width="270" alt="Received pictures">
 </p>
 
-*Live reception · automatic ISS SSTV · received pictures.*
+*Live reception · automatic SSTV · received pictures.*
 
 ## Modes
 
@@ -28,23 +28,25 @@ Options:
 - **Auto (VIS)**: the mode is read from the header. Picking a mode by hand means no header is expected any more; **Lock now** locks the frame onto the next sync pulse.
 - **Continuous decoding**: starts a picture on its sync pulses, even without a header.
 
-## Automatic ISS SSTV
+## Automatic SSTV
 
-One switch, and SatMe takes care of the ISS SSTV events for you.
+One switch, and SatMe takes care of an SSTV event for you — on the ISS, or on any of your favourite satellites (RS40, a cubesat sending pictures…).
 
 1. Choose the **Audio source** first (it is fixed when you tick; untick and tick again to change it).
-2. Under **Stop after the pass of**, pick the last ISS pass to record (time and maximum elevation).
-3. Tick **Automatic ISS SSTV**.
+2. **Satellite (among favourites)**: the ISS comes first; add a satellite to your favourites to see it here.
+3. **Transmitter**: those marked SSTV come first, with 🖼. When none is marked SSTV (often the case for an occasional event), pick the one of the announced downlink.
+4. Under **Stop after the pass of**, pick the last pass to record (time and maximum elevation).
+5. Tick **Automatic SSTV**.
 
 Then SatMe:
 
-- selects the ISS and its SSTV transmitter, keeping the one you were using;
+- selects that satellite and transmitter, keeping the one you were using;
 - turns recording and SSTV decoding on;
 - starts recording **10 s before AOS** and stops **5 s after LOS**, pass after pass, until the chosen pass;
 - keeps a notification between passes ("Next pass … · n to record") — that is what lets it record with the screen off;
-- gives the ISS its previous transmitter back when you untick, or after the last pass.
+- gives the satellite its previous transmitter back when you untick, or after the last pass.
 
-There is no need to tap **Listen and decode**. Picking another satellite while it is armed brings up a warning: keep it on, or stop it. If CAT drives the rig, the rig then follows the satellite you picked, not the ISS.
+There is no need to tap **Listen and decode**. Picking another satellite while it is armed brings up a warning: keep it on, or stop it. If CAT drives the rig, the rig then follows the satellite you picked, not the one armed for SSTV.
 
 Tapping stop during an automatic pass ends that pass only; the next ones stay planned.
 

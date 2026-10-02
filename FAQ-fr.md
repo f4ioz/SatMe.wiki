@@ -37,7 +37,7 @@ L'onglet Messages montre les conversations avec les stations (messages reçus et
 **Le bouton d'émission reste gris.**
 Il faut un indicatif (**Paramètres › Station / QTH**) et, avec un poste KISS, une fréquence connue ou confirmée. Le FT3D ne peut pas émettre depuis SatMe.
 
-## SSTV de l'ISS automatique
+## SSTV automatique
 
 **Est-ce que ça marche écran éteint ?**
 Oui. Une fois la case cochée (appli ouverte), l'enregistreur reste actif avec une notification entre les passages et lance seul chaque enregistrement, 10 s avant le lever, jusqu'à 5 s après le coucher. Si Android ferme complètement l'appli entre deux passages, les enregistrements prévus sont perdus : garde la notification. Voir [Images SSTV](Images-SSTV).

@@ -6,11 +6,11 @@ SatMe décode les images SSTV directement dans le son du passage : dès qu'un en
 
 <p>
 <img src="images/fr-16-sstv.webp" width="270" alt="Réception en direct">
-<img src="images/fr-17-sstv-auto.webp" width="270" alt="SSTV ISS automatique">
+<img src="images/fr-17-sstv-auto.webp" width="270" alt="SSTV automatique">
 <img src="images/fr-18-sstv-gallery.webp" width="270" alt="Images reçues">
 </p>
 
-*Réception en direct · SSTV ISS automatique · images reçues.*
+*Réception en direct · SSTV automatique · images reçues.*
 
 ## Modes
 
@@ -28,23 +28,25 @@ Options :
 - **Auto (VIS)** : le mode est lu dans l'en-tête. Un mode imposé à la main n'attend plus d'en-tête ; **Caler maintenant** accroche la trame sur la prochaine impulsion de synchro.
 - **Décodage continu** : démarre une image sur ses tops de synchronisation, même sans en-tête.
 
-## SSTV ISS automatique
+## SSTV automatique
 
-Une case, et SatMe s'occupe des événements SSTV de l'ISS à ta place.
+Une case, et SatMe s'occupe d'un événement SSTV à ta place — sur l'ISS, ou sur l'un de tes satellites favoris (RS40, un cubesat qui envoie des images…).
 
 1. Choisis d'abord la **Source du son** (elle est fixée au moment où tu coches ; décoche et recoche pour la changer).
-2. Sous **S'arrêter après le passage de**, choisis le dernier passage de l'ISS à enregistrer (heure et élévation maximale).
-3. Coche **SSTV ISS automatique**.
+2. **Satellite (parmi les favoris)** : l'ISS vient en tête ; ajoute un satellite à tes favoris pour le voir ici.
+3. **Transpondeur** : ceux marqués SSTV viennent en tête, avec 🖼. Si aucun n'est marqué SSTV (souvent le cas pour un événement ponctuel), choisis celui de la descente annoncée.
+4. Sous **S'arrêter après le passage de**, choisis le dernier passage à enregistrer (heure et élévation maximale).
+5. Coche **SSTV automatique**.
 
 Ensuite SatMe :
 
-- choisit l'ISS et son transpondeur SSTV, en gardant celui que tu utilisais ;
+- choisit ce satellite et ce transpondeur, en gardant celui que tu utilisais ;
 - active l'enregistrement et le décodage SSTV ;
 - démarre l'enregistrement **10 s avant le lever** et l'arrête **5 s après le coucher**, passage après passage, jusqu'au passage choisi ;
 - garde une notification entre les passages (« Prochain passage … · n à enregistrer ») — c'est elle qui permet d'enregistrer écran éteint ;
-- rend à l'ISS son transpondeur d'avant quand tu décoches, ou après le dernier passage.
+- rend au satellite son transpondeur d'avant quand tu décoches, ou après le dernier passage.
 
-Pas besoin de toucher **Écouter et décoder**. Choisir un autre satellite pendant l'automatisme affiche un avertissement : le garder, ou l'arrêter. Si le CAT pilote le poste, le poste suit alors le satellite choisi, plus l'ISS.
+Pas besoin de toucher **Écouter et décoder**. Choisir un autre satellite pendant l'automatisme affiche un avertissement : le garder, ou l'arrêter. Si le CAT pilote le poste, le poste suit alors le satellite ouvert, plus celui armé pour la SSTV.
 
 Arrêter pendant un passage automatique ne termine que ce passage ; les suivants restent prévus.
 

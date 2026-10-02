@@ -9,7 +9,7 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 <p align="center">
 <img src="images/en-01-passes.webp" width="200" alt="Passes">
 <img src="images/en-02-pass.webp" width="200" alt="Pass page">
-<img src="images/en-17-sstv-auto.webp" width="200" alt="Automatic ISS SSTV">
+<img src="images/en-17-sstv-auto.webp" width="200" alt="Automatic SSTV">
 <img src="images/en-19-aprs-map.webp" width="200" alt="APRS map">
 </p>
 
@@ -26,7 +26,7 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 | 📡 [Orbital elements](Orbital-elements) | AMSAT, CelesTrak, SatNOGS, the SatMe GP server, AMSAT names and status |
 | 📻 [Rig control (CAT)](Rig-control-CAT) | IC-9700, TH-D72, FT-817 / IC-705, SDR dongle, Doppler, test bench |
 | 🎙 [Audio recording](Audio-recording) | Microphone, Bluetooth, the rig's USB sound card, wiring |
-| 🖼 [SSTV](SSTV) | Live decoding, re-decoding, automatic ISS SSTV |
+| 🖼 [SSTV](SSTV) | Live decoding, re-decoding, automatic SSTV (ISS or a favourite) |
 | 📍 [APRS](APRS) | ISS and terrestrial, KISS radios, FT3D, map, messages, trophies |
 | 📒 [Logbook](Logbook) | Contacts, ADIF, Wavelog / Cloudlog, the PC desk |
 | 🗺 [Grid squares and skeds](Grid-squares-and-skeds) | Maidenhead map, POTA, hams.at, mutual sked |

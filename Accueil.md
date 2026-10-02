@@ -9,7 +9,7 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 <p align="center">
 <img src="images/fr-01-passes.webp" width="200" alt="Passages">
 <img src="images/fr-02-pass.webp" width="200" alt="Page d'un passage">
-<img src="images/fr-17-sstv-auto.webp" width="200" alt="SSTV ISS automatique">
+<img src="images/fr-17-sstv-auto.webp" width="200" alt="SSTV automatique">
 <img src="images/fr-19-aprs-map.webp" width="200" alt="Carte APRS">
 </p>
 
@@ -26,7 +26,7 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 | 📡 [Éléments orbitaux](Elements-orbitaux) | AMSAT, CelesTrak, SatNOGS, le serveur GP SatMe, noms et statuts AMSAT |
 | 📻 [Pilotage du poste (CAT)](Pilotage-CAT) | IC-9700, TH-D72, FT-817 / IC-705, clé SDR, Doppler, banc d'essai |
 | 🎙 [Enregistrement audio](Enregistrement-audio) | Micro, Bluetooth, carte son USB du poste, câblage |
-| 🖼 [Images SSTV](Images-SSTV) | Décodage en direct, redécodage, SSTV de l'ISS automatique |
+| 🖼 [Images SSTV](Images-SSTV) | Décodage en direct, redécodage, SSTV automatique (ISS ou un favori) |
 | 📍 [APRS](Guide-APRS) | ISS et terrestre, postes KISS, FT3D, carte, messages, trophées |
 | 📒 [Carnet de trafic](Carnet-de-trafic) | Contacts, ADIF, Wavelog / Cloudlog, le pupitre du PC |
 | 🗺 [Carrés et skeds](Carres-et-skeds) | Carte Maidenhead, POTA, hams.at, sked mutuel |

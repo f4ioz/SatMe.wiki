@@ -37,7 +37,7 @@ The Messages tab shows conversations with stations (messages to and from you). E
 **The Transmit button stays grey.**
 A callsign must be set (**Settings › Station / QTH**), and with a KISS radio its frequency must be known or confirmed. The FT3D cannot transmit from SatMe.
 
-## Automatic ISS SSTV
+## Automatic SSTV
 
 **Does it work with the screen off?**
 Yes. Once ticked (with the app open), the recorder stays active with a notification between passes and starts each recording by itself, 10 s before AOS, until 5 s after LOS. If Android closes the app completely between passes, the planned recordings are lost: keep the notification. See [SSTV](SSTV).
