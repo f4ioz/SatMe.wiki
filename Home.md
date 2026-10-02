@@ -35,6 +35,7 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 
 ## Reference
 
+- [What's new, version by version](Release-notes) — current version: **20.75**
 - [SatMe GP server](SatMe-GP-server) — the element relay SatMe uses, and how to host your own
 - [FAQ and troubleshooting](FAQ)
 - [Privacy](Privacy)

@@ -15,6 +15,7 @@
 - [QO-100](QO-100)
 - [Extensions](Extensions)
 - [SatMe GP server](SatMe-GP-server)
+- [What's new](Release-notes)
 - [FAQ](FAQ)
 - [Privacy](Privacy)
 
@@ -33,5 +34,6 @@
 - [QO-100](QO-100-fr)
 - [Extensions](Extensions-fr)
 - [Serveur GP SatMe](Serveur-GP-SatMe)
+- [Nouveautés](Nouveautes)
 - [FAQ](FAQ-fr)
 - [Confidentialité](Confidentialite)
