@@ -27,6 +27,7 @@ Options:
 
 - **Auto (VIS)**: the mode is read from the header. Picking a mode by hand means no header is expected any more; **Lock now** locks the frame onto the next sync pulse.
 - **Continuous decoding**: starts a picture on its sync pulses, even without a header.
+- **Clean the pictures** (on by default): a line, or two, lost in a fade and the dashes a burst of noise leaves are mended from the lines around them. Only what clearly breaks from its neighbours is touched: a clean picture comes out unchanged. For the raw picture, untick and decode the sound again.
 
 ## Automatic SSTV
 
@@ -54,9 +55,38 @@ Tapping stop during an automatic pass ends that pass only; the next ones stay pl
 
 **Pick a recording** runs an MP3 back through the decoder — even one made before SSTV support existed. **Import a file…** adds a WAV or MP3 from elsewhere, for instance the recording on the rig's SD card (IC-9700…) read with a USB card reader; its pictures are labelled IMPORT.
 
+A picture decoded again keeps **when and where it was received**, not the day and place it is decoded: the time comes from the recording's name (its spoken header taken off), the locator from the recording itself — or, for older recordings, from the same picture received live during that pass. The gallery shows both: "03/10 17:02 · decoded again on 03/10 18:11". Decoding the same picture a second time adds a new one (`_r2`), it does not replace the first — handy to compare with and without cleaning.
+
 ## Received pictures
 
-All pictures, newest first, filtered by satellite. Each one can be shared, saved to the gallery or deleted. When an export folder is set for recordings, the PNGs are copied there too.
+All pictures, newest first, filtered by satellite. Each one can be **shared** or **saved** — with a caption below it (satellite, mode, time received, locator, callsign, SatMe logo) or as received — or deleted. When an export folder is set for recordings, the PNGs are copied there too. A ♪ marks the pictures that kept their sound.
+
+<p><img src="images/en-38-sstv-sound.webp" width="270" alt="A picture with its sound"></p>
+
+*Tap a picture: its own sound, and its video.*
+
+Tap a picture to see it. Each picture received from 20.76 on keeps **its own sound** — from its header to its last line, not the whole pass:
+
+- **Listen** to it again;
+- **Decode again** that sound alone (with the cleaning on or off);
+- **Share** or **save** the sound (WAV);
+- **Light video** or **HD video**: the picture drawn line by line in step with its sound, as it was received, with the caption and the SatMe logo. The light one (about 2 MB for a Robot 36) goes by message; the HD one is sharper and about six times heavier. Once made: **Share** or **Save**.
+
+## SSTV sheet
+
+**▦ Sheet**, above the gallery: the pictures of a series on one page, as the diplomas of an ARISS event are made.
+
+<p><img src="images/en-39-sheet.webp" width="270" alt="SSTV sheet"></p>
+
+*A sheet on a SatMe background, twelve boxes.*
+
+1. **Import a template**: the empty picture of the series (the ARISS one, with its "NO IMAGE" boxes). SatMe finds its boxes, in order 1/12 → 12/12, and its "Your Callsign" and "Your Name @ Grid" frames: the callsign and the name @ locator are written there, on the frame's colour. Or start from **Grid** or **Round the title**, a SatMe background.
+2. **Pictures**: tap a box on the sheet, then its picture below — the next box is picked by itself. The picture's number (1/12…) is written on it: read it to choose. **Fill in order of reception** places them all at once, complete pictures before partial ones.
+3. **Layout**: drag a box to move it, its bottom-right corner to resize it; add or remove boxes, or set a number of them (4 to 16); a **caption** under each picture (mode, UTC time received, callsign) and its **number** "3/12".
+4. **Texts**: title, callsign (with the SatMe logo beside it), name, locator (the one most pictures were received at) and dates (first to last picture); add free texts, change their colour and background.
+5. **Share** or **Save**: a PNG at the template's size (2400 px wide on a SatMe background).
+
+Templates are kept, ready for the next series.
 
 ## With the SDR dongle
 

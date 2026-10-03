@@ -4,8 +4,22 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
+## 20.76
+
+- **Préparer n'importe quel passage** : une icône fusée + clé à côté de la cloche, sur chaque passage et sur le prochain passage, ouvre [Préparer le passage](Passages-et-suivi#préparer-le-passage) pour ce passage-là (le grand bouton, qui semblait réservé au premier passage, disparaît). Avec le CAT connecté, le poste se met sur le satellite préparé — à l'ouverture, au choix d'un autre passage, avant le test.
+- **Tester la station** : un bouton interroge le matériel lui-même — le poste (les deux côtés d'une paire), le rotor, 2 s de niveau audio, l'âge du point GPS, le carnet en ligne. En lecture seule : rien n'émet, rien ne bouge.
+- **SSTV**, voir [Images SSTV](Images-SSTV) :
+  - images nettoyées des lignes et traits perdus dans le bruit (une case à décocher pour l'image brute) ;
+  - chaque image garde son propre son : l'écouter, la re-décoder seule, la partager ou l'enregistrer ;
+  - une vidéo de l'image qui arrive avec son son, légère (pour un message) ou HD, avec un bandeau et le logo SatMe ;
+  - images exportées avec ou sans ce bandeau ;
+  - re-décoder un enregistrement garde l'heure et le lieu de réception de l'image, et affiche la date du re-décodage ; un second décodage ne remplace plus le premier ;
+  - **Planche SSTV** : les images d'une série, dans l'ordre choisi, sur un modèle importé (ARISS…) ou un fond SatMe, avec indicatif et logo, nom @ locator et dates.
+- Vidéos, sons, carte de sked et bilan APRS : **partager ou enregistrer** sur le téléphone.
+
 ## 20.75
 
+- **Préparer le passage** (première version) : neuf voyants — satellite, position, CAT, Doppler, pointage, audio, enregistrement, carnet, carnet en ligne — OK, à vérifier, erreur ou non requis, chacun menant à ce qui le corrige ; profils de station (Fixe, Portable et les vôtres) avec leurs postes, leur boussole et leur source du son ; passages simultanés marqués ⇄.
 - **SSTV automatique sur n'importe quel satellite favori**, plus seulement l'ISS : choisis le satellite parmi tes favoris, puis son transpondeur (ceux marqués SSTV en tête ; un événement SSTV ponctuel passe souvent par un transpondeur non marqué). Le satellite reprend ensuite son transpondeur d'avant, et l'avertissement suit le satellite armé. Voir [Images SSTV](Images-SSTV).
 - **PDF de la sélection** : une fenêtre demande combien de prochains passages de chaque satellite sélectionné mettre dans le PDF — seulement les cochés, ou les 1 à 20 prochains, cherchés jusqu'à deux semaines. Voir [Passages et suivi](Passages-et-suivi).
 - Barre de sélection sur deux lignes (le bouton PDF était écrasé en français) ; jours dans la langue de l'appli ; quelques libellés traduits.

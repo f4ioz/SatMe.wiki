@@ -4,8 +4,22 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
+## 20.76
+
+- **Prepare any pass**: a rocket-and-wrench icon next to the bell, on every pass and on the next pass, opens [Prepare the pass](Passes-and-tracking#prepare-the-pass) for that very pass (the big button that seemed to be for the first pass only is gone). With CAT connected, the rig goes to the satellite being prepared — on opening, on picking another pass, before the test.
+- **Station test**: one button asks the equipment itself — the rig (both sides of a pair), the rotator, 2 s of audio level, the age of the GPS fix, the online log. Read only: nothing transmits, nothing moves.
+- **SSTV**, see [SSTV](SSTV):
+  - pictures cleaned of the lines and dashes lost in noise (a box to untick for the raw picture);
+  - each picture keeps its own sound: listen, decode it again alone, share or save it;
+  - a video of the picture arriving with its sound, light (to send by message) or HD, with a caption and the SatMe logo;
+  - pictures exported with or without that caption;
+  - decoding a recording again keeps the time and place the picture was received, and shows when it was decoded again; a second decoding no longer replaces the first;
+  - **SSTV sheet**: the pictures of a series, in the order you choose, on an imported template (ARISS…) or a SatMe background, with callsign and logo, name @ locator and dates.
+- Videos, sounds, the sked card and the APRS day card: **share or save** on the phone.
+
 ## 20.75
 
+- **Prepare the pass** (first version): nine lights — satellite, position, CAT, Doppler, pointing, audio, recording, log, online log — OK, to check, error or not needed, each leading to what fixes it; station profiles (Home, Portable and your own) with their rigs, compass and audio source; simultaneous passes marked ⇄.
 - **Automatic SSTV on any favourite satellite**, not only the ISS: pick the satellite among your favourites, then its transmitter (those marked SSTV first; an occasional SSTV event is often sent on a transmitter that is not marked). The satellite gets its previous transmitter back afterwards, and the warning follows the satellite armed. See [SSTV](SSTV).
 - **PDF of the selection**: a window asks how many coming passes of each selected satellite go into the PDF — only the ticked ones, or the next 1 to 20, looked for up to two weeks ahead. See [Passes and tracking](Passes-and-tracking).
 - Selection bar on two lines (the PDF button was squeezed in French); day names in the app language; a few labels translated.

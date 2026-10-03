@@ -68,6 +68,24 @@ The **Timeline** button (top bar of the home screen) shows the elevation of ever
 - All followed satellites, or **Targeted passes**: tap the 🔔 on the passes you care about, only those ring.
 - Tapping the notification opens the satellite.
 
+## Prepare the pass
+
+Before a pass, is the station ready? Tap the **rocket-and-wrench** icon next to the 🔔 of any pass (or next to the name of the next pass).
+
+<p>
+<img src="images/en-36-passes-prepare.webp" width="270" alt="The icon on every pass">
+<img src="images/en-37-prepare.webp" width="270" alt="Prepare the pass">
+</p>
+
+*The icon on every pass · the station check.*
+
+- **Coming passes**: the chips at the top switch to another pass; passes at the same time are marked ⇄.
+- **Station profile**: Home, Portable, and those you add (**+ Profile**, or **From the current station**). Each profile says what it expects (CAT, pointing, recording, online log) and its equipment: rig or rig pair, compass, audio source. Picking a profile applies it.
+- **Nine lights**: satellite, position, CAT, Doppler, pointing, audio, recording, log, online log — OK, to check, error, or not needed for this profile. Tap a line to go where it is fixed.
+- **Test the station**: asks the equipment itself — the rig's frequency (both sides of a pair), the mast's position, 2 s of the audio input (silent, good, or clipping), the age of the last GPS fix, the online log. Read only: nothing transmits, nothing moves.
+- **With CAT connected**, the rig goes to the satellite being prepared: on opening, when you pick another pass, and before the test, so that the test reads back its frequency.
+- **Go to the pass** opens the satellite's page on that pass.
+
 ## Planning and printing
 
 - **⋮ › Filter by dates**: pick a departure and a return date, the list shows only that period.

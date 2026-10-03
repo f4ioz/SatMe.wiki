@@ -27,6 +27,7 @@ Options :
 
 - **Auto (VIS)** : le mode est lu dans l'en-tête. Un mode imposé à la main n'attend plus d'en-tête ; **Caler maintenant** accroche la trame sur la prochaine impulsion de synchro.
 - **Décodage continu** : démarre une image sur ses tops de synchronisation, même sans en-tête.
+- **Nettoyer les images** (cochée par défaut) : une ligne, ou deux, perdue dans un évanouissement et les traits qu'un paquet de bruit laisse sont refaits à partir des lignes voisines. Seul ce qui tranche nettement avec ses voisines est touché : une image propre ressort identique. Pour l'image brute, décochez et re-décodez le son.
 
 ## SSTV automatique
 
@@ -54,9 +55,38 @@ Arrêter pendant un passage automatique ne termine que ce passage ; les suivants
 
 **Choisir un enregistrement** repasse un MP3 dans le décodeur — même un enregistrement fait avant l'arrivée du SSTV. **Importer un fichier…** y ajoute un WAV ou un MP3 d'ailleurs, par exemple l'enregistrement de la carte SD du poste (IC-9700…) lue avec un lecteur de carte USB ; ses images portent l'étiquette IMPORT.
 
+Une image re-décodée garde **l'heure et le lieu de sa réception**, pas ceux du jour où on la re-décode : l'heure vient du nom de l'enregistrement (son annonce vocale retirée), le locator de l'enregistrement lui-même — ou, pour les anciens enregistrements, de la même image reçue en direct pendant ce passage. La galerie affiche les deux : « 03/10 17:02 · re-décodée le 03/10 18:11 ». Re-décoder une deuxième fois la même image en ajoute une nouvelle (`_r2`) sans remplacer la première — pratique pour comparer avec et sans nettoyage.
+
 ## Images reçues
 
-Toutes les images, les plus récentes d'abord, filtrables par satellite. Chacune se partage, s'enregistre dans la galerie ou se supprime. Si un dossier d'export est réglé pour les enregistrements, les PNG y sont copiés aussi.
+Toutes les images, les plus récentes d'abord, filtrables par satellite. Chacune se **partage** ou s'**enregistre** — avec un bandeau en dessous (satellite, mode, heure de réception, locator, indicatif, logo SatMe) ou telle que reçue — ou se supprime. Si un dossier d'export est réglé pour les enregistrements, les PNG y sont copiés aussi. Un ♪ signale les images qui ont gardé leur son.
+
+<p><img src="images/fr-38-sstv-sound.webp" width="270" alt="Une image avec son son"></p>
+
+*Toucher une image : son propre son, et sa vidéo.*
+
+Touchez une image pour la voir. Chaque image reçue à partir de la 20.76 garde **son propre son** — de son en-tête à sa dernière ligne, pas tout le passage :
+
+- **Écouter** à nouveau ;
+- **Re-décoder** ce son seul (avec ou sans nettoyage) ;
+- **Partager** ou **enregistrer** le son (WAV) ;
+- **Vidéo légère** ou **Vidéo HD** : l'image dessinée ligne par ligne au rythme de son son, comme à la réception, avec le bandeau et le logo SatMe. La légère (environ 2 Mo pour un Robot 36) part par message ; la HD est plus nette et environ six fois plus lourde. Une fois faite : **Partager** ou **Enregistrer**.
+
+## Planche SSTV
+
+**▦ Planche**, au-dessus de la galerie : les images d'une série sur une seule page, comme les diplômes d'un événement ARISS.
+
+<p><img src="images/fr-39-sheet.webp" width="270" alt="Planche SSTV"></p>
+
+*Une planche sur fond SatMe, douze cases.*
+
+1. **Importer un modèle** : l'image vide de la série (celle d'ARISS, avec ses cases « NO IMAGE »). SatMe trouve ses cases, dans l'ordre 1/12 → 12/12, et ses cadres « Your Callsign » et « Your Name @ Grid » : l'indicatif et le nom @ locator s'y écrivent, sur la couleur du cadre. Ou partez de **Grille** ou **Autour du titre**, un fond SatMe.
+2. **Images** : touchez une case de la planche, puis son image en dessous — la case suivante est choisie toute seule. Le numéro de l'image (1/12…) est écrit dessus : lisez-le pour choisir. **Remplir par ordre de réception** les place toutes d'un coup, les complètes avant les partielles.
+3. **Disposition** : glissez une case pour la déplacer, son coin en bas à droite pour l'agrandir ; ajoutez ou supprimez des cases, ou choisissez leur nombre (4 à 16) ; une **légende** sous chaque image (mode, heure de réception UTC, indicatif) et son **numéro** « 3/12 ».
+4. **Textes** : titre, indicatif (avec le logo SatMe à côté), nom, locator (celui où la plupart des images ont été reçues) et dates (de la première à la dernière image) ; ajoutez des textes libres, changez leur couleur et leur fond.
+5. **Partager** ou **Enregistrer** : un PNG à la taille du modèle (2400 px de large sur fond SatMe).
+
+Les modèles sont gardés, prêts pour la série suivante.
 
 ## Avec la clé SDR
 

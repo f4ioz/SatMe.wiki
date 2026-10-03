@@ -68,6 +68,24 @@ Le bouton **Timeline** (barre du haut de l'accueil) montre l'élévation de chaq
 - Tous les satellites suivis, ou **Passages ciblés** : touche la 🔔 des passages qui t'intéressent, seuls ceux-là sonnent.
 - Toucher la notification ouvre le satellite.
 
+## Préparer le passage
+
+Avant un passage, la station est-elle prête ? Touchez l'icône **fusée + clé** à côté de la 🔔 de n'importe quel passage (ou à côté du nom du prochain passage).
+
+<p>
+<img src="images/fr-36-passes-prepare.webp" width="270" alt="L'icône sur chaque passage">
+<img src="images/fr-37-prepare.webp" width="270" alt="Préparer le passage">
+</p>
+
+*L'icône sur chaque passage · la vérification de la station.*
+
+- **Prochains passages** : les puces du haut passent à un autre passage ; les passages simultanés sont marqués ⇄.
+- **Profil de station** : Fixe, Portable, et ceux que vous ajoutez (**+ Profil**, ou **Depuis la station actuelle**). Chaque profil dit ce qu'il attend (CAT, pointage, enregistrement, carnet en ligne) et son matériel : poste ou paire de postes, boussole, source du son. Choisir un profil l'applique.
+- **Neuf voyants** : satellite, position, CAT, Doppler, pointage, audio, enregistrement, carnet, carnet en ligne — OK, à vérifier, erreur, ou non requis pour ce profil. Toucher une ligne mène là où on la corrige.
+- **Tester la station** : interroge le matériel lui-même — la fréquence du poste (les deux côtés d'une paire), la position du mât, 2 s de l'entrée audio (silence, bon niveau ou saturation), l'âge du dernier point GPS, le carnet en ligne. En lecture seule : rien n'émet, rien ne bouge.
+- **Avec le CAT connecté**, le poste se met sur le satellite préparé : à l'ouverture, quand vous choisissez un autre passage, et avant le test, pour que le test relise sa fréquence.
+- **Aller au passage** ouvre la page du satellite sur ce passage.
+
 ## Préparer et imprimer
 
 - **⋮ › Filtrer par dates** : choisis une date de départ et de retour, la liste ne montre que cette période.
