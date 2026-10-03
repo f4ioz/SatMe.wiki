@@ -71,6 +71,7 @@ Tap a picture to see it. Each picture received from 20.76 on keeps **its own sou
 - **Decode again** that sound alone (with the cleaning on or off);
 - **Share** or **save** the sound (WAV);
 - **Light video** or **HD video**: the picture drawn line by line in step with its sound, as it was received, with the caption and the SatMe logo. The light one (about 2 MB for a Robot 36) goes by message; the HD one is sharper and about six times heavier. Once made: **Share** or **Save**.
+- **Animated GIF**, for the networks that loop GIFs: no sound, sped up — the picture arrives in about twelve seconds, at the pace it was received, then stays 4 s — with the same caption. Any picture can have one, even without its sound. (X also takes the light video, up to 2 min 20 s.)
 
 ## SSTV sheet
 

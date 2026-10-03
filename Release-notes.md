@@ -12,6 +12,7 @@ The versions published on Google Play, newest first. The [README](https://github
   - pictures cleaned of the lines and dashes lost in noise (a box to untick for the raw picture);
   - each picture keeps its own sound: listen, decode it again alone, share or save it;
   - a video of the picture arriving with its sound, light (to send by message) or HD, with a caption and the SatMe logo;
+  - an animated GIF of the picture arriving (no sound, sped up, looping), for the networks that loop GIFs;
   - pictures exported with or without that caption;
   - decoding a recording again keeps the time and place the picture was received, and shows when it was decoded again; a second decoding no longer replaces the first;
   - **SSTV sheet**: the pictures of a series, in the order you choose, on an imported template (ARISS…) or a SatMe background, with callsign and logo, name @ locator and dates.

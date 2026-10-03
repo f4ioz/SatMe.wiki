@@ -71,6 +71,7 @@ Touchez une image pour la voir. Chaque image reçue à partir de la 20.76 garde 
 - **Re-décoder** ce son seul (avec ou sans nettoyage) ;
 - **Partager** ou **enregistrer** le son (WAV) ;
 - **Vidéo légère** ou **Vidéo HD** : l'image dessinée ligne par ligne au rythme de son son, comme à la réception, avec le bandeau et le logo SatMe. La légère (environ 2 Mo pour un Robot 36) part par message ; la HD est plus nette et environ six fois plus lourde. Une fois faite : **Partager** ou **Enregistrer**.
+- **GIF animé**, pour les réseaux qui font tourner les GIF en boucle : sans son, accéléré — l'image arrive en une douzaine de secondes, au rythme de sa réception, puis reste 4 s — avec le même bandeau. Toute image peut avoir le sien, même sans son. (X accepte aussi la vidéo légère, jusqu'à 2 min 20 s.)
 
 ## Planche SSTV
 

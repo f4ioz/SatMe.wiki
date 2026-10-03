@@ -12,6 +12,7 @@ Les versions publiées sur Google Play, de la plus récente à la plus ancienne.
   - images nettoyées des lignes et traits perdus dans le bruit (une case à décocher pour l'image brute) ;
   - chaque image garde son propre son : l'écouter, la re-décoder seule, la partager ou l'enregistrer ;
   - une vidéo de l'image qui arrive avec son son, légère (pour un message) ou HD, avec un bandeau et le logo SatMe ;
+  - un GIF animé de l'image qui arrive (sans son, accéléré, en boucle), pour les réseaux qui font tourner les GIF ;
   - images exportées avec ou sans ce bandeau ;
   - re-décoder un enregistrement garde l'heure et le lieu de réception de l'image, et affiche la date du re-décodage ; un second décodage ne remplace plus le premier ;
   - **Planche SSTV** : les images d'une série, dans l'ordre choisi, sur un modèle importé (ARISS…) ou un fond SatMe, avec indicatif et logo, nom @ locator et dates.
