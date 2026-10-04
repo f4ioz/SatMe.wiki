@@ -51,7 +51,7 @@ Always start low and come up. The decoders do not care about volume as long as i
 
 - The audio input is listened to for 2 s when arming: the level is shown; a missing sound card means not armed, a silent input a warning (squelch closed, the rig's USB level at 0).
 - It follows the rig being connected and the satellite chosen; picking a satellite during its pass records the rest of it.
-- Automatic SSTV, when armed, keeps the recorder.
+- Automatic SSTV, when armed, keeps the recorder. This recording does not pass for automatic SSTV: no warning on changing satellite, the transmitter left alone, its notification reads "every pass recorded (CAT)".
 - Best with **Rig sound card** as the audio source.
 
 ## Where the files go

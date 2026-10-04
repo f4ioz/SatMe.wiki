@@ -30,7 +30,7 @@ Robot 36/72, Martin M1/M2, Scottie S1/S2/DX and PD 50/90/120/160/180/240/290 —
 Options:
 
 - **Auto (VIS)**: the mode is read from the header. Picking a mode by hand means no header is expected any more; **Lock now** locks the frame onto the next sync pulse.
-- **Continuous decoding**: starts a picture on its sync pulses, even without a header.
+- **Continuous decoding** (on by default): starts a picture on its sync pulses, even without a header — a header lost as the satellite rose no longer costs the picture.
 - **Clean the pictures** (on by default): a line, or two, lost in a fade and the dashes a burst of noise leaves are mended from the lines around them. Only what clearly breaks from its neighbours is touched: a clean picture comes out unchanged. For the raw picture, untick and decode the sound again.
 
 ## Automatic SSTV

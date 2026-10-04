@@ -30,7 +30,7 @@ Robot 36/72, Martin M1/M2, Scottie S1/S2/DX et PD 50/90/120/160/180/240/290 — 
 Options :
 
 - **Auto (VIS)** : le mode est lu dans l'en-tête. Un mode imposé à la main n'attend plus d'en-tête ; **Caler maintenant** accroche la trame sur la prochaine impulsion de synchro.
-- **Décodage continu** : démarre une image sur ses tops de synchronisation, même sans en-tête.
+- **Décodage continu** (activé par défaut) : démarre une image sur ses tops de synchronisation, même sans en-tête — un en-tête perdu au lever du satellite ne coûte plus l'image.
 - **Nettoyer les images** (cochée par défaut) : une ligne, ou deux, perdue dans un évanouissement et les traits qu'un paquet de bruit laisse sont refaits à partir des lignes voisines. Seul ce qui tranche nettement avec ses voisines est touché : une image propre ressort identique. Pour l'image brute, décochez et re-décodez le son.
 
 ## SSTV automatique

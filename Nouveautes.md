@@ -4,6 +4,11 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
+## 20.78
+
+- **Enregistrer chaque passage en CAT** ne passe plus pour la SSTV automatique : plus d'avertissement « SSTV automatique » en changeant de satellite, la case SSTV automatique reste décochée, le transpondeur du satellite n'est pas touché, la notification porte son nom (« … : enregistrement de chaque passage (CAT) »). Voir [Enregistrement audio](Enregistrement-audio).
+- **Décodage SSTV continu** activé par défaut (activé une fois pour tous ; le décocher reste gardé) : une image démarre sur ses tops de synchronisation même si son en-tête a été perdu au lever du satellite. Voir [Images SSTV](Images-SSTV).
+
 ## 20.77
 
 - **Journal des passages** (menu ⋮), voir [Journal des passages](Journal-des-passages) : chaque passage suivi gardé sur le téléphone — la trajectoire réelle, les fréquences du poste, le mât, les enregistrements — sur le ciel ou une carte OpenStreetMap avec l'empreinte ; contacts et trames APRS en points avec leur indicatif, images SSTV en tronçons de trajectoire ; rejeu avec le son, l'image SSTV qui se dessine en arrivant, fiches des stations (carnet, APRS, QRZ.com) ; export de ce qui est affiché en image, vidéo (trois tailles, avec ou sans son) ou GIF, avec un titre d'ouverture et un récapitulatif de fin ; anciens passages retrouvés d'après le carnet, les images, les trames APRS et les enregistrements.
@@ -11,6 +16,8 @@ Les versions publiées sur Google Play, de la plus récente à la plus ancienne.
 - **Enregistrer chaque passage en CAT** (option) : de 5 s avant l'AOS à 5 s après le LOS quand le poste est piloté en CAT, l'entrée audio écoutée à l'armement. Voir [Enregistrement audio](Enregistrement-audio).
 - Page SSTV en quatre onglets ; la planche s'ouvre sur les images en grand, un toucher en place une, les images manquantes de la série sont listées. Voir [Images SSTV](Images-SSTV).
 - Un seul User-Agent pour tous les services interrogés.
+- **CAT connecté tout seul** quand il le faut : SSTV automatique armée, une minute avant chaque passage armé (de nouveau s'il est tombé), câble du poste branché. Voir [Pilotage CAT](Pilotage-CAT).
+- Exports du journal toujours en UTC, marqués ; le son du rejeu calé sur la fin de l'enregistrement, jamais son annonce vocale (un passage commencé avant l'enregistrement avance sans son jusqu'à son début).
 
 ## 20.76
 

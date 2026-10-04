@@ -51,7 +51,7 @@ Toujours partir bas et monter. Les décodeurs se moquent du volume tant qu'il ne
 
 - L'entrée audio est écoutée 2 s à l'armement : le niveau est affiché ; sans carte son, rien n'est armé ; une entrée muette donne un avertissement (squelch fermé, niveau USB du poste à 0).
 - Il suit la connexion du CAT et le satellite choisi ; choisir un satellite pendant son passage enregistre la suite.
-- La SSTV automatique, quand elle est armée, garde l'enregistreur.
+- La SSTV automatique, quand elle est armée, garde l'enregistreur. Cet enregistrement ne passe pas pour la SSTV automatique : pas d'avertissement en changeant de satellite, transpondeur laissé tel quel, sa notification dit « enregistrement de chaque passage (CAT) ».
 - Au mieux avec **Carte son du poste** comme source du son.
 
 ## Où vont les fichiers

@@ -31,6 +31,8 @@ SatMe pilote ton transceiver par l'USB : il envoie les fréquences de réception
 4. **Connecter**, puis **Tester liaison** : SatMe relit la fréquence du poste.
 5. Ouvre un satellite : le poste suit le Doppler tout seul.
 
+Le CAT se connecte aussi **tout seul** quand il le faut : au branchement du câble du poste, à l'armement de la SSTV automatique, et une minute avant chaque passage armé (de nouveau s'il est tombé). Seul un port dont le poste répond est gardé ; une tentative toutes les 45 s au plus. Le CAT ne fait que lire et régler les fréquences : rien n'émet.
+
 ## Icom IC-9700
 
 - **Adresse CI-V (hex)** : `A2` par défaut.

@@ -4,6 +4,11 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
+## 20.78
+
+- **Record every pass under CAT** no longer passes for automatic SSTV: no "automatic SSTV" warning on changing satellite, the automatic SSTV box left unticked, the satellite's transmitter left alone, a notification in its own name ("… : every pass recorded (CAT)"). See [Audio recording](Audio-recording).
+- **Continuous SSTV decoding** on by default (turned on once for everyone; unticking it is kept): a picture starts on its sync pulses even when its header was lost as the satellite rose. See [SSTV](SSTV).
+
 ## 20.77
 
 - **Pass journal** (⋮ menu), see [Pass journal](Pass-journal): every pass followed kept on the phone — the real trajectory, the rig's frequencies, the mast, the recordings — on the sky or an OpenStreetMap map with the footprint; contacts and APRS frames as points with their callsign, SSTV pictures as stretches of trajectory; replay with the sound, the SSTV picture drawn as it arrives, cards for the stations (log, APRS, QRZ.com); export of what is shown as a picture, a video (three sizes, sound or not) or a GIF, with an opening title and a closing summary; past passes found again from the log, the pictures, the APRS frames and the recordings.
@@ -11,6 +16,8 @@ The versions published on Google Play, newest first. The [README](https://github
 - **Record every pass under CAT** (option): 5 s before AOS to 5 s after LOS while the rig is under CAT, its audio input listened to when arming. See [Audio recording](Audio-recording).
 - SSTV page in four tabs; the sheet opens on large pictures, a tap places one, the series' missing pictures listed. See [SSTV](SSTV).
 - One User-Agent for every service SatMe asks.
+- **CAT connected by itself** when it is wanted: automatic SSTV armed, a minute before each pass armed (again if it dropped), the rig's cable plugged in. See [Rig control (CAT)](Rig-control-CAT).
+- Journal exports always in UTC, marked; the replay's sound set by the recording's end, never its spoken header (a pass that began before the recording goes on silent until its sound).
 
 ## 20.76
 

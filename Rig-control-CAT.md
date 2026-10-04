@@ -31,6 +31,8 @@ SatMe drives your transceiver over USB: it sends Doppler-corrected receive and t
 4. **Connect**, then **Test link**: SatMe reads the rig's frequency back.
 5. Open a satellite: the rig follows the Doppler on its own.
 
+CAT also connects **by itself** when it is wanted: when the rig's cable is plugged in, when automatic SSTV is armed, and a minute before each pass armed (again if it dropped). Only a port whose rig answers is kept; at most one try every 45 s. CAT only reads and sets frequencies: nothing transmits.
+
 ## Icom IC-9700
 
 - **CI-V address (hex)**: `A2` by default.
