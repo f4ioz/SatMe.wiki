@@ -1,0 +1,59 @@
+🇬🇧 [English version](Pass-journal)
+
+# Journal des passages
+
+**⋮ › Journal des passages** : chaque passage suivi, gardé sur le téléphone — et ce qui s'y est passé. Le revoir avec son son, sur le ciel ou sur la carte, et le partager en image, en vidéo ou en GIF.
+
+<p>
+<img src="images/fr-40-journal-list.webp" width="270" alt="Les passages gardés">
+<img src="images/fr-41-journal-sky.webp" width="270" alt="Un passage sur le ciel, une image SSTV qui arrive">
+<img src="images/fr-42-journal-map.webp" width="270" alt="Le même passage sur la carte, RS0ISS entendu">
+</p>
+
+*Les passages gardés · le ciel pendant le rejeu, une image SSTV qui arrive · la carte avec l'empreinte et la fiche de RS0ISS (ISS, 3 octobre).*
+
+## Ce qui est gardé
+
+Un passage est gardé quand un satellite est suivi (sa page ouverte) au moins une minute au-dessus de l'horizon :
+
+- la trajectoire réellement suivie, un point toutes les 5 s ;
+- les fréquences du poste lues en CAT, et où le mât pointait vraiment ;
+- les enregistrements faits pendant le passage, le profil de station et le dernier test de la station.
+
+Retrouvés à leur heure et dessinés sur le passage : les **contacts** du carnet, les **images SSTV**, les **trames APRS** (celles relayées par l'ISS en jaune). Gardé sur le téléphone seulement, les 500 passages les plus récents.
+
+## Ciel ou carte
+
+- **Ciel** : le passage suivi (trait plein) face à la prévision (pointillés), cadré sur la trajectoire — un passage bas est agrandi. Pincer pour zoomer, glisser pour se déplacer, double toucher pour revenir ; **Tout le ciel**.
+- **Carte** (OpenStreetMap) : la trace au sol et l'**empreinte** du satellite (d'où il est au-dessus de l'horizon), les stations à leur locator ou leur position APRS en gris, reliées au satellite à ce moment-là ; votre station.
+
+Sur les deux, un contact ou une trame APRS est un point avec son indicatif ; une **image SSTV** est le tronçon de trajectoire de sa réception, en orange.
+
+## Rejeu
+
+**Rejouer avec le son** quand l'enregistrement est encore sur le téléphone (sinon dix fois plus vite). Le curseur parcourt le passage ; position, fréquences et mât suivent.
+
+- Une **image SSTV** apparaît dès sa première ligne et se dessine comme à la réception, puis reste 3, 5 ou 10 s une fois complète. Sa taille se règle au curseur.
+- **Fiches** du contact du carnet et de la station APRS : indicatif, nom, ville et pays, locator et distance, mode et reports ou commentaire APRS. D'après le carnet, la position APRS, puis QRZ.com si ses identifiants sont réglés. RS0ISS a la sienne : le digipeater de l'ISS.
+- Les **contacts du carnet** peuvent être avancés de quelques secondes (jusqu'à deux minutes) : saisis après la fin du contact, ils tombent alors là où on les entend.
+- Images : **reçues en direct**, **re-décodées** ou toutes ; et une par une, ✓ ou ✕.
+
+## Exporter ce qui est affiché
+
+<p><img src="images/fr-43-journal-export.webp" width="270" alt="Export"></p>
+
+La vue telle qu'affichée — ciel ou carte, avec son zoom — en :
+
+- **Image** (l'instant du rejeu, ou la fin du passage) ;
+- **Vidéo** : en temps réel avec le son de l'enregistrement, ou dix fois plus vite sans ; très légère (480 px), légère (720 px) ou HD (1080 px) ;
+- **GIF** animé : le passage en une quinzaine de secondes, en boucle.
+
+Options : **commencer par un titre** (satellite, date et heure UTC, indicatif et locator de la station de réception, logo SatMe) et **finir sur un récapitulatif** (les images SSTV en plein écran, puis les images, les stations contactées et entendues, votre locator). Puis **Partager** ou **Enregistrer**.
+
+## Anciens passages
+
+**Retrouver d'anciens passages** cherche les passages de ce que SatMe a déjà gardé : les contacts du carnet, les images SSTV, les trames APRS relayées par l'ISS (7 derniers jours), les enregistrements. Un passage avec un contact, une image ou un enregistrement est proposé ; son son vient avec lui quand un enregistrement le couvre. La trajectoire est celle prévue (éléments d'aujourd'hui, depuis le locator de l'époque), marquée *reconstitué*.
+
+Les enregistrements d'avant la 20.76 ne gardaient pas la durée de leur annonce vocale : elle est estimée (la durée du fichier moins le temps entre son nom et sa dernière écriture), si bien que le son et les images re-décodées reviennent à l'heure de leur réception.
+
+Voir aussi : [Images SSTV](Images-SSTV) · [Passages et suivi](Passages-et-suivi) · [Enregistrement audio](Enregistrement-audio)

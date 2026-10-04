@@ -45,6 +45,15 @@ Always start low and come up. The decoders do not care about volume as long as i
 - **QSO markers**: each contact logged during the recording drops a marker. A text file next to the MP3 lists each one with its position in the audio (mm:ss) and its UTC time.
 - **Live decoding**: SSTV pictures and APRS frames are decoded from the audio as it is recorded ([SSTV](SSTV), [APRS](APRS)).
 
+## Record every pass under CAT
+
+**Settings › Recording / SSTV & NOAA › Record every pass under CAT** (off by default): while the rig is under CAT (IC-9700…), every pass of the satellite chosen is recorded by itself, from 5 s before AOS to 5 s after LOS, screen off included — with SSTV / NOAA decoding when on.
+
+- The audio input is listened to for 2 s when arming: the level is shown; a missing sound card means not armed, a silent input a warning (squelch closed, the rig's USB level at 0).
+- It follows the rig being connected and the satellite chosen; picking a satellite during its pass records the rest of it.
+- Automatic SSTV, when armed, keeps the recorder.
+- Best with **Rig sound card** as the audio source.
+
 ## Where the files go
 
 - In the app's own folder, listed in the recording settings: play, share, delete, with their QSO markers.

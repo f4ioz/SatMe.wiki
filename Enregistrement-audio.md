@@ -45,6 +45,15 @@ Toujours partir bas et monter. Les décodeurs se moquent du volume tant qu'il ne
 - **Marqueurs QSO** : chaque contact noté pendant l'enregistrement pose un marqueur. Un fichier texte à côté du MP3 les liste avec leur position dans le son (mm:ss) et leur heure UTC.
 - **Décodage en direct** : les images SSTV et les trames APRS sont décodées dans le son pendant l'enregistrement ([SSTV](Images-SSTV), [Guide APRS](Guide-APRS)).
 
+## Enregistrer chaque passage en CAT
+
+**Réglages › Enregistrement / SSTV & NOAA › Enregistrer chaque passage en CAT** (désactivé par défaut) : quand le poste est piloté en CAT (IC-9700…), chaque passage du satellite choisi est enregistré tout seul, de 5 s avant l'AOS à 5 s après le LOS, écran éteint compris — avec le décodage SSTV / NOAA s'il est activé.
+
+- L'entrée audio est écoutée 2 s à l'armement : le niveau est affiché ; sans carte son, rien n'est armé ; une entrée muette donne un avertissement (squelch fermé, niveau USB du poste à 0).
+- Il suit la connexion du CAT et le satellite choisi ; choisir un satellite pendant son passage enregistre la suite.
+- La SSTV automatique, quand elle est armée, garde l'enregistreur.
+- Au mieux avec **Carte son du poste** comme source du son.
+
 ## Où vont les fichiers
 
 - Dans le dossier propre à l'appli, listés dans les réglages d'enregistrement : écouter, partager, supprimer, avec leurs marqueurs QSO.

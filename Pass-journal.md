@@ -1,0 +1,59 @@
+🇫🇷 [Version française](Journal-des-passages)
+
+# Pass journal
+
+**⋮ › Pass journal**: every pass you followed, kept on the phone — and what came of it. Replay it with its sound, on the sky or on the map, and share it as a picture, a video or a GIF.
+
+<p>
+<img src="images/en-40-journal-list.webp" width="270" alt="The passes kept">
+<img src="images/en-41-journal-sky.webp" width="270" alt="A pass on the sky, an SSTV picture arriving">
+<img src="images/en-42-journal-map.webp" width="270" alt="The same pass on the map, RS0ISS heard">
+</p>
+
+*The passes kept · the sky during the replay, an SSTV picture arriving · the map with the footprint and the RS0ISS card (ISS, 3 October).*
+
+## What is kept
+
+A pass is kept when a satellite is followed (its page open) for at least a minute above the horizon:
+
+- the trajectory really followed, a point every 5 s;
+- the rig's frequencies as read over CAT, and where the mast really pointed;
+- the recordings made during the pass, the station profile and the last station test.
+
+Found at their time and drawn on the pass: the **contacts** of the log, the **SSTV pictures**, the **APRS frames** (those relayed by the ISS in yellow). Kept on the phone only, the 500 most recent passes.
+
+## Sky or map
+
+- **Sky**: the pass as followed (solid) against the prediction (dashed), framed on the trajectory — a low pass is enlarged. Pinch to zoom, drag to move, double tap to come back; **Whole sky**.
+- **Map** (OpenStreetMap): the ground track and the **footprint** of the satellite (where it is above the horizon from), the stations at their locator or APRS position in grey, linked to where the satellite was at that moment; your station.
+
+On both, a contact or an APRS frame is a point with its callsign; an **SSTV picture** is the stretch of trajectory it took to arrive, in orange.
+
+## Replay
+
+**Replay with the sound** when the recording is still on the phone (without it, ten times faster). The slider moves through the pass; position, frequencies and mast follow.
+
+- An **SSTV picture** appears from its first line and is drawn as it arrives, then stays 3, 5 or 10 s once complete. Its size is set with a slider.
+- **Cards** for the log contact and the APRS station: callsign, name, town and country, locator and distance, mode and reports or the APRS comment. From the log, the APRS position, then QRZ.com when its credentials are set up. RS0ISS has its own: the ISS's digipeater.
+- **Log contacts** can be put back a few seconds (up to two minutes): logged after the contact ended, they then fall where they are heard.
+- Pictures: **received live**, **decoded again** or all; and one by one, ✓ or ✕.
+
+## Export what is shown
+
+<p><img src="images/en-43-journal-export.webp" width="270" alt="Export"></p>
+
+The view as shown — sky or map, as zoomed — as:
+
+- a **Picture** (the moment replayed, or the end of the pass);
+- a **Video**: real time with the recording's sound, or ten times faster without; very light (480 px), light (720 px) or HD (1080 px);
+- an animated **GIF**: the pass in about fifteen seconds, looping.
+
+Options: **open on a title** (satellite, UTC date and time, the receiving station's callsign and locator, the SatMe logo) and **end on a summary** (the SSTV pictures full screen, then the pictures, the stations worked and heard, your locator). Then **Share** or **Save**.
+
+## Past passes
+
+**Find past passes** looks for the passes of what SatMe already kept: the log's contacts, the SSTV pictures, the APRS frames relayed by the ISS (last 7 days), the recordings. A pass with a contact, a picture or a recording is offered; its sound comes with it when a recording covers it. The trajectory is the predicted one (today's elements, from the locator of the time), marked *rebuilt*.
+
+Recordings made before 20.76 did not keep the length of their spoken header: it is estimated (the file's length less the time between its name and its last write), so the sound and the pictures decoded again from them come back to the time they were received.
+
+See also: [SSTV](SSTV) · [Passes and tracking](Passes-and-tracking) · [Audio recording](Audio-recording)

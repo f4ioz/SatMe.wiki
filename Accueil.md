@@ -26,7 +26,8 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 | 📡 [Éléments orbitaux](Elements-orbitaux) | AMSAT, CelesTrak, SatNOGS, le serveur GP SatMe, noms et statuts AMSAT |
 | 📻 [Pilotage du poste (CAT)](Pilotage-CAT) | IC-9700, TH-D72, FT-817 / IC-705, clé SDR, Doppler, banc d'essai |
 | 🎙 [Enregistrement audio](Enregistrement-audio) | Micro, Bluetooth, carte son USB du poste, câblage |
-| 🖼 [Images SSTV](Images-SSTV) | Décodage en direct, redécodage, SSTV automatique (ISS ou un favori) |
+| 🖼 [Images SSTV](Images-SSTV) | Décodage en direct, redécodage, SSTV automatique (ISS ou un favori), la planche |
+| 🎞 [Journal des passages](Journal-des-passages) | Chaque passage suivi : ciel ou carte, rejeu avec le son, vidéo et GIF |
 | 📍 [APRS](Guide-APRS) | ISS et terrestre, postes KISS, FT3D, carte, messages, trophées |
 | 📒 [Carnet de trafic](Carnet-de-trafic) | Contacts, ADIF, Wavelog / Cloudlog, le pupitre du PC |
 | 🗺 [Carrés et skeds](Carres-et-skeds) | Carte Maidenhead, POTA, hams.at, sked mutuel |
@@ -35,7 +36,7 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 
 ## Référence
 
-- [Nouveautés, version par version](Nouveautes) — version actuelle : **20.75**
+- [Nouveautés, version par version](Nouveautes) — version actuelle : **20.77**
 - [Serveur GP SatMe](Serveur-GP-SatMe) — le relais d'éléments qu'utilise SatMe, et comment héberger le tien
 - [FAQ et dépannage](FAQ-fr)
 - [Confidentialité](Confidentialite)

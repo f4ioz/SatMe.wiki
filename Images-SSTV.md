@@ -16,6 +16,10 @@ SatMe décode les images SSTV directement dans le son du passage : dès qu'un en
 
 Robot 36/72, Martin M1/M2, Scottie S1/S2/DX et PD 50/90/120/160/180/240/290 — l'ISS utilise le PD 120 et le PD 180.
 
+<p><img src="images/fr-44-sstv-tabs.webp" width="270" alt="La page SSTV en onglets"></p>
+
+*Quatre onglets : réception en direct, SSTV automatique, re-décoder, les images.*
+
 ## Réception en direct
 
 1. Ouvre **SSTV** depuis le menu ⋮.
@@ -75,7 +79,9 @@ Touchez une image pour la voir. Chaque image reçue à partir de la 20.76 garde 
 
 ## Planche SSTV
 
-**▦ Planche**, au-dessus de la galerie : les images d'une série sur une seule page, comme les diplômes d'un événement ARISS.
+**▦ Planche**, dans l'onglet Images : les images d'une série sur une seule page, comme les diplômes d'un événement ARISS. Elle s'ouvre sur les images en grand, avec satellite, mode, date et heure : un toucher en place une dans la case choisie, sinon dans la première case vide. **Partager** et **Enregistrer** sont juste au-dessus de ses onglets ; sous l'aperçu, ce qui manque encore à la série (« 11/12 reçues — il manque : 12 »).
+
+<p><img src="images/fr-45-sheet-iss.webp" width="270" alt="Une planche des images de l'ISS"></p>
 
 <p><img src="images/fr-39-sheet.webp" width="270" alt="Planche SSTV"></p>
 

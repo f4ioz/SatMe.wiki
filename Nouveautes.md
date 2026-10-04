@@ -4,6 +4,14 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
+## 20.77
+
+- **Journal des passages** (menu ⋮), voir [Journal des passages](Journal-des-passages) : chaque passage suivi gardé sur le téléphone — la trajectoire réelle, les fréquences du poste, le mât, les enregistrements — sur le ciel ou une carte OpenStreetMap avec l'empreinte ; contacts et trames APRS en points avec leur indicatif, images SSTV en tronçons de trajectoire ; rejeu avec le son, l'image SSTV qui se dessine en arrivant, fiches des stations (carnet, APRS, QRZ.com) ; export de ce qui est affiché en image, vidéo (trois tailles, avec ou sans son) ou GIF, avec un titre d'ouverture et un récapitulatif de fin ; anciens passages retrouvés d'après le carnet, les images, les trames APRS et les enregistrements.
+- Annonce vocale des anciens enregistrements estimée : le son et les images re-décodées reviennent à l'heure de leur réception (ils avaient une dizaine de secondes de retard).
+- **Enregistrer chaque passage en CAT** (option) : de 5 s avant l'AOS à 5 s après le LOS quand le poste est piloté en CAT, l'entrée audio écoutée à l'armement. Voir [Enregistrement audio](Enregistrement-audio).
+- Page SSTV en quatre onglets ; la planche s'ouvre sur les images en grand, un toucher en place une, les images manquantes de la série sont listées. Voir [Images SSTV](Images-SSTV).
+- Un seul User-Agent pour tous les services interrogés.
+
 ## 20.76
 
 - **Préparer n'importe quel passage** : une icône fusée + clé à côté de la cloche, sur chaque passage et sur le prochain passage, ouvre [Préparer le passage](Passages-et-suivi#préparer-le-passage) pour ce passage-là (le grand bouton, qui semblait réservé au premier passage, disparaît). Avec le CAT connecté, le poste se met sur le satellite préparé — à l'ouverture, au choix d'un autre passage, avant le test.

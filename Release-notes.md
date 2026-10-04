@@ -4,6 +4,14 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
+## 20.77
+
+- **Pass journal** (⋮ menu), see [Pass journal](Pass-journal): every pass followed kept on the phone — the real trajectory, the rig's frequencies, the mast, the recordings — on the sky or an OpenStreetMap map with the footprint; contacts and APRS frames as points with their callsign, SSTV pictures as stretches of trajectory; replay with the sound, the SSTV picture drawn as it arrives, cards for the stations (log, APRS, QRZ.com); export of what is shown as a picture, a video (three sizes, sound or not) or a GIF, with an opening title and a closing summary; past passes found again from the log, the pictures, the APRS frames and the recordings.
+- Older recordings' spoken header estimated: the sound and the pictures decoded again from them come back to the time they were received (they were about 10 s late).
+- **Record every pass under CAT** (option): 5 s before AOS to 5 s after LOS while the rig is under CAT, its audio input listened to when arming. See [Audio recording](Audio-recording).
+- SSTV page in four tabs; the sheet opens on large pictures, a tap places one, the series' missing pictures listed. See [SSTV](SSTV).
+- One User-Agent for every service SatMe asks.
+
 ## 20.76
 
 - **Prepare any pass**: a rocket-and-wrench icon next to the bell, on every pass and on the next pass, opens [Prepare the pass](Passes-and-tracking#prepare-the-pass) for that very pass (the big button that seemed to be for the first pass only is gone). With CAT connected, the rig goes to the satellite being prepared — on opening, on picking another pass, before the test.

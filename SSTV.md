@@ -16,6 +16,10 @@ SatMe decodes SSTV pictures straight from the pass audio: as soon as a recording
 
 Robot 36/72, Martin M1/M2, Scottie S1/S2/DX and PD 50/90/120/160/180/240/290 — the ISS uses PD 120 and PD 180.
 
+<p><img src="images/en-44-sstv-tabs.webp" width="270" alt="The SSTV page in tabs"></p>
+
+*Four tabs: live reception, automatic SSTV, decoding again, the pictures.*
+
 ## Live reception
 
 1. Open **SSTV** from the ⋮ menu.
@@ -75,7 +79,9 @@ Tap a picture to see it. Each picture received from 20.76 on keeps **its own sou
 
 ## SSTV sheet
 
-**▦ Sheet**, above the gallery: the pictures of a series on one page, as the diplomas of an ARISS event are made.
+**▦ Sheet**, in the Pictures tab: the pictures of a series on one page, as the diplomas of an ARISS event are made. It opens on the pictures, large, with satellite, mode, date and time: a tap puts one in the box chosen, else the first empty one. **Share** and **Save** sit just above its tabs; below the preview, what the series still misses ("11/12 received — missing: 12").
+
+<p><img src="images/en-45-sheet-iss.webp" width="270" alt="A sheet of the ISS pictures"></p>
 
 <p><img src="images/en-39-sheet.webp" width="270" alt="SSTV sheet"></p>
 

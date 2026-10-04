@@ -26,7 +26,8 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 | 📡 [Orbital elements](Orbital-elements) | AMSAT, CelesTrak, SatNOGS, the SatMe GP server, AMSAT names and status |
 | 📻 [Rig control (CAT)](Rig-control-CAT) | IC-9700, TH-D72, FT-817 / IC-705, SDR dongle, Doppler, test bench |
 | 🎙 [Audio recording](Audio-recording) | Microphone, Bluetooth, the rig's USB sound card, wiring |
-| 🖼 [SSTV](SSTV) | Live decoding, re-decoding, automatic SSTV (ISS or a favourite) |
+| 🖼 [SSTV](SSTV) | Live decoding, re-decoding, automatic SSTV (ISS or a favourite), the sheet |
+| 🎞 [Pass journal](Pass-journal) | Every pass followed: sky or map, replay with its sound, video and GIF |
 | 📍 [APRS](APRS) | ISS and terrestrial, KISS radios, FT3D, map, messages, trophies |
 | 📒 [Logbook](Logbook) | Contacts, ADIF, Wavelog / Cloudlog, the PC desk |
 | 🗺 [Grid squares and skeds](Grid-squares-and-skeds) | Maidenhead map, POTA, hams.at, mutual sked |
@@ -35,7 +36,7 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 
 ## Reference
 
-- [What's new, version by version](Release-notes) — current version: **20.75**
+- [What's new, version by version](Release-notes) — current version: **20.77**
 - [SatMe GP server](SatMe-GP-server) — the element relay SatMe uses, and how to host your own
 - [FAQ and troubleshooting](FAQ)
 - [Privacy](Privacy)
