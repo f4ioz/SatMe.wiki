@@ -48,7 +48,21 @@ On both, a contact or an APRS frame is a point with its callsign; an **SSTV pict
 - An **SSTV picture** appears from its first line and is drawn as it arrives, then stays 3, 5 or 10 s once complete. Its size is set with a slider.
 - **Cards** for the log contact and the APRS station: callsign, name, town and country, locator and distance, mode and reports or the APRS comment. From the log, the APRS position, then QRZ.com when its credentials are set up. RS0ISS has its own: the ISS's digipeater.
 - **Log contacts** can be put back a few seconds (up to two minutes): logged after the contact ended, they then fall where they are heard.
-- Pictures: **received live**, **decoded again** or all; and one by one, ✓ or ✕.
+- Pictures: **received live**, **decoded again** or all; and one by one, ✓ or ✕ (the small mark in their corner).
+
+### Go straight to a moment (from 20.79)
+
+In a pass, tapping a **callsign** (log contacts), an **SSTV picture** or an **APRS frame** starts the replay just before it, with the sound, and brings the view back to the top. **Start before** sets how long (0 to 60 s, 10 s by default) for a contact or a frame; a picture starts 1 s before its reception began.
+
+### Accelerated replay (from 20.79)
+
+An option under the replay, ×5, ×10, ×20 or ×50: the replay rushes without sound where nothing was logged, and goes back to normal speed, with the sound, around each item:
+
+- a **log contact** (voice): from "Start before" to **Go on after a contact** (0 to 120 s, 30 s by default) — the talk goes on after it was logged;
+- an **SSTV picture**: from 1 s before it starts to its end;
+- an **APRS frame**: from "Start before" to 3 s after.
+
+Two items less than 5 s apart make one stretch.
 
 ## Export what is shown
 
@@ -57,7 +71,7 @@ On both, a contact or an APRS frame is a point with its callsign; an **SSTV pict
 The view as shown — sky or map, as zoomed — as:
 
 - a **Picture** (the moment replayed, or the end of the pass);
-- a **Video**: real time with the recording's sound, or ten times faster without; very light (480 px), light (720 px) or HD (1080 px);
+- a **Video**: real time with the recording's sound, or ten times faster without, or **accelerated as the replay** (from 20.79: silent where it rushes, the sound around contacts, pictures and frames); very light (480 px), light (720 px) or HD (1080 px);
 - an animated **GIF**: the pass in about fifteen seconds, looping.
 
 Options: **open on a title** (satellite, UTC date and time, the receiving station's callsign and locator, the SatMe logo) and **end on a summary** (the SSTV pictures full screen, then the pictures, the stations worked and heard, your locator). Then **Share** or **Save**.

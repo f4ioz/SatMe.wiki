@@ -48,7 +48,21 @@ Sur les deux, un contact ou une trame APRS est un point avec son indicatif ; une
 - Une **image SSTV** apparaît dès sa première ligne et se dessine comme à la réception, puis reste 3, 5 ou 10 s une fois complète. Sa taille se règle au curseur.
 - **Fiches** du contact du carnet et de la station APRS : indicatif, nom, ville et pays, locator et distance, mode et reports ou commentaire APRS. D'après le carnet, la position APRS, puis QRZ.com si ses identifiants sont réglés. RS0ISS a la sienne : le digipeater de l'ISS.
 - Les **contacts du carnet** peuvent être avancés de quelques secondes (jusqu'à deux minutes) : saisis après la fin du contact, ils tombent alors là où on les entend.
-- Images : **reçues en direct**, **re-décodées** ou toutes ; et une par une, ✓ ou ✕.
+- Images : **reçues en direct**, **re-décodées** ou toutes ; et une par une, ✓ ou ✕ (le petit signe dans leur coin).
+
+### Aller directement à un moment (à partir de la 20.79)
+
+Dans la fiche, toucher un **indicatif** (contacts du carnet), une **image SSTV** ou une **trame APRS** lance le rejeu juste avant, avec le son, et ramène la vue en haut. **Commencer avant** règle de combien (0 à 60 s, 10 s par défaut) pour un contact ou une trame ; une image démarre 1 s avant le début de sa réception.
+
+### Lecture accélérée (à partir de la 20.79)
+
+Option sous le rejeu, ×5, ×10, ×20 ou ×50 : le rejeu file sans le son là où rien n'est consigné, et repasse en vitesse normale, avec le son, autour de chaque élément :
+
+- un **contact du carnet** (phonie) : de « Commencer avant » à **Continuer après un contact** (0 à 120 s, 30 s par défaut) — la conversation continue après la saisie ;
+- une **image SSTV** : de 1 s avant son début à sa fin ;
+- une **trame APRS** : de « Commencer avant » à 3 s après.
+
+Deux éléments à moins de 5 s l'un de l'autre ne font qu'un tronçon.
 
 ## Exporter ce qui est affiché
 
@@ -57,7 +71,7 @@ Sur les deux, un contact ou une trame APRS est un point avec son indicatif ; une
 La vue telle qu'affichée — ciel ou carte, avec son zoom — en :
 
 - **Image** (l'instant du rejeu, ou la fin du passage) ;
-- **Vidéo** : en temps réel avec le son de l'enregistrement, ou dix fois plus vite sans ; très légère (480 px), légère (720 px) ou HD (1080 px) ;
+- **Vidéo** : en temps réel avec le son de l'enregistrement, ou dix fois plus vite sans, ou **accélérée comme le rejeu** (à partir de la 20.79 : muette là où elle file, le son autour des contacts, images et trames) ; très légère (480 px), légère (720 px) ou HD (1080 px) ;
 - **GIF** animé : le passage en une quinzaine de secondes, en boucle.
 
 Options : **commencer par un titre** (satellite, date et heure UTC, indicatif et locator de la station de réception, logo SatMe) et **finir sur un récapitulatif** (les images SSTV en plein écran, puis les images, les stations contactées et entendues, votre locator). Puis **Partager** ou **Enregistrer**.
