@@ -17,10 +17,20 @@
 A pass is kept when a satellite is followed (its page open) for at least a minute above the horizon:
 
 - the trajectory really followed, a point every 5 s;
-- the rig's frequencies as read over CAT, and where the mast really pointed;
+- the rig's frequencies as read over CAT, and where the antennas really pointed;
 - the recordings made during the pass, the station profile and the last station test.
 
 Found at their time and drawn on the pass: the **contacts** of the log, the **SSTV pictures**, the **APRS frames** (those relayed by the ISS in yellow). Kept on the phone only, the 500 most recent passes.
+
+### Kept by itself (from 20.79)
+
+A pass is also kept when the recorder runs while the satellite's page is not open, screen off included. The list and the card say who started it:
+
+- **automatic SSTV**: the recorder armed for the ISS; the transmitter is the one automatic SSTV tuned;
+- **every pass under CAT**: the [Audio recording](Audio-recording#record-every-pass-under-cat) option; the transmitter is the one chosen when it armed;
+- **recording in the background**: a recording started by hand, then the page left.
+
+Opening or leaving the page mid-pass still makes one entry. At its end a quiet notification (no sound) says so: time, max elevation, sound, SSTV pictures, contacts, APRS. It is turned off on the journal page ("Tell me when a pass is kept by itself").
 
 ## Sky or map
 
@@ -31,7 +41,7 @@ On both, a contact or an APRS frame is a point with its callsign; an **SSTV pict
 
 ## Replay
 
-**Replay with the sound** when the recording is still on the phone (without it, ten times faster). The slider moves through the pass; position, frequencies and mast follow.
+**Replay with the sound** when the recording is still on the phone (without it, ten times faster). The slider moves through the pass; position, frequencies and antennas follow.
 
 - An **SSTV picture** appears from its first line and is drawn as it arrives, then stays 3, 5 or 10 s once complete. Its size is set with a slider.
 - **Cards** for the log contact and the APRS station: callsign, name, town and country, locator and distance, mode and reports or the APRS comment. From the log, the APRS position, then QRZ.com when its credentials are set up. RS0ISS has its own: the ISS's digipeater.
@@ -55,5 +65,11 @@ Options: **open on a title** (satellite, UTC date and time, the receiving statio
 **Find past passes** looks for the passes of what SatMe already kept: the log's contacts, the SSTV pictures, the APRS frames relayed by the ISS (last 7 days), the recordings. A pass with a contact, a picture or a recording is offered; its sound comes with it when a recording covers it. The trajectory is the predicted one (today's elements, from the locator of the time), marked *rebuilt*.
 
 Recordings made before 20.76 did not keep the length of their spoken header: it is estimated (the file's length less the time between its name and its last write), so the sound and the pictures decoded again from them come back to the time they were received.
+
+## A pass in one file (from 20.79)
+
+At the bottom of a pass, **Make the pass file**: the pass, its recording and its SSTV pictures in one `.zip` file, to **share** or **save** — to keep it elsewhere or give it to another SatMe station. Pictures set aside are left out; the log's contacts and the APRS frames stay in their log.
+
+On the other phone, **Open a pass file** (top of the list) puts the sound and the pictures in place and opens the pass; if it is already there, the two are merged. Nothing is overwritten; a file that is not a SatMe pass, or too big (300 MB), is refused.
 
 See also: [SSTV](SSTV) · [Passes and tracking](Passes-and-tracking) · [Audio recording](Audio-recording)

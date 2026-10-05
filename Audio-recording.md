@@ -54,6 +54,10 @@ Always start low and come up. The decoders do not care about volume as long as i
 - Automatic SSTV, when armed, keeps the recorder. This recording does not pass for automatic SSTV: no warning on changing satellite, the transmitter left alone, its notification reads "every pass recorded (CAT)".
 - Best with **Rig sound card** as the audio source.
 
+## Room taken (from 20.79)
+
+**Settings › Recording / SSTV & NOAA › Room taken on the phone**: what the recordings and the SSTV pictures (with their videos and sounds) take. Recordings older than 30 days that serve no pass of the [journal](Pass-journal) and no SSTV picture, and are not being written, are offered for deletion — their list is shown before confirming. The pictures and the journal stay as they are.
+
 ## Where the files go
 
 - In the app's own folder, listed in the recording settings: play, share, delete, with their QSO markers.

@@ -17,10 +17,20 @@
 Un passage est gardé quand un satellite est suivi (sa page ouverte) au moins une minute au-dessus de l'horizon :
 
 - la trajectoire réellement suivie, un point toutes les 5 s ;
-- les fréquences du poste lues en CAT, et où le mât pointait vraiment ;
+- les fréquences du poste lues en CAT, et où les antennes pointaient vraiment ;
 - les enregistrements faits pendant le passage, le profil de station et le dernier test de la station.
 
 Retrouvés à leur heure et dessinés sur le passage : les **contacts** du carnet, les **images SSTV**, les **trames APRS** (celles relayées par l'ISS en jaune). Gardé sur le téléphone seulement, les 500 passages les plus récents.
+
+### Gardé tout seul (à partir de la 20.79)
+
+Un passage est aussi gardé quand l'enregistreur tourne sans que la page du satellite soit ouverte, écran éteint compris. La liste et la fiche disent qui l'a lancé :
+
+- **SSTV automatique** : l'enregistreur armé pour l'ISS ; le transpondeur est celui que la SSTV automatique a réglé ;
+- **chaque passage en CAT** : l'option d'[Enregistrement audio](Enregistrement-audio#enregistrer-chaque-passage-en-cat) ; le transpondeur est celui choisi à l'armement ;
+- **enregistrement en fond** : un enregistrement lancé à la main, puis la page quittée.
+
+Ouvrir ou quitter la page en plein passage n'en fait qu'une fiche. À la fin, une notification discrète (sans son) le dit : heure, élévation max, son, images SSTV, contacts, APRS. Elle se coupe sur la page du journal (« Me prévenir quand un passage est gardé tout seul »).
 
 ## Ciel ou carte
 
@@ -31,7 +41,7 @@ Sur les deux, un contact ou une trame APRS est un point avec son indicatif ; une
 
 ## Rejeu
 
-**Rejouer avec le son** quand l'enregistrement est encore sur le téléphone (sinon dix fois plus vite). Le curseur parcourt le passage ; position, fréquences et mât suivent.
+**Rejouer avec le son** quand l'enregistrement est encore sur le téléphone (sinon dix fois plus vite). Le curseur parcourt le passage ; position, fréquences et antennes suivent.
 
 - Une **image SSTV** apparaît dès sa première ligne et se dessine comme à la réception, puis reste 3, 5 ou 10 s une fois complète. Sa taille se règle au curseur.
 - **Fiches** du contact du carnet et de la station APRS : indicatif, nom, ville et pays, locator et distance, mode et reports ou commentaire APRS. D'après le carnet, la position APRS, puis QRZ.com si ses identifiants sont réglés. RS0ISS a la sienne : le digipeater de l'ISS.
@@ -55,5 +65,11 @@ Options : **commencer par un titre** (satellite, date et heure UTC, indicatif et
 **Retrouver d'anciens passages** cherche les passages de ce que SatMe a déjà gardé : les contacts du carnet, les images SSTV, les trames APRS relayées par l'ISS (7 derniers jours), les enregistrements. Un passage avec un contact, une image ou un enregistrement est proposé ; son son vient avec lui quand un enregistrement le couvre. La trajectoire est celle prévue (éléments d'aujourd'hui, depuis le locator de l'époque), marquée *reconstitué*.
 
 Les enregistrements d'avant la 20.76 ne gardaient pas la durée de leur annonce vocale : elle est estimée (la durée du fichier moins le temps entre son nom et sa dernière écriture), si bien que le son et les images re-décodées reviennent à l'heure de leur réception.
+
+## Un passage en un fichier (à partir de la 20.79)
+
+En bas d'une fiche, **Fabriquer le fichier du passage** : le passage, son enregistrement et ses images SSTV dans un seul fichier `.zip`, à **partager** ou **enregistrer** — pour le garder ailleurs ou le donner à une autre station SatMe. Les images écartées n'y vont pas ; les contacts du carnet et les trames APRS restent dans leur carnet.
+
+Sur l'autre téléphone, **Ouvrir un fichier de passage** (en haut de la liste) remet le son et les images à leur place et ouvre le passage ; s'il y est déjà, les deux se rejoignent. Rien n'est écrasé ; un fichier qui n'est pas un passage SatMe, ou trop gros (300 Mo), est refusé.
 
 Voir aussi : [Images SSTV](Images-SSTV) · [Passages et suivi](Passages-et-suivi) · [Enregistrement audio](Enregistrement-audio)

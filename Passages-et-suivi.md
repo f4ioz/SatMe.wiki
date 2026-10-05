@@ -33,7 +33,7 @@ La carte polaire montre la trajectoire dans ton ciel, de l'AOS (●) au LOS (○
 - L'aiguille montre où pointe ton téléphone. La flèche dit à quelle distance tu es : **magenta** = loin, **ambre** = proche, **verte** = dans l'axe, avec l'écart restant en azimut et en élévation (`←151° ↓48°`). Une courte vibration confirme l'alignement.
 - **Paramètres › Visée** : *Tranche* (téléphone à plat, visée par le bord) ou *Dos* (style viseur), boutons de mode à l'écran, visée plein écran.
 
-Avec un rotor, la carte suit le mât à la place — voir les réglages Rotor.
+Avec un rotor, la carte suit les antennes à la place — voir les réglages Rotor.
 
 ## Transpondeur et fréquences
 
@@ -82,7 +82,7 @@ Avant un passage, la station est-elle prête ? Touchez l'icône **fusée + clé*
 - **Prochains passages** : les puces du haut passent à un autre passage ; les passages simultanés sont marqués ⇄.
 - **Profil de station** : Fixe, Portable, et ceux que vous ajoutez (**+ Profil**, ou **Depuis la station actuelle**). Chaque profil dit ce qu'il attend (CAT, pointage, enregistrement, carnet en ligne) et son matériel : poste ou paire de postes, boussole, source du son. Choisir un profil l'applique.
 - **Neuf voyants** : satellite, position, CAT, Doppler, pointage, audio, enregistrement, carnet, carnet en ligne — OK, à vérifier, erreur, ou non requis pour ce profil. Toucher une ligne mène là où on la corrige.
-- **Tester la station** : interroge le matériel lui-même — la fréquence du poste (les deux côtés d'une paire), la position du mât, 2 s de l'entrée audio (silence, bon niveau ou saturation), l'âge du dernier point GPS, le carnet en ligne. En lecture seule : rien n'émet, rien ne bouge.
+- **Tester la station** : interroge le matériel lui-même — la fréquence du poste (les deux côtés d'une paire), la position des antennes, 2 s de l'entrée audio (silence, bon niveau ou saturation), l'âge du dernier point GPS, le carnet en ligne. En lecture seule : rien n'émet, rien ne bouge.
 - **Avec le CAT connecté**, le poste se met sur le satellite préparé : à l'ouverture, quand vous choisissez un autre passage, et avant le test, pour que le test relise sa fréquence.
 - **Aller au passage** ouvre la page du satellite sur ce passage.
 

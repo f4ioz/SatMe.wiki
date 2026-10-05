@@ -54,6 +54,10 @@ Toujours partir bas et monter. Les décodeurs se moquent du volume tant qu'il ne
 - La SSTV automatique, quand elle est armée, garde l'enregistreur. Cet enregistrement ne passe pas pour la SSTV automatique : pas d'avertissement en changeant de satellite, transpondeur laissé tel quel, sa notification dit « enregistrement de chaque passage (CAT) ».
 - Au mieux avec **Carte son du poste** comme source du son.
 
+## Place prise (à partir de la 20.79)
+
+**Réglages › Enregistrement / SSTV & NOAA › Place prise sur le téléphone** : ce que prennent les enregistrements et les images SSTV (avec leurs vidéos et sons). Les enregistrements de plus de 30 jours qui ne servent à aucun passage du [journal](Journal-des-passages) ni à aucune image SSTV, et qui ne sont pas en cours, sont proposés à la suppression — leur liste est montrée avant de confirmer. Les images et le journal ne bougent pas.
+
 ## Où vont les fichiers
 
 - Dans le dossier propre à l'appli, listés dans les réglages d'enregistrement : écouter, partager, supprimer, avec leurs marqueurs QSO.

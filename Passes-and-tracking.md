@@ -33,7 +33,7 @@ The polar plot shows the track across your sky, from AOS (●) to LOS (○), and
 - The needle is where your phone points. The arrow tells you how far you are: **magenta** = far, **amber** = close, **green** = on target, with the remaining azimuth and elevation (`←151° ↓48°`). A short vibration confirms alignment.
 - **Settings › Aiming**: *Slab* (phone flat, aim along the top edge) or *Back* (viewfinder style), on-screen mode buttons, full-screen aiming.
 
-With a rotator, the plot follows the mast instead — see the Rotator settings.
+With a rotator, the plot follows the antennas instead — see the Rotator settings.
 
 ## Transponder and frequencies
 
@@ -82,7 +82,7 @@ Before a pass, is the station ready? Tap the **rocket-and-wrench** icon next to 
 - **Coming passes**: the chips at the top switch to another pass; passes at the same time are marked ⇄.
 - **Station profile**: Home, Portable, and those you add (**+ Profile**, or **From the current station**). Each profile says what it expects (CAT, pointing, recording, online log) and its equipment: rig or rig pair, compass, audio source. Picking a profile applies it.
 - **Nine lights**: satellite, position, CAT, Doppler, pointing, audio, recording, log, online log — OK, to check, error, or not needed for this profile. Tap a line to go where it is fixed.
-- **Test the station**: asks the equipment itself — the rig's frequency (both sides of a pair), the mast's position, 2 s of the audio input (silent, good, or clipping), the age of the last GPS fix, the online log. Read only: nothing transmits, nothing moves.
+- **Test the station**: asks the equipment itself — the rig's frequency (both sides of a pair), the antennas' position, 2 s of the audio input (silent, good, or clipping), the age of the last GPS fix, the online log. Read only: nothing transmits, nothing moves.
 - **With CAT connected**, the rig goes to the satellite being prepared: on opening, when you pick another pass, and before the test, so that the test reads back its frequency.
 - **Go to the pass** opens the satellite's page on that pass.
 
