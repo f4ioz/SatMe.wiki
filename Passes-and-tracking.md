@@ -22,7 +22,7 @@ Tap a pass on the home screen. The top bar holds:
 | ● (red) | start recording the pass — see [Audio recording](Audio-recording) |
 | ⚙ | settings for this page |
 
-Under it: the satellite's status badge and NORAD number, then the pass date and times. The calendar icon adds the pass to the phone's calendar (AOS/LOS, azimuths, max elevation — no permission needed).
+Under it: the satellite's status badge and NORAD number, then the pass date and times. The calendar icon adds the pass to the phone's calendar (AOS/LOS, azimuths, max elevation — no permission needed). During the pass, the purple **flag ⚑** marks the moment for the [journal](Pass-journal#bookmarks-from-2079): a callsign heard, an odd signal, nothing written to the log (from 20.79).
 
 ## The polar plot and aiming
 

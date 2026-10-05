@@ -22,7 +22,7 @@ Touche un passage sur l'écran d'accueil. La barre du haut contient :
 | ● (rouge) | enregistrer le passage — voir [Enregistrement audio](Enregistrement-audio) |
 | ⚙ | réglages de cette page |
 
-Dessous : le badge d'état du satellite et son numéro NORAD, puis la date et les heures du passage. L'icône calendrier ajoute le passage à l'agenda du téléphone (AOS/LOS, azimuts, élévation max — sans autorisation).
+Dessous : le badge d'état du satellite et son numéro NORAD, puis la date et les heures du passage. L'icône calendrier ajoute le passage à l'agenda du téléphone (AOS/LOS, azimuts, élévation max — sans autorisation). Pendant le passage, le **drapeau ⚑** violet note le moment pour le [journal](Journal-des-passages#signets-à-partir-de-la-2079) : un indicatif entendu, un signal étrange, sans rien écrire au carnet (à partir de la 20.79).
 
 ## La carte polaire et la visée
 

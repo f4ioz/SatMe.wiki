@@ -21,6 +21,8 @@ On l'ouvre par **Paramètres › Journal de contacts**.
 
 Le contact garde le satellite, l'heure, l'azimut et l'élévation, ton carré, le mode et les fréquences de repos du transpondeur en service. Un enregistrement en cours reçoit un repère à l'heure du contact.
 
+Pas le temps de noter, ou indicatif mal entendu ? Le **drapeau ⚑** en haut de la saisie marque le moment pour le [journal des passages](Journal-des-passages#signets-à-partir-de-la-2079), sans rien écrire au carnet : on le réécoute après (à partir de la 20.79).
+
 **+ Ajouter un contact** dans le carnet en ajoute un après coup (carnet papier ressaisi à la maison) : l'azimut est recalculé pour l'heure donnée.
 
 ## Mémoire des correspondants

@@ -12,6 +12,8 @@
 
 *The passes kept · the sky during the replay, an SSTV picture arriving · the map with the footprint and the RS0ISS card (ISS, 3 October).*
 
+From 20.79 the page is organised by theme, behind icons: **Passes**, **Summary**, **Find** (past passes, pass file, notification). A pass too: the sky or map and the replay stay on top, then **Moments** (contacts, pictures, APRS frames, bookmarks), **Replay** (accelerated replay, what shows), **Summary**, **Share** (exports, pass file, delete).
+
 ## What is kept
 
 A pass is kept when a satellite is followed (its page open) for at least a minute above the horizon:
@@ -30,9 +32,13 @@ A pass is also kept when the recorder runs while the satellite's page is not ope
 - **every pass under CAT**: the [Audio recording](Audio-recording#record-every-pass-under-cat) option; the transmitter is the one chosen when it armed;
 - **recording in the background**: a recording started by hand, then the page left.
 
-Opening or leaving the page mid-pass still makes one entry. At its end a quiet notification (no sound) says so: time, max elevation, sound, SSTV pictures, contacts, APRS. Tapping it opens that pass in the journal. It is turned off on the journal page ("Tell me when a pass is kept by itself").
+Opening or leaving the page mid-pass still makes one entry. At its end a quiet notification (no sound) says so: time, max elevation, sound, SSTV pictures, contacts, APRS. Tapping it opens that pass in the journal. It is turned off in the journal's **Find** tab ("Tell me when a pass is kept by itself").
 
 <p><img src="images/en-46-journal-auto.webp" width="270" alt="A pass kept by itself"></p>
+
+### Bookmarks (from 20.79)
+
+During a pass, the purple **flag ⚑** — on the pass line, next to the calendar, and at the top of the [contact entry](Logbook) — marks the moment: a callsign heard but not logged, an odd signal. Nothing is written to the log; a word confirms the time. The bookmark is a purple point on the sky and the map, listed in **Moments** (jump to it, remove it with ✕), the accelerated replay slows down around it as for a contact, and it travels in the pass file.
 
 ## Sky or map
 
@@ -52,7 +58,7 @@ On both, a contact or an APRS frame is a point with its callsign; an **SSTV pict
 
 ### Go straight to a moment (from 20.79)
 
-In a pass, tapping a **callsign** (log contacts), an **SSTV picture** or an **APRS frame** starts the replay just before it, with the sound, and brings the view back to the top. **Start before** sets how long (0 to 60 s, 10 s by default) for a contact or a frame; a picture starts 1 s before its reception began.
+In a pass's **Moments** tab, tapping a **callsign** (log contacts), an **SSTV picture**, an **APRS frame** or a **bookmark** starts the replay just before it, with the sound, and brings the view back to the top. **Start before** sets how long (0 to 60 s, 10 s by default) for a contact or a frame; a picture starts 1 s before its reception began.
 
 ### Accelerated replay (from 20.79)
 
@@ -60,7 +66,8 @@ An option under the replay, ×5, ×10, ×20 or ×50: the replay rushes without s
 
 - a **log contact** (voice): from "Start before" to **Go on after a contact** (0 to 120 s, 30 s by default) — the talk goes on after it was logged;
 - an **SSTV picture**: from 1 s before it starts to its end;
-- an **APRS frame**: from "Start before" to 3 s after.
+- an **APRS frame**: from "Start before" to 3 s after;
+- a **bookmark**: as a contact.
 
 Two items less than 5 s apart make one stretch.
 
@@ -76,18 +83,26 @@ The view as shown — sky or map, as zoomed — as:
 
 Options: **open on a title** (satellite, UTC date and time, the receiving station's callsign and locator, the SatMe logo) and **end on a summary** (the SSTV pictures full screen, then the pictures, the stations worked and heard, your locator). Then **Share** or **Save**.
 
+## Extract of a contact or a bookmark (from 20.79)
+
+In **Moments**, the share icon of a contact or a bookmark makes an extract, from "Start before" to "Go on after": the **sound** alone (WAV, playable anywhere) or a short **video** with the sky, the title and the sound. Then **Share** or **Save** — to send a correspondent the recording of your QSO. The extract comes from the recording, even for a contact logged after the pass followed ended; when the recording does not cover it, a message says so.
+
+## Journal summary (from 20.79)
+
+The page's **Summary** tab: the totals (passes, contacts and callsigns, SSTV pictures, APRS stations heard, bookmarks), then one line per satellite. **Stations map** draws on OpenStreetMap every station worked (at its locator) and every APRS station heard (where it said it was), and your station in black; to share or save.
+
 ## Past passes
 
-**Find past passes** looks for the passes of what SatMe already kept: the log's contacts, the SSTV pictures, the APRS frames relayed by the ISS (last 7 days), the recordings. A pass with a contact, a picture or a recording is offered; its sound comes with it when a recording covers it. The trajectory is the predicted one (today's elements, from the locator of the time), marked *rebuilt*.
+**Find past passes** (**Find** tab) looks for the passes of what SatMe already kept: the log's contacts, the SSTV pictures, the APRS frames relayed by the ISS (last 7 days), the recordings. A pass with a contact, a picture or a recording is offered; its sound comes with it when a recording covers it. The trajectory is the predicted one (today's elements, from the locator of the time), marked *rebuilt*.
 
 Recordings made before 20.76 did not keep the length of their spoken header: it is estimated (the file's length less the time between its name and its last write), so the sound and the pictures decoded again from them come back to the time they were received.
 
 ## A pass in one file (from 20.79)
 
-At the bottom of a pass, **Make the pass file**: the pass, its recording and its SSTV pictures in one `.zip` file, to **share** or **save** — to keep it elsewhere or give it to another SatMe station. Pictures set aside are left out; the log's contacts and the APRS frames stay in their log.
+In a pass's **Share** tab, **Make the pass file**: the pass, its recording and its SSTV pictures in one `.zip` file, to **share** or **save** — to keep it elsewhere or give it to another SatMe station. Pictures set aside are left out; the pass's bookmarks go with it; the log's contacts and the APRS frames stay in their log.
 
 <p><img src="images/en-47-journal-file.webp" width="270" alt="This pass in one file"></p>
 
-On the other phone, **Open a pass file** (top of the list) puts the sound and the pictures in place and opens the pass; if it is already there, the two are merged. Nothing is overwritten; a file that is not a SatMe pass, or too big (300 MB), is refused.
+On the other phone, **Open a pass file** (**Find** tab) puts the sound and the pictures in place and opens the pass; if it is already there, the two are merged. Nothing is overwritten; a file that is not a SatMe pass, or too big (300 MB), is refused.
 
 See also: [SSTV](SSTV) · [Passes and tracking](Passes-and-tracking) · [Audio recording](Audio-recording)

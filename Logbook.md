@@ -21,6 +21,8 @@ Open it from **Settings › Contact log**.
 
 The contact is stored with the satellite, the time, azimuth and elevation, your square, the mode and the rest frequencies of the transponder in use. A running recording gets a marker at the contact's time.
 
+No time to log, or a callsign half heard? The **flag ⚑** at the top of the entry marks the moment for the [pass journal](Pass-journal#bookmarks-from-2079), nothing written to the log: listen to it again afterwards (from 20.79).
+
 **+ Add a contact** in the logbook adds one afterwards (paper log typed in back home): azimuth is computed for the time given.
 
 ## Correspondents' memory
