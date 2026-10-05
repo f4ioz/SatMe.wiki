@@ -30,7 +30,9 @@ Un passage est aussi gardé quand l'enregistreur tourne sans que la page du sate
 - **chaque passage en CAT** : l'option d'[Enregistrement audio](Enregistrement-audio#enregistrer-chaque-passage-en-cat) ; le transpondeur est celui choisi à l'armement ;
 - **enregistrement en fond** : un enregistrement lancé à la main, puis la page quittée.
 
-Ouvrir ou quitter la page en plein passage n'en fait qu'une fiche. À la fin, une notification discrète (sans son) le dit : heure, élévation max, son, images SSTV, contacts, APRS. Elle se coupe sur la page du journal (« Me prévenir quand un passage est gardé tout seul »).
+Ouvrir ou quitter la page en plein passage n'en fait qu'une fiche. À la fin, une notification discrète (sans son) le dit : heure, élévation max, son, images SSTV, contacts, APRS. La toucher ouvre ce passage dans le journal. Elle se coupe sur la page du journal (« Me prévenir quand un passage est gardé tout seul »).
+
+<p><img src="images/fr-46-journal-auto.webp" width="270" alt="Un passage gardé tout seul"></p>
 
 ## Ciel ou carte
 
@@ -69,6 +71,8 @@ Les enregistrements d'avant la 20.76 ne gardaient pas la durée de leur annonce 
 ## Un passage en un fichier (à partir de la 20.79)
 
 En bas d'une fiche, **Fabriquer le fichier du passage** : le passage, son enregistrement et ses images SSTV dans un seul fichier `.zip`, à **partager** ou **enregistrer** — pour le garder ailleurs ou le donner à une autre station SatMe. Les images écartées n'y vont pas ; les contacts du carnet et les trames APRS restent dans leur carnet.
+
+<p><img src="images/fr-47-journal-file.webp" width="270" alt="Ce passage en un fichier"></p>
 
 Sur l'autre téléphone, **Ouvrir un fichier de passage** (en haut de la liste) remet le son et les images à leur place et ouvre le passage ; s'il y est déjà, les deux se rejoignent. Rien n'est écrasé ; un fichier qui n'est pas un passage SatMe, ou trop gros (300 Mo), est refusé.
 

@@ -30,7 +30,9 @@ A pass is also kept when the recorder runs while the satellite's page is not ope
 - **every pass under CAT**: the [Audio recording](Audio-recording#record-every-pass-under-cat) option; the transmitter is the one chosen when it armed;
 - **recording in the background**: a recording started by hand, then the page left.
 
-Opening or leaving the page mid-pass still makes one entry. At its end a quiet notification (no sound) says so: time, max elevation, sound, SSTV pictures, contacts, APRS. It is turned off on the journal page ("Tell me when a pass is kept by itself").
+Opening or leaving the page mid-pass still makes one entry. At its end a quiet notification (no sound) says so: time, max elevation, sound, SSTV pictures, contacts, APRS. Tapping it opens that pass in the journal. It is turned off on the journal page ("Tell me when a pass is kept by itself").
+
+<p><img src="images/en-46-journal-auto.webp" width="270" alt="A pass kept by itself"></p>
 
 ## Sky or map
 
@@ -69,6 +71,8 @@ Recordings made before 20.76 did not keep the length of their spoken header: it 
 ## A pass in one file (from 20.79)
 
 At the bottom of a pass, **Make the pass file**: the pass, its recording and its SSTV pictures in one `.zip` file, to **share** or **save** — to keep it elsewhere or give it to another SatMe station. Pictures set aside are left out; the log's contacts and the APRS frames stay in their log.
+
+<p><img src="images/en-47-journal-file.webp" width="270" alt="This pass in one file"></p>
 
 On the other phone, **Open a pass file** (top of the list) puts the sound and the pictures in place and opens the pass; if it is already there, the two are merged. Nothing is overwritten; a file that is not a SatMe pass, or too big (300 MB), is refused.
 
