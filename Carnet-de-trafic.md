@@ -23,6 +23,8 @@ Le contact garde le satellite, l'heure, l'azimut et l'élévation, ton carré, l
 
 Pas le temps de noter, ou indicatif mal entendu ? Le **drapeau ⚑** en haut de la saisie marque le moment pour le [journal des passages](Journal-des-passages#signets-à-partir-de-la-2079), sans rien écrire au carnet : on le réécoute après (à partir de la 20.79).
 
+Depuis le [journal des passages](Journal-des-passages#un-contact-depuis-le-journal-à-partir-de-la-2079), **+ Contact ici** inscrit un contact à l'instant rejoué, avec tout ce que le passage savait (fréquences au repos, mode, azimut) ; et **Retrouver › Depuis le carnet en ligne** ramène les contacts satellite de Wavelog / Cloudlog absents du téléphone, marqués déjà en ligne (à partir de la 20.79).
+
 **+ Ajouter un contact** dans le carnet en ajoute un après coup (carnet papier ressaisi à la maison) : l'azimut est recalculé pour l'heure donnée.
 
 ## Mémoire des correspondants

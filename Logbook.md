@@ -23,6 +23,8 @@ The contact is stored with the satellite, the time, azimuth and elevation, your 
 
 No time to log, or a callsign half heard? The **flag ⚑** at the top of the entry marks the moment for the [pass journal](Pass-journal#bookmarks-from-2079), nothing written to the log: listen to it again afterwards (from 20.79).
 
+From the [pass journal](Pass-journal#a-contact-from-the-journal-from-2079), **+ Contact here** logs a contact at the moment replayed, with all the pass knew (frequencies at rest, mode, azimuth); and **Find › From the online log** brings back the satellite contacts of Wavelog / Cloudlog missing from the phone, marked as already online (from 20.79).
+
 **+ Add a contact** in the logbook adds one afterwards (paper log typed in back home): azimuth is computed for the time given.
 
 ## Correspondents' memory

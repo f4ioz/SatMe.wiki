@@ -12,14 +12,15 @@
 
 *Les passages gardés · le ciel pendant le rejeu, une image SSTV qui arrive · la carte avec l'empreinte et la fiche de RS0ISS (ISS, 3 octobre).*
 
-À partir de la 20.79, la page est rangée par thème, derrière des icônes : **Passages**, **Bilan**, **Retrouver** (anciens passages, fichier de passage, notification). Une fiche aussi : le ciel ou la carte et le rejeu restent en haut, puis **Moments** (contacts, images, trames APRS, signets), **Rejeu** (lecture accélérée, ce qui s'affiche), **Bilan**, **Partager** (exports, fichier du passage, suppression).
+À partir de la 20.79, la page est rangée par thème, derrière des icônes : **Passages**, **Bilan**, **Retrouver** (anciens passages, carnet en ligne, fichier de passage, notification). Une fiche aussi : le ciel ou la carte et le rejeu restent en haut, puis **Moments** (contacts, images, trames APRS, signets), **Rejeu** (lecture accélérée, ce qui s'affiche), **Bilan**, **Partager** (créer une image, une vidéo, un GIF ou un son, de tout le passage ou d'un moment ; suppression), et l'icône de sauvegarde en haut pour le fichier du passage.
 
 ## Ce qui est gardé
 
 Un passage est gardé quand un satellite est suivi (sa page ouverte) au moins une minute au-dessus de l'horizon :
 
 - la trajectoire réellement suivie, un point toutes les 5 s ;
-- les fréquences du poste lues en CAT, et où les antennes pointaient vraiment ;
+- les fréquences du poste lues en CAT — un point de plus à chaque réaccord dans la bande passante (à partir de la 20.79) — et où les antennes pointaient vraiment ;
+- le **S-mètre** de l'IC-9700, une lecture par seconde pendant le passage, jamais pendant l'émission (à partir de la 20.79) ;
 - les enregistrements faits pendant le passage, le profil de station et le dernier test de la station.
 
 Retrouvés à leur heure et dessinés sur le passage : les **contacts** du carnet, les **images SSTV**, les **trames APRS** (celles relayées par l'ISS en jaune). Gardé sur le téléphone seulement, les 500 passages les plus récents.
@@ -54,9 +55,19 @@ Sur les deux, un contact ou une trame APRS est un point avec son indicatif ; une
 **Rejouer avec le son** quand l'enregistrement est encore sur le téléphone (sinon dix fois plus vite). Le curseur parcourt le passage ; position, fréquences et antennes suivent.
 
 - Une **image SSTV** apparaît dès sa première ligne et se dessine comme à la réception, puis reste 3, 5 ou 10 s une fois complète. Sa taille se règle au curseur.
-- **Fiches** du contact du carnet et de la station APRS : indicatif, nom, ville et pays, locator et distance, mode et reports ou commentaire APRS. D'après le carnet, la position APRS, puis QRZ.com si ses identifiants sont réglés. RS0ISS a la sienne : le digipeater de l'ISS.
+- **Fiches** du contact du carnet et de la station APRS : indicatif, nom, ville et pays, locator et distance, mode et reports ou commentaire APRS. Le nom et la ville viennent de n'importe quel contact avec cette station (un contact importé de Wavelog les a), puis de la mémoire des correspondants ; D'après le carnet, la position APRS, puis QRZ.com si ses identifiants sont réglés. RS0ISS a la sienne : le digipeater de l'ISS.
 - Les **contacts du carnet** peuvent être avancés de quelques secondes (jusqu'à deux minutes) : saisis après la fin du contact, ils tombent alors là où on les entend.
 - Images : **reçues en direct**, **re-décodées** ou toutes ; et une par une, ✓ ou ✕ (le petit signe dans leur coin).
+
+### Fréquence RX, S-mètre, mon locator (à partir de la 20.79)
+
+Pendant le rejeu, un **bandeau en bas du ciel ou de la carte** montre la **fréquence RX** — au repos, là où le poste était dans la bande passante, comme dans le carnet — et le **S-mètre** comme sur l'IC-9700 (S1 à 9 en blanc, +20 à +60 en rouge, la crête en jaune). Sans fréquence lue en CAT (passage reconstitué, importé, ou suivi sans CAT), la fréquence RX est celle de chaque contact du carnet, à partir de son heure. Le S-mètre n'existe que pour les passages suivis avec l'IC-9700 en CAT.
+
+Sur la carte, votre station est un point noir, et (option) **« F4IOZ · JN18FT »** est écrit à sa gauche. Les trois se règlent dans l'onglet **Rejeu**, **Afficher aussi** : S-mètre, fréquence RX, mon locator sur la carte — pour le rejeu comme pour la vidéo, où le S-mètre apparaît aux moments de réception.
+
+### Un contact depuis le journal (à partir de la 20.79)
+
+**+ Contact ici**, à côté de l'heure du rejeu (ou **Au carnet** depuis un signet) : un contact pour le carnet à cet instant, déjà rempli de ce que le passage savait — satellite, mode, fréquences ↓ et ↑ au repos (lues en CAT, Doppler de cette seconde retiré, sinon celles du transpondeur), azimut et élévation, locator du passage. Les indicatifs déjà contactés sont proposés à la frappe ; **Rechercher** remplit nom, QTH et locator d'après le carnet puis QRZ.com. Reste le locator, les reports, le nom, le QTH, une note.
 
 ### Aller directement à un moment (à partir de la 20.79)
 
@@ -75,21 +86,17 @@ Deux éléments à moins de 5 s l'un de l'autre ne font qu'un tronçon.
 
 **Ralentir aussi sur l'activité entendue** (activé par défaut) : SatMe écoute le son du passage et repère où il y a une voix, une porteuse ou une image SSTV, même sans rien de noté. La lecture accélérée y repasse en vitesse normale (de 1 s avant à 2 s après), et une fine barre grise sous le curseur montre ces moments, avec les contacts, images, trames et signets dans leur couleur. Ce n'est pas le volume qui compte, mais la part de la bande de la voix face aux aigus, où vit le souffle ; le seuil s'adapte à chaque enregistrement. L'annonce vocale du début n'est jamais comptée. Le calcul se fait une fois par enregistrement, puis il est gardé à côté (`.activite`). Un enregistrement entièrement occupé, sans aucun souffle, ne montre rien : il n'y a rien à quoi le comparer.
 
-## Exporter ce qui est affiché
+## Partager
 
 <p><img src="images/fr-43-journal-export.webp" width="270" alt="Export"></p>
 
-La vue telle qu'affichée — ciel ou carte, avec son zoom — en :
+Onglet **Partager** de la fiche, un seul parcours (à partir de la 20.79) :
 
-- **Image** (l'instant du rejeu, ou la fin du passage) ;
-- **Vidéo** : en temps réel avec le son de l'enregistrement, ou dix fois plus vite sans, ou **accélérée comme le rejeu** (à partir de la 20.79 : muette là où elle file, le son autour des contacts, images et trames) ; très légère (480 px), légère (720 px) ou HD (1080 px) ;
-- **GIF** animé : le passage en une quinzaine de secondes, en boucle.
+1. **De quoi ?** **Tout le passage**, ou **Un moment** (un QSO entier…) : placer le rejeu au début et toucher **⇤ Début**, puis à la fin et toucher **Fin ⇥** ; une station du passage en un toucher pour le titre, modifiable. L'icône de partage d'un contact, d'une trame APRS ou d'un signet (onglet **Moments**) règle ce moment toute seule.
+2. **Sous quelle forme ?** **Image** (l'instant du rejeu), **Vidéo** (en temps réel avec le son, dix fois plus vite sans, ou **accélérée comme le rejeu** ; très légère 480 px, légère 720 px ou HD 1080 px), **GIF** animé (une quinzaine de secondes, en boucle) ou **Son** (WAV, que tout le monde peut écouter). Seules les options de cette forme s'affichent : **commencer par un titre** (satellite, heures UTC, la station de réception, logo SatMe — et pour un moment, son titre en grand : « QSO EA4XYZ », « APRS RS0ISS »), **finir sur un récapitulatif** (tout le passage).
+3. **Créer**, puis **Partager** ou **Enregistrer sur le téléphone**.
 
-Options : **commencer par un titre** (satellite, date et heure UTC, indicatif et locator de la station de réception, logo SatMe) et **finir sur un récapitulatif** (les images SSTV en plein écran, puis les images, les stations contactées et entendues, votre locator). Puis **Partager** ou **Enregistrer**.
-
-## Extrait d'un contact ou d'un signet (à partir de la 20.79)
-
-Dans **Moments**, l'icône de partage d'un contact ou d'un signet en fait un extrait, de « Commencer avant » à « Continuer après » : le **son** seul (WAV, que tout le monde peut écouter) ou une courte **vidéo** avec le ciel, le titre et le son. Puis **Partager** ou **Enregistrer** — pour envoyer à un correspondant l'enregistrement de votre QSO. L'extrait est pris dans l'enregistrement, même pour un contact noté après la fin du passage suivi ; s'il ne le couvre pas, un message le dit.
+La vue exportée est celle affichée — ciel ou carte, avec son zoom.
 
 ## Bilan du journal (à partir de la 20.79)
 
@@ -99,11 +106,19 @@ Onglet **Bilan** de la page : le total (passages, QSO et indicatifs, images SSTV
 
 **Retrouver d'anciens passages** (onglet **Retrouver**) cherche les passages de ce que SatMe a déjà gardé : les contacts du carnet, les images SSTV, les trames APRS relayées par l'ISS (7 derniers jours), les enregistrements. Un passage avec un contact, une image ou un enregistrement est proposé ; son son vient avec lui quand un enregistrement le couvre. La trajectoire est celle prévue (éléments d'aujourd'hui, depuis le locator de l'époque), marquée *reconstitué*.
 
+### Depuis le carnet en ligne (à partir de la 20.79)
+
+Onglet **Retrouver**, **Depuis le carnet en ligne (Wavelog / Cloudlog)** : la liste de vos **lieux de station** (chacun son locator), à cocher ; leurs contacts satellite sont lus (en lecture seule — une clé de lecture suffit), puis gardés par **période**, **satellite** et **locator de la station** ; **Chercher les passages** les reconstitue, à cocher aussi. Les contacts absents du téléphone entrent dans son carnet avec tout (mode, fréquences, reports, locators, azimut recalculé), **marqués déjà en ligne : ils ne repartent jamais**.
+
 Les enregistrements d'avant la 20.76 ne gardaient pas la durée de leur annonce vocale : elle est estimée (la durée du fichier moins le temps entre son nom et sa dernière écriture), si bien que le son et les images re-décodées reviennent à l'heure de leur réception.
+
+## Plusieurs fichiers son (à partir de la 20.79)
+
+Un passage peut avoir plusieurs enregistrements (arrêté puis relancé…). Onglet **Bilan** : **Fichiers son du passage**, dans l'ordre ; ✕ en retire un, **Ajouter un fichier son** propose ceux à moins de 3 h du passage. Le rejeu passe de l'un à l'autre tout seul (sans son entre deux) ; les extraits, la vidéo et l'activité entendue les prennent tous.
 
 ## Un passage en un fichier (à partir de la 20.79)
 
-Onglet **Partager** d'une fiche, **Fabriquer le fichier du passage** : le passage, son enregistrement et ses images SSTV dans un seul fichier `.zip`, à **partager** ou **enregistrer** — pour le garder ailleurs ou le donner à une autre station SatMe. Les images écartées n'y vont pas ; les signets du passage y vont ; les contacts du carnet et les trames APRS restent dans leur carnet.
+L'icône de **sauvegarde** en haut de la fiche, à côté du nom du satellite : le passage, son enregistrement, ses images SSTV et ses signets dans un seul fichier `.zip`, à **Partager** ou **Enregistrer sur le téléphone** — pour le garder ailleurs ou le donner à une autre station SatMe. Les images écartées n'y vont pas ; les contacts du carnet et les trames APRS restent dans leur carnet.
 
 <p><img src="images/fr-47-journal-file.webp" width="270" alt="Ce passage en un fichier"></p>
 

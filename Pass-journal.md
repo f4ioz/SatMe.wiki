@@ -12,14 +12,15 @@
 
 *The passes kept · the sky during the replay, an SSTV picture arriving · the map with the footprint and the RS0ISS card (ISS, 3 October).*
 
-From 20.79 the page is organised by theme, behind icons: **Passes**, **Summary**, **Find** (past passes, pass file, notification). A pass too: the sky or map and the replay stay on top, then **Moments** (contacts, pictures, APRS frames, bookmarks), **Replay** (accelerated replay, what shows), **Summary**, **Share** (exports, pass file, delete).
+From 20.79 the page is organised by theme, behind icons: **Passes**, **Summary**, **Find** (past passes, online log, pass file, notification). A pass too: the sky or map and the replay stay on top, then **Moments** (contacts, pictures, APRS frames, bookmarks), **Replay** (accelerated replay, what shows), **Summary**, **Share** (make a picture, a video, a GIF or a sound, of the whole pass or a moment; delete), and the save icon at the top for the pass file.
 
 ## What is kept
 
 A pass is kept when a satellite is followed (its page open) for at least a minute above the horizon:
 
 - the trajectory really followed, a point every 5 s;
-- the rig's frequencies as read over CAT, and where the antennas really pointed;
+- the rig's frequencies as read over CAT — one more point each time the rig is retuned through the passband (from 20.79) — and where the antennas really pointed;
+- the IC-9700's **S-meter**, read once a second during the pass, never while transmitting (from 20.79);
 - the recordings made during the pass, the station profile and the last station test.
 
 Found at their time and drawn on the pass: the **contacts** of the log, the **SSTV pictures**, the **APRS frames** (those relayed by the ISS in yellow). Kept on the phone only, the 500 most recent passes.
@@ -54,9 +55,19 @@ On both, a contact or an APRS frame is a point with its callsign; an **SSTV pict
 **Replay with the sound** when the recording is still on the phone (without it, ten times faster). The slider moves through the pass; position, frequencies and antennas follow.
 
 - An **SSTV picture** appears from its first line and is drawn as it arrives, then stays 3, 5 or 10 s once complete. Its size is set with a slider.
-- **Cards** for the log contact and the APRS station: callsign, name, town and country, locator and distance, mode and reports or the APRS comment. From the log, the APRS position, then QRZ.com when its credentials are set up. RS0ISS has its own: the ISS's digipeater.
+- **Cards** for the log contact and the APRS station: callsign, name, town and country, locator and distance, mode and reports or the APRS comment. Name and town come from any contact with that station (one imported from Wavelog has them), then the correspondents' memory; from the log, the APRS position, then QRZ.com when its credentials are set up. RS0ISS has its own: the ISS's digipeater.
 - **Log contacts** can be put back a few seconds (up to two minutes): logged after the contact ended, they then fall where they are heard.
 - Pictures: **received live**, **decoded again** or all; and one by one, ✓ or ✕ (the small mark in their corner).
+
+### RX frequency, S-meter, my square (from 20.79)
+
+During the replay, a **band at the bottom of the sky or the map** shows the **RX frequency** — at rest, where the rig was in the passband, as the log has it — and the **S-meter** as on the IC-9700 (S1 to 9 white, +20 to +60 red, the peak in yellow). Without a frequency read over CAT (a pass rebuilt, imported, or followed without CAT), the RX frequency is each log contact's own, from its time on. The S-meter exists only for passes followed with the IC-9700 under CAT.
+
+On the map, your station is a black point, and (option) **"F4IOZ · JN18FT"** is written on its left. All three are set in the **Replay** tab, **Also show**: S-meter, RX frequency, my square on the map — for the replay and for the video, where the S-meter shows at the moments of reception.
+
+### A contact from the journal (from 20.79)
+
+**+ Contact here**, next to the replay's time (or **To the log** from a bookmark): a contact for the log at that moment, already filled with what the pass knew — satellite, mode, ↓ and ↑ frequencies at rest (read over CAT with that second's Doppler taken off, else the transmitter's), azimuth and elevation, the pass's square. Callsigns already worked are offered as you type; **Look up** fills name, QTH and square from the log, then QRZ.com. Left to fill: square, reports, name, QTH, a note.
 
 ### Go straight to a moment (from 20.79)
 
@@ -75,21 +86,17 @@ Two items less than 5 s apart make one stretch.
 
 **Slow down on activity heard too** (on by default): SatMe listens to the pass's sound and finds where there is a voice, a carrier or an SSTV picture, even with nothing logged. The accelerated replay goes back to normal speed there (from 1 s before to 2 s after), and a thin grey bar under the slider shows those moments, with the contacts, pictures, frames and bookmarks in their colours. Not the loudness: the share of the voice band against the highs, where the hiss lives; the threshold follows each recording. The spoken header at the start never counts. Worked out once per recording, then kept next to it (`.activite`). A recording busy from start to end, with no hiss at all, shows nothing: there is nothing to compare it with.
 
-## Export what is shown
+## Share
 
 <p><img src="images/en-43-journal-export.webp" width="270" alt="Export"></p>
 
-The view as shown — sky or map, as zoomed — as:
+A pass's **Share** tab, one path (from 20.79):
 
-- a **Picture** (the moment replayed, or the end of the pass);
-- a **Video**: real time with the recording's sound, or ten times faster without, or **accelerated as the replay** (from 20.79: silent where it rushes, the sound around contacts, pictures and frames); very light (480 px), light (720 px) or HD (1080 px);
-- an animated **GIF**: the pass in about fifteen seconds, looping.
+1. **Of what?** **The whole pass**, or **A moment** (a whole QSO…): put the replay at its start and tap **⇤ Start**, then at its end and tap **End ⇥**; one of the pass's stations in a tap for the title, editable. The share icon of a contact, an APRS frame or a bookmark (**Moments** tab) sets that moment by itself.
+2. **In which form?** **Picture** (the moment replayed), **Video** (real time with the sound, ten times faster without, or **accelerated as the replay**; very light 480 px, light 720 px or HD 1080 px), animated **GIF** (about fifteen seconds, looping) or **Sound** (WAV, playable anywhere). Only that form's options show: **open on a title** (satellite, UTC times, the receiving station, the SatMe logo — and for a moment, its own title in large: "QSO EA4XYZ", "APRS RS0ISS"), **end on a summary** (the whole pass).
+3. **Make**, then **Share** or **Save on the phone**.
 
-Options: **open on a title** (satellite, UTC date and time, the receiving station's callsign and locator, the SatMe logo) and **end on a summary** (the SSTV pictures full screen, then the pictures, the stations worked and heard, your locator). Then **Share** or **Save**.
-
-## Extract of a contact or a bookmark (from 20.79)
-
-In **Moments**, the share icon of a contact or a bookmark makes an extract, from "Start before" to "Go on after": the **sound** alone (WAV, playable anywhere) or a short **video** with the sky, the title and the sound. Then **Share** or **Save** — to send a correspondent the recording of your QSO. The extract comes from the recording, even for a contact logged after the pass followed ended; when the recording does not cover it, a message says so.
+What is exported is the view as shown — sky or map, as zoomed.
 
 ## Journal summary (from 20.79)
 
@@ -99,11 +106,19 @@ The page's **Summary** tab: the totals (passes, contacts and callsigns, SSTV pic
 
 **Find past passes** (**Find** tab) looks for the passes of what SatMe already kept: the log's contacts, the SSTV pictures, the APRS frames relayed by the ISS (last 7 days), the recordings. A pass with a contact, a picture or a recording is offered; its sound comes with it when a recording covers it. The trajectory is the predicted one (today's elements, from the locator of the time), marked *rebuilt*.
 
+### From the online log (from 20.79)
+
+**Find** tab, **From the online log (Wavelog / Cloudlog)**: your **station locations** listed (each with its square), to tick; their satellite contacts are read (read only — a read key is enough), then kept by **period**, **satellite** and **station square**; **Find the passes** rebuilds them, to tick too. Contacts missing from the phone go into its log with everything (mode, frequencies, reports, squares, azimuth recomputed), **marked as already online: never sent back**.
+
 Recordings made before 20.76 did not keep the length of their spoken header: it is estimated (the file's length less the time between its name and its last write), so the sound and the pictures decoded again from them come back to the time they were received.
+
+## Several sound files (from 20.79)
+
+A pass may have several recordings (stopped, then started again…). **Summary** tab: **Sound files of the pass**, in order; ✕ removes one, **Add a sound file** offers those within 3 h of the pass. The replay goes from one to the next by itself (silent in between); extracts, the video and the activity heard take them all.
 
 ## A pass in one file (from 20.79)
 
-In a pass's **Share** tab, **Make the pass file**: the pass, its recording and its SSTV pictures in one `.zip` file, to **share** or **save** — to keep it elsewhere or give it to another SatMe station. Pictures set aside are left out; the pass's bookmarks go with it; the log's contacts and the APRS frames stay in their log.
+The **save** icon at the top of the pass, next to the satellite's name: the pass, its recording, its SSTV pictures and its bookmarks in one `.zip` file, to **Share** or **Save on the phone** — to keep it elsewhere or give it to another SatMe station. Pictures set aside are left out; the log's contacts and the APRS frames stay in their log.
 
 <p><img src="images/en-47-journal-file.webp" width="270" alt="This pass in one file"></p>
 
