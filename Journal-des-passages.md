@@ -40,6 +40,8 @@ Ouvrir ou quitter la page en plein passage n'en fait qu'une fiche. À la fin, un
 
 Pendant un passage, le **drapeau ⚑** violet — sur la ligne du passage, à côté de l'agenda, et en haut de la [saisie d'un contact](Carnet-de-trafic) — marque le moment : un indicatif entendu mais pas noté, un signal étrange. Rien n'est écrit au carnet ; un mot confirme l'heure. Le signet est un point violet sur le ciel et la carte, listé dans **Moments** (on y saute, on le retire d'un ✕), la lecture accélérée ralentit autour comme pour un contact, et il voyage dans le fichier du passage.
 
+Après le passage, le **crayon** d'un signet permet d'y écrire ce qui a été entendu (« EA4… appelait CQ ») : la note s'affiche à côté du ⚑ sur le ciel et la carte. Si c'était un contact, **Au carnet** l'y inscrit, avec son indicatif et son locator, à l'heure du signet (azimut et élévation recalculés), et le signet s'efface.
+
 ## Ciel ou carte
 
 - **Ciel** : le passage suivi (trait plein) face à la prévision (pointillés), cadré sur la trajectoire — un passage bas est agrandi. Pincer pour zoomer, glisser pour se déplacer, double toucher pour revenir ; **Tout le ciel**.
@@ -70,6 +72,8 @@ Option sous le rejeu, ×5, ×10, ×20 ou ×50 : le rejeu file sans le son là o�
 - un **signet** : comme un contact.
 
 Deux éléments à moins de 5 s l'un de l'autre ne font qu'un tronçon.
+
+**Ralentir aussi sur l'activité entendue** (activé par défaut) : SatMe écoute le son du passage et repère où il y a une voix, une porteuse ou une image SSTV, même sans rien de noté. La lecture accélérée y repasse en vitesse normale (de 1 s avant à 2 s après), et une fine barre grise sous le curseur montre ces moments, avec les contacts, images, trames et signets dans leur couleur. Ce n'est pas le volume qui compte, mais la part de la bande de la voix face aux aigus, où vit le souffle ; le seuil s'adapte à chaque enregistrement. L'annonce vocale du début n'est jamais comptée. Le calcul se fait une fois par enregistrement, puis il est gardé à côté (`.activite`). Un enregistrement entièrement occupé, sans aucun souffle, ne montre rien : il n'y a rien à quoi le comparer.
 
 ## Exporter ce qui est affiché
 

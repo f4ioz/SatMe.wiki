@@ -40,6 +40,8 @@ Opening or leaving the page mid-pass still makes one entry. At its end a quiet n
 
 During a pass, the purple **flag ⚑** — on the pass line, next to the calendar, and at the top of the [contact entry](Logbook) — marks the moment: a callsign heard but not logged, an odd signal. Nothing is written to the log; a word confirms the time. The bookmark is a purple point on the sky and the map, listed in **Moments** (jump to it, remove it with ✕), the accelerated replay slows down around it as for a contact, and it travels in the pass file.
 
+After the pass, a bookmark's **pencil** lets you write what was heard ("EA4… calling CQ"): the note shows next to the ⚑ on the sky and the map. If it was a contact, **To the log** enters it there, with its callsign and locator, at the bookmark's time (azimuth and elevation recomputed), and the bookmark goes away.
+
 ## Sky or map
 
 - **Sky**: the pass as followed (solid) against the prediction (dashed), framed on the trajectory — a low pass is enlarged. Pinch to zoom, drag to move, double tap to come back; **Whole sky**.
@@ -70,6 +72,8 @@ An option under the replay, ×5, ×10, ×20 or ×50: the replay rushes without s
 - a **bookmark**: as a contact.
 
 Two items less than 5 s apart make one stretch.
+
+**Slow down on activity heard too** (on by default): SatMe listens to the pass's sound and finds where there is a voice, a carrier or an SSTV picture, even with nothing logged. The accelerated replay goes back to normal speed there (from 1 s before to 2 s after), and a thin grey bar under the slider shows those moments, with the contacts, pictures, frames and bookmarks in their colours. Not the loudness: the share of the voice band against the highs, where the hiss lives; the threshold follows each recording. The spoken header at the start never counts. Worked out once per recording, then kept next to it (`.activite`). A recording busy from start to end, with no hiss at all, shows nothing: there is nothing to compare it with.
 
 ## Export what is shown
 
