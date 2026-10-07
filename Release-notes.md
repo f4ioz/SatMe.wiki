@@ -4,6 +4,12 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
+## 20.80
+
+- **The pass journal on the PC**, see [Pass journal](Pass-journal#the-journal-on-the-pc-from-2080): turn on the control desk, open the address it shows (USB cable or Wi-Fi, same code). The passes replayed large with their sound, on the sky or an OpenStreetMap map (footprint, your station, the stations worked or heard linked to the satellite); the moment with the RX frequency, the S-meter, the SSTV picture arriving and the station's card; a timeline to click, drag (a whole QSO) and zoom; accelerated replay and its options; the sound, a picture, a video, a GIF or the pass file made by the phone and downloaded on the PC.
+- **The SSTV sheet on the PC**, see [SSTV](SSTV#the-sheet-on-the-pc-from-2080): the template large and framed to the screen, boxes and texts moved with the mouse or the arrow keys, pictures dragged into the boxes, texts typed, a template imported from the PC, the sheet downloaded at full resolution.
+- The control desk's page is tighter; the desk, the sheet and the journal are linked, under one code.
+
 ## 20.79
 
 - **Pass journal**, see [Pass journal](Pass-journal):

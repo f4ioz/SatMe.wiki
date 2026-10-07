@@ -4,6 +4,12 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
+## 20.80
+
+- **Le journal des passages sur le PC**, voir [Journal des passages](Journal-des-passages#le-journal-sur-le-pc-à-partir-de-la-2080) : active le poste de commande, ouvre l'adresse qu'il affiche (câble USB ou Wi-Fi, même code). Les passages rejoués en grand avec leur son, sur le ciel ou une carte OpenStreetMap (empreinte, ta station, les stations contactées ou entendues reliées au satellite) ; le moment avec la fréquence RX, le S-mètre, l'image SSTV qui arrive et la fiche de la station ; une frise à cliquer, glisser (un QSO entier) et zoomer ; la lecture accélérée et ses réglages ; le son, une image, une vidéo, un GIF ou le fichier du passage fabriqués par le téléphone et téléchargés sur le PC.
+- **La planche SSTV sur le PC**, voir [Images SSTV](Images-SSTV#la-planche-sur-le-pc-à-partir-de-la-2080) : le modèle en grand, encadré à la taille de l'écran, cases et textes déplacés à la souris ou aux flèches, images glissées dans les cases, textes tapés au clavier, modèle importé depuis le PC, planche téléchargée en pleine résolution.
+- La page du poste de commande est plus compacte ; le pupitre, la planche et le journal sont reliés, sous un seul code.
+
 ## 20.79
 
 - **Journal des passages**, voir [Journal des passages](Journal-des-passages) :

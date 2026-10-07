@@ -38,7 +38,7 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 
 ## Référence
 
-- [Nouveautés, version par version](Nouveautes) — version actuelle : **20.79**
+- [Nouveautés, version par version](Nouveautes) — version actuelle : **20.80**
 - [Serveur GP SatMe](Serveur-GP-SatMe) — le relais d'éléments qu'utilise SatMe, et comment héberger le tien
 - [FAQ et dépannage](FAQ-fr)
 - [Confidentialité](Confidentialite)
