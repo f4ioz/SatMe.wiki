@@ -50,6 +50,14 @@ Le moment qui t'a plu devient une **image**, une **vidéo avec son son**, un **G
 
 Un passage entier tient aussi dans **un seul fichier** — son, images, signets et, si tu le veux, ses contacts — pour le garder ailleurs ou le donner à une autre station SatMe, qui le rejouera comme tu l'as vécu.
 
+## Sur grand écran aussi
+
+Branche le téléphone au PC (ou partage le même Wi-Fi), ouvre l'adresse qu'il affiche : le **journal des passages** se rejoue en grand — la carte avec l'empreinte et les stations contactées, le S-mètre, l'image SSTV qui arrive, une frise à cliquer et à glisser pour choisir un QSO entier — et la **planche SSTV** se fait à la souris. Le téléphone fabrique la vidéo, le GIF ou la planche ; le PC les télécharge. Rien à installer.
+
+<p align="center">
+<img src="images/fr-61-journal-pc.webp" width="720" alt="Le journal des passages sur le PC : le passage de l'ISS sur la carte, une image SSTV qui arrive, la frise">
+</p>
+
 ## En trafic, SatMe fait le travail
 
 - **Doppler** des deux côtés, transpondeurs linéaires et FM, le poste réglé **avant** que le satellite se lève : IC-9700, TH-D72, FT-817, IC-705, une clé SDR.

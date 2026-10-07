@@ -56,6 +56,8 @@ Au QRA, saisis tes contacts dans Wavelog en choisissant la radio **SatMe** : sat
 
 **Paramètres › Partage et écoute** : ouvre l'adresse affichée dans le navigateur d'un PC du même réseau, puis tape le code. Rien à installer. Depuis le PC, tu notes tes contacts sur un vrai clavier, tu suis le passage, tu enregistres et tu changes de satellite. Pendant la frappe, le pupitre signale un **nouveau carré**, un carré déjà travaillé ou confirmé, et un doublon sur le même satellite en 24 h. Il liste aussi les contacts des dernières 24 h, que l'on peut corriger, mettre en pause ou supprimer, et les prochains passages.
 
+À partir de la 20.80, deux pages de plus sous le même code, en lien en haut du pupitre : la [planche SSTV](Images-SSTV#la-planche-sur-le-pc-à-partir-de-la-2080) faite à la souris, et le [journal des passages](Journal-des-passages#le-journal-sur-le-pc-à-partir-de-la-2080) rejoué en grand, sur le ciel ou une carte, avec son son. Le téléphone peut être branché au PC par son câble USB (**partage de connexion USB**) : pas besoin de Wi-Fi.
+
 ## Fiches PDF et sauvegarde
 
 - **PDF** : dans **⋮ › Sélection pour export**, coche des passages, puis PDF ; choisis **Cochés seulement** ou les 1 à 20 prochains passages de chaque satellite sélectionné. Une fiche imprimable, six passages par page A4, avec carte polaire, fréquences RX/TX, bande passante ou CTCSS. Voir [Passages et suivi](Passages-et-suivi).

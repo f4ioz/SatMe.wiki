@@ -50,6 +50,14 @@ The moment you liked becomes a **picture**, a **video with its sound**, a **GIF*
 
 A whole pass also fits in **one file** — sound, pictures, bookmarks and, if you wish, its contacts — to keep it elsewhere or give it to another SatMe station, who will replay it as you lived it.
 
+## On a big screen too
+
+Plug the phone into the PC (or share the same Wi-Fi), open the address it shows: the **pass journal** replays large — the map with the footprint and the stations worked, the S-meter, the SSTV picture arriving, a timeline to click and drag to pick a whole QSO — and the **SSTV sheet** is laid out with the mouse. The phone makes the video, the GIF or the sheet; the PC downloads them. Nothing to install.
+
+<p align="center">
+<img src="images/en-61-journal-pc.webp" width="720" alt="The pass journal on the PC: the ISS pass on the map, an SSTV picture arriving, the timeline">
+</p>
+
 ## On the air, SatMe does the work
 
 - **Doppler** on both sides, linear transponders and FM, the rig tuned **before** the satellite rises: IC-9700, TH-D72, FT-817, IC-705, an SDR dongle.

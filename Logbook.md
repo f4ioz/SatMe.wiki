@@ -56,6 +56,8 @@ At home, enter your contacts in Wavelog choosing the **SatMe** radio: satellite,
 
 **Settings › Share and listen**: open the address shown in a PC browser on the same network and type the code. Nothing to install. From the PC you can log contacts on a real keyboard, follow the pass, record and switch satellite. While typing, the desk flags a **new square**, a square already worked or confirmed, and a duplicate on the same satellite within 24 h. The desk also lists the last 24 h of contacts, where you can fix, hold back or delete one, and the coming passes.
 
+From 20.80, two more pages under the same code, linked at the top of the desk: the [SSTV sheet](SSTV#the-sheet-on-the-pc-from-2080) laid out with the mouse, and the [pass journal](Pass-journal#the-journal-on-the-pc-from-2080) replayed large, on the sky or a map, with its sound. The phone can be plugged into the PC by its USB cable (**USB tethering**): no Wi-Fi needed.
+
 ## PDF sheets and backup
 
 - **PDF**: in **⋮ › Selection for export**, tick passes, then PDF; choose **Ticked only** or the next 1 to 20 passes of each selected satellite. A printable sheet, six passes per A4 page, with polar plot, RX/TX frequencies, passband or CTCSS. See [Passes and tracking](Passes-and-tracking).
