@@ -4,6 +4,22 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
+## 20.79
+
+- **Journal des passages**, voir [Journal des passages](Journal-des-passages) :
+  - passages gardés **même page fermée** (SSTV automatique, chaque passage en CAT, enregistrement laissé en route), avec une notification discrète qui ouvre le passage ;
+  - **signets** ⚑ pendant le passage, avec une note, ou mis au carnet à leur heure ;
+  - le **S-mètre** de l'IC-9700 (lu une fois par seconde, jamais en émission) et la **fréquence RX** au repos, au rejeu et dans la vidéo ; ton locator écrit sur la carte ;
+  - **aller directement à un moment** (un indicatif, une image, une trame, un signet) ; **lecture accélérée** (×5 à ×50) qui ralentit autour de ce qui est consigné et là où quelque chose a été entendu ;
+  - **+ Contact ici** : un contact pour le carnet à n'importe quel moment du passage, rempli avec ce que le passage savait ;
+  - plusieurs enregistrements pour un passage ; l'onglet **Bilan** avec la carte de toutes les stations contactées et entendues ;
+  - la page par thème, derrière des icônes ; un rejeu fluide sur le téléphone, S-mètre affiché.
+- **Passages retrouvés depuis Wavelog / Cloudlog** par lieu de station, date, satellite et locator ; les contacts manquants ajoutés au carnet du téléphone, marqués déjà en ligne. Une station sur une ligne de carrés (« JN06,JN16 ») a son point entre ses carrés.
+- **Partager**, en un seul parcours : le passage entier ou un moment (un QSO entier), en image, vidéo avec son son, GIF ou son. **Un passage en un fichier** (icône de sauvegarde) : son, images, signets, ses contacts si tu le veux, pour qu'une autre station SatMe le rejoue — chaque fichier garde son heure.
+- **CAT** connecté tout seul : il reste activé et n'ouvre le port qu'une fois ; un poste muet 15 s voit sa liaison rouverte. Voir [Pilotage du poste (CAT)](Pilotage-CAT).
+- **Enregistrement › Place prise sur le téléphone** : les enregistrements de plus de 30 jours qui ne servent à rien, proposés à la suppression.
+- « Antennes » au lieu de « mât » partout.
+
 ## 20.78
 
 - **Enregistrer chaque passage en CAT** ne passe plus pour la SSTV automatique : plus d'avertissement « SSTV automatique » en changeant de satellite, la case SSTV automatique reste décochée, le transpondeur du satellite n'est pas touché, la notification porte son nom (« … : enregistrement de chaque passage (CAT) »). Voir [Enregistrement audio](Enregistrement-audio).

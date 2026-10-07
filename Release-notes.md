@@ -4,6 +4,22 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
+## 20.79
+
+- **Pass journal**, see [Pass journal](Pass-journal):
+  - passes kept **even with their page closed** (automatic SSTV, every pass under CAT, a recording left running), with a quiet notification that opens the pass;
+  - **bookmarks** ⚑ during the pass, with a note, or put into the log at their time;
+  - the IC-9700's **S-meter** (read once a second, never while transmitting) and the **RX frequency** at rest, on the replay and in the video; your square written on the map;
+  - **go straight to a moment** (a callsign, a picture, a frame, a bookmark); **accelerated replay** (×5 to ×50) that slows down around what was logged and where something was heard;
+  - **+ Contact here**: a contact for the log at any moment of the pass, filled with what the pass knew;
+  - several recordings for one pass; the **Summary** tab with a map of every station worked and heard;
+  - the page by theme, behind icons; a smooth replay on the phone, S-meter shown.
+- **Passes found from Wavelog / Cloudlog** by station location, date, satellite and square; the missing contacts added to the phone's log, marked as already online. A station on a grid line ("JN06,JN16") has its point between its squares.
+- **Share**, one path: the whole pass or a moment (a whole QSO), as a picture, a video with its sound, a GIF or a sound. **A pass in one file** (save icon): sound, pictures, bookmarks, its contacts if you wish, for another SatMe station to replay — each file keeps its time.
+- **CAT** connected by itself stays on and opens the port once; a rig silent for 15 s gets its link reopened. See [Rig control (CAT)](Rig-control-CAT).
+- **Recording › Room taken on the phone**: recordings older than 30 days that nothing uses, offered for deletion.
+- "Antennas" instead of "mast" everywhere.
+
 ## 20.78
 
 - **Record every pass under CAT** no longer passes for automatic SSTV: no "automatic SSTV" warning on changing satellite, the automatic SSTV box left unticked, the satellite's transmitter left alone, a notification in its own name ("… : every pass recorded (CAT)"). See [Audio recording](Audio-recording).
