@@ -13,6 +13,8 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 <img src="images/en-19-aprs-map.webp" width="200" alt="APRS map">
 </p>
 
+**New here? [Why SatMe](Why-SatMe)** — a real ISS pass, its pictures, its sound, and what SatMe does on the air.
+
 ## Start here
 
 1. [Installation](Installation) — Google Play, permissions, first launch

@@ -13,6 +13,8 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 <img src="images/fr-19-aprs-map.webp" width="200" alt="Carte APRS">
 </p>
 
+**Tu découvres ? [Pourquoi SatMe](Pourquoi-SatMe)** — un vrai passage de l'ISS, ses images, son son, et ce que SatMe fait en trafic.
+
 ## Pour commencer
 
 1. [Installer SatMe](Installer-SatMe) — Google Play, autorisations, premier lancement

@@ -63,13 +63,27 @@ Sur les deux, un contact ou une trame APRS est un point avec son indicatif ; une
 
 Pendant le rejeu, un **bandeau en bas du ciel ou de la carte** montre la **fréquence RX** — au repos, là où le poste était dans la bande passante, comme dans le carnet — et le **S-mètre** comme sur l'IC-9700 (S1 à 9 en blanc, +20 à +60 en rouge, la crête en jaune). Sans fréquence lue en CAT (passage reconstitué, importé, ou suivi sans CAT), la fréquence RX est celle de chaque contact du carnet, à partir de son heure. Le S-mètre n'existe que pour les passages suivis avec l'IC-9700 en CAT.
 
-Sur la carte, votre station est un point noir, et (option) **« F4IOZ · JN18FT »** est écrit à sa gauche. Les trois se règlent dans l'onglet **Rejeu**, **Afficher aussi** : S-mètre, fréquence RX, mon locator sur la carte — pour le rejeu comme pour la vidéo, où le S-mètre apparaît aux moments de réception.
+<p>
+<img src="images/fr-53-journal-smeter-sky.webp" width="270" alt="RS-44 rejoué : le S-mètre et la fréquence RX sous le ciel">
+<img src="images/fr-54-journal-smeter-map.webp" width="270" alt="RS-44 rejoué sur la carte">
+</p>
+
+*RS-44, 6 octobre : S5 à 21 h 35, RX 435,6375 MHz au repos.*
+
+Sur la carte, votre station est un point noir, et (option) **« F4IOZ · JN18FT »** est écrit à sa gauche. Une station sur une ligne ou un coin de carrés (**« JN06,JN16 »**, comme Wavelog le donne) a son point au milieu de ses carrés. Les trois se règlent dans l'onglet **Rejeu**, **Afficher aussi** : S-mètre, fréquence RX, mon locator sur la carte — pour le rejeu comme pour la vidéo, où le S-mètre apparaît aux moments de réception.
 
 ### Un contact depuis le journal (à partir de la 20.79)
 
 **+ Contact ici**, à côté de l'heure du rejeu (ou **Au carnet** depuis un signet) : un contact pour le carnet à cet instant, déjà rempli de ce que le passage savait — satellite, mode, fréquences ↓ et ↑ au repos (lues en CAT, Doppler de cette seconde retiré, sinon celles du transpondeur), azimut et élévation, locator du passage. Les indicatifs déjà contactés sont proposés à la frappe ; **Rechercher** remplit nom, QTH et locator d'après le carnet puis QRZ.com. Reste le locator, les reports, le nom, le QTH, une note.
 
 ### Aller directement à un moment (à partir de la 20.79)
+
+<p>
+<img src="images/fr-52-journal-iss-moments.webp" width="270" alt="Le passage de l'ISS : une image Robot 36 qui arrive, les quatre images dans Moments">
+<img src="images/fr-51-journal-iss-map.webp" width="270" alt="Le même passage de l'ISS sur la carte">
+</p>
+
+*ISS, 4 octobre : quatre images Robot 36 ; en toucher une rejoue le passage là où elle commençait à arriver.*
 
 Dans l'onglet **Moments** de la fiche, toucher un **indicatif** (contacts du carnet), une **image SSTV**, une **trame APRS** ou un **signet** lance le rejeu juste avant, avec le son, et ramène la vue en haut. **Commencer avant** règle de combien (0 à 60 s, 10 s par défaut) pour un contact ou une trame ; une image démarre 1 s avant le début de sa réception.
 
@@ -88,7 +102,7 @@ Deux éléments à moins de 5 s l'un de l'autre ne font qu'un tronçon.
 
 ## Partager
 
-<p><img src="images/fr-43-journal-export.webp" width="270" alt="Export"></p>
+<p><img src="images/fr-55-journal-export-iss.webp" width="360" alt="Une image faite par SatMe : l'ISS au-dessus de l'Europe, l'image SSTV qui arrive"></p>
 
 Onglet **Partager** de la fiche, un seul parcours (à partir de la 20.79) :
 
@@ -118,7 +132,7 @@ Un passage peut avoir plusieurs enregistrements (arrêté puis relancé…). Ong
 
 ## Un passage en un fichier (à partir de la 20.79)
 
-L'icône de **sauvegarde** en haut de la fiche, à côté du nom du satellite : le passage, son enregistrement, ses images SSTV et ses signets dans un seul fichier `.zip`, à **Partager** ou **Enregistrer sur le téléphone** — pour le garder ailleurs ou le donner à une autre station SatMe. Les images écartées n'y vont pas ; les contacts du carnet et les trames APRS restent dans leur carnet.
+L'icône de **sauvegarde** en haut de la fiche, à côté du nom du satellite : le passage, son enregistrement, ses images SSTV et ses signets dans un seul fichier `.zip`, à **Partager** ou **Enregistrer sur le téléphone** — pour le garder ailleurs ou le donner à une autre station SatMe. Les images écartées n'y vont pas ; les trames APRS restent dans leur carnet. **Avec ses contacts** (case dans la même fenêtre, décochée par défaut) : les contacts du passage partent aussi, sans leur courriel ; l'autre téléphone les montre avec le passage, jamais dans son propre carnet.
 
 <p><img src="images/fr-47-journal-file.webp" width="270" alt="Ce passage en un fichier"></p>
 

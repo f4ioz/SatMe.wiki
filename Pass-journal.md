@@ -63,13 +63,27 @@ On both, a contact or an APRS frame is a point with its callsign; an **SSTV pict
 
 During the replay, a **band at the bottom of the sky or the map** shows the **RX frequency** — at rest, where the rig was in the passband, as the log has it — and the **S-meter** as on the IC-9700 (S1 to 9 white, +20 to +60 red, the peak in yellow). Without a frequency read over CAT (a pass rebuilt, imported, or followed without CAT), the RX frequency is each log contact's own, from its time on. The S-meter exists only for passes followed with the IC-9700 under CAT.
 
-On the map, your station is a black point, and (option) **"F4IOZ · JN18FT"** is written on its left. All three are set in the **Replay** tab, **Also show**: S-meter, RX frequency, my square on the map — for the replay and for the video, where the S-meter shows at the moments of reception.
+<p>
+<img src="images/en-53-journal-smeter-sky.webp" width="270" alt="RS-44 replayed: the S-meter and the RX frequency under the sky">
+<img src="images/en-54-journal-smeter-map.webp" width="270" alt="RS-44 replayed on the map">
+</p>
+
+*RS-44, 6 October: S5 at 21:35, RX 435.6375 MHz at rest.*
+
+On the map, your station is a black point, and (option) **"F4IOZ · JN18FT"** is written on its left. A station on a line or a corner between squares (**"JN06,JN16"**, as Wavelog gives it) has its point in the middle of its squares. All three are set in the **Replay** tab, **Also show**: S-meter, RX frequency, my square on the map — for the replay and for the video, where the S-meter shows at the moments of reception.
 
 ### A contact from the journal (from 20.79)
 
 **+ Contact here**, next to the replay's time (or **To the log** from a bookmark): a contact for the log at that moment, already filled with what the pass knew — satellite, mode, ↓ and ↑ frequencies at rest (read over CAT with that second's Doppler taken off, else the transmitter's), azimuth and elevation, the pass's square. Callsigns already worked are offered as you type; **Look up** fills name, QTH and square from the log, then QRZ.com. Left to fill: square, reports, name, QTH, a note.
 
 ### Go straight to a moment (from 20.79)
+
+<p>
+<img src="images/en-52-journal-iss-moments.webp" width="270" alt="The ISS pass: a Robot 36 picture arriving, the four pictures in Moments">
+<img src="images/en-51-journal-iss-map.webp" width="270" alt="The same ISS pass on the map">
+</p>
+
+*ISS, 4 October: four Robot 36 pictures; tapping one replays the pass from where it started arriving.*
 
 In a pass's **Moments** tab, tapping a **callsign** (log contacts), an **SSTV picture**, an **APRS frame** or a **bookmark** starts the replay just before it, with the sound, and brings the view back to the top. **Start before** sets how long (0 to 60 s, 10 s by default) for a contact or a frame; a picture starts 1 s before its reception began.
 
@@ -88,7 +102,7 @@ Two items less than 5 s apart make one stretch.
 
 ## Share
 
-<p><img src="images/en-43-journal-export.webp" width="270" alt="Export"></p>
+<p><img src="images/en-55-journal-export-iss.webp" width="360" alt="A picture made by SatMe: the ISS over Europe, the SSTV picture arriving"></p>
 
 A pass's **Share** tab, one path (from 20.79):
 
@@ -118,7 +132,7 @@ A pass may have several recordings (stopped, then started again…). **Summary**
 
 ## A pass in one file (from 20.79)
 
-The **save** icon at the top of the pass, next to the satellite's name: the pass, its recording, its SSTV pictures and its bookmarks in one `.zip` file, to **Share** or **Save on the phone** — to keep it elsewhere or give it to another SatMe station. Pictures set aside are left out; the log's contacts and the APRS frames stay in their log.
+The **save** icon at the top of the pass, next to the satellite's name: the pass, its recording, its SSTV pictures and its bookmarks in one `.zip` file, to **Share** or **Save on the phone** — to keep it elsewhere or give it to another SatMe station. Pictures set aside are left out; the APRS frames stay in their log. **With its contacts** (box in the same window, unticked by default): the pass's contacts go too, without their email; the other phone shows them with the pass, never in its own log.
 
 <p><img src="images/en-47-journal-file.webp" width="270" alt="This pass in one file"></p>
 

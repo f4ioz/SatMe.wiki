@@ -2,6 +2,7 @@
 
 🇬🇧 **English**
 - [Home](Home)
+- [Why SatMe](Why-SatMe)
 - [Installation](Installation)
 - [Getting started](Getting-started)
 - [Passes and tracking](Passes-and-tracking)
@@ -22,6 +23,7 @@
 
 🇫🇷 **Français**
 - [Accueil](Accueil)
+- [Pourquoi SatMe](Pourquoi-SatMe)
 - [Installer SatMe](Installer-SatMe)
 - [Premiers pas](Premiers-pas)
 - [Passages et suivi](Passages-et-suivi)
