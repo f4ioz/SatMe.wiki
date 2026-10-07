@@ -95,6 +95,20 @@ Touchez une image pour la voir. Chaque image reçue à partir de la 20.76 garde 
 
 Les modèles sont gardés, prêts pour la série suivante.
 
+### La planche sur le PC (à partir de la 20.80)
+
+Sur un grand écran, à la souris : les mêmes planches, faites depuis le PC. Activez le **poste de commande** (**Réglages › Partage et écoute › Partage**, sous la diffusion) : sous son adresse, **Planche SSTV sur le PC** donne la même adresse suivie de `planche`, à ouvrir dans le navigateur du PC avec le même code à six chiffres — ou le lien **Planche SSTV** en haut du poste de commande. Le téléphone peut être branché au PC par son câble USB (**partage de connexion USB** dans les réglages d'Android) : ni Wi-Fi ni internet nécessaires.
+
+<p><img src="images/fr-60-planche-pc.webp" width="800" alt="La planche SSTV dans le navigateur du PC : le modèle en grand, les images de l'ISS à droite"></p>
+
+- Le modèle en grand, ses cases et ses textes entourés : cliquez-en un, **glissez-le**, son coin en bas à droite l'agrandit ; les **flèches du clavier** le déplacent d'un petit pas (Maj : un grand pas), ou tapez sa position en %.
+- **Images** : glissez-en une de la galerie sur une case, ou choisissez une case puis cliquez une image ; **Remplir par ordre de réception**, d'un satellite ou de tous. Ce qui manque à la série est écrit sous la planche.
+- **Textes** : indicatif, nom, locator, dates et titre tapés au clavier ; textes libres, leur couleur et leur fond.
+- **Importer un modèle** directement depuis le PC (un JPEG ou un PNG, 25 Mo au plus) : le téléphone trouve ses cases et ses cadres, comme à l'import sur le téléphone.
+- **Télécharger la planche (PNG)** : fabriquée par le téléphone en pleine résolution et enregistrée sur le PC.
+
+Ce que montre la page est dessiné par le téléphone, avec le dessin même de son écran : la planche téléchargée est celle qu'on a vue. Tout est enregistré sur le téléphone au fur et à mesure, prêt aussi sur le téléphone. Rien ne peut être supprimé depuis le PC : un modèle se supprime sur le téléphone seulement.
+
 ## Avec la clé SDR
 
 Une clé RTL-SDR sur le téléphone reçoit l'ISS directement, suit le Doppler et décode le SSTV en direct — sans poste. Voir [Extensions](Extensions-fr).

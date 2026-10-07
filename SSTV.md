@@ -95,6 +95,20 @@ Tap a picture to see it. Each picture received from 20.76 on keeps **its own sou
 
 Templates are kept, ready for the next series.
 
+### The sheet on the PC (from 20.80)
+
+On a big screen, with the mouse: the same sheets, made from the PC. Turn on the **control desk** (**Settings › Share and listen › Share**, under the broadcast): below its address, **SSTV sheet on the PC** gives the same address followed by `planche`, opened in the PC's browser with the same six-digit code — or the **SSTV sheet** link at the top of the control desk. The phone can be plugged into the PC by its USB cable (**USB tethering** in Android's settings): no Wi-Fi, no internet needed.
+
+<p><img src="images/en-60-planche-pc.webp" width="800" alt="The SSTV sheet in the PC's browser: the template large, the ISS pictures on the right"></p>
+
+- The template large, its boxes and texts outlined: click one, **drag** it, its bottom-right corner resizes it; the **arrow keys** nudge it (Shift: a bigger step), or type its position in %.
+- **Pictures**: drag one from the gallery onto a box, or pick a box then click a picture; **Fill in order of reception**, one satellite or all. What the series still misses is written under the sheet.
+- **Texts**: callsign, name, locator, dates and title typed on the keyboard; free texts, their colour and background.
+- **Import a template** straight from the PC (a JPEG or PNG, 25 MB at most): the phone finds its boxes and frames, as when imported on the phone.
+- **Download the sheet (PNG)**: made by the phone at full resolution and saved on the PC.
+
+What the page shows is drawn by the phone, with the very drawing of its own screen: the sheet downloaded is the one seen. Everything is saved on the phone as you go, ready on the phone too. Nothing can be deleted from the PC: a template is deleted on the phone only.
+
 ## With the SDR dongle
 
 An RTL-SDR dongle on the phone receives the ISS directly, tracks the Doppler and decodes SSTV live — no radio needed. See [Extensions](Extensions).
