@@ -138,4 +138,20 @@ The **save** icon at the top of the pass, next to the satellite's name: the pass
 
 On the other phone, **Open a pass file** (**Find** tab) puts the sound and the pictures in place and opens the pass; if it is already there, the two are merged. Nothing is overwritten; a file that is not a SatMe pass, or too big (300 MB), is refused.
 
+## The journal on the PC (from 20.80)
+
+The same passes, replayed on a big screen. Turn on the **control desk** (**Settings › Share and listen › Share**): its page shows a **Pass journal** link at the top, or open its address followed by `journal`, with the same six-digit code. The phone can be plugged into the PC by its USB cable (**USB tethering**): no Wi-Fi, no internet needed.
+
+<p><img src="images/en-61-journal-pc.webp" width="800" alt="The pass journal in the PC's browser: the ISS pass on the map, an SSTV picture arriving, the timeline"></p>
+
+- **The passes** on the left (one satellite, or all), with what each holds: sound, contacts, SSTV pictures, APRS, bookmarks, S-meter.
+- **Sky** or **Map**: the sky with the trajectory followed up to the moment and the predicted one dashed; or an OpenStreetMap map (drag, wheel to zoom) with the ground track, the satellite's footprint, your station ("F4IOZ · JN18FT") and the stations worked or heard, linked to the satellite at their moment. The map's tiles are fetched by the phone and kept on it: the PC fetches nothing outside.
+- **The moment**, beside it: time, azimuth and elevation, RX frequency, the IC-9700's **S-meter**, the SSTV picture drawn as it arrives, the station just worked or heard with its card (name, town, square — from the log, APRS or QRZ.com).
+- **The timeline**: contacts, pictures, frames and bookmarks, the activity heard, the S-meter as a curve. **Click** to go there, **drag** to pick a stretch (a whole QSO), the **wheel** zooms, a **double-click** shows the whole pass. **Space** plays and pauses, the **arrow keys** move 5 s (Shift: 30 s); the speed goes to ×2 or ×4.
+- **Moments** tab: a click replays from just before; **Pick this stretch** selects it, with a title ("QSO EA4XYZ").
+- **Replay** tab: **accelerated replay** (×5 to ×50, fast and silent where nothing was logged or heard, normal speed with the sound around each item), start before a contact, go on after it, slow down on activity heard; what shows (SSTV picture, station card, S-meter, RX frequency, your callsign and square on the map). Kept on the PC; the phone's own settings do not change.
+- **Make** tab, from the stretch picked or the whole pass (video size, opening title, closing summary, with the sound, accelerated as the replay): a **sound** (WAV), a **picture of the moment**, a **video** with its sound, an animated **GIF** (sky or map), or the **pass file** (.zip). The phone makes them, as from its Share tab; they arrive on the PC with a **Download** button. The recordings themselves download too.
+
+Nothing in the journal, the log or the gallery is changed or deleted from the PC.
+
 See also: [SSTV](SSTV) · [Passes and tracking](Passes-and-tracking) · [Audio recording](Audio-recording)

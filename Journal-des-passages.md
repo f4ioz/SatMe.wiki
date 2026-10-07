@@ -138,4 +138,20 @@ L'icône de **sauvegarde** en haut de la fiche, à côté du nom du satellite : 
 
 Sur l'autre téléphone, **Ouvrir un fichier de passage** (onglet **Retrouver**) remet le son et les images à leur place et ouvre le passage ; s'il y est déjà, les deux se rejoignent. Rien n'est écrasé ; un fichier qui n'est pas un passage SatMe, ou trop gros (300 Mo), est refusé.
 
+## Le journal sur le PC (à partir de la 20.80)
+
+Les mêmes passages, rejoués sur un grand écran. Activez le **poste de commande** (**Réglages › Partage et écoute › Partage**) : sa page montre un lien **Journal des passages** en haut, ou ouvrez son adresse suivie de `journal`, avec le même code à six chiffres. Le téléphone peut être branché au PC par son câble USB (**partage de connexion USB**) : ni Wi-Fi ni internet nécessaires.
+
+<p><img src="images/fr-61-journal-pc.webp" width="800" alt="Le journal des passages dans le navigateur du PC : le passage de l'ISS sur la carte, une image SSTV qui arrive, la frise"></p>
+
+- **Les passages** à gauche (d'un satellite, ou tous), avec ce que chacun contient : son, contacts, images SSTV, APRS, signets, S-mètre.
+- **Ciel** ou **Carte** : le ciel avec la trajectoire suivie jusqu'au moment et la prévue en pointillés ; ou une carte OpenStreetMap (glisser, molette pour zoomer) avec la trace au sol, l'empreinte du satellite, votre station (« F4IOZ · JN18FT ») et les stations contactées ou entendues, reliées au satellite à leur moment. Les fonds de carte sont chargés par le téléphone et gardés sur lui : le PC ne va rien chercher dehors.
+- **Le moment**, à côté : heure, azimut et élévation, fréquence RX, **S-mètre** de l'IC-9700, l'image SSTV qui se dessine en arrivant, la station tout juste contactée ou entendue avec sa fiche (nom, ville, locator — du carnet, de l'APRS ou de QRZ.com).
+- **La frise** : contacts, images, trames et signets, l'activité entendue, le S-mètre en courbe. **Cliquez** pour y aller, **glissez** pour choisir un morceau (un QSO entier), la **molette** zoome, un **double-clic** montre tout le passage. **Espace** lance et arrête, les **flèches** avancent ou reculent de 5 s (Maj : 30 s) ; la vitesse passe à ×2 ou ×4.
+- Onglet **Moments** : un clic rejoue juste avant ; **Choisir ce morceau** le sélectionne, avec un titre (« QSO EA4XYZ »).
+- Onglet **Rejeu** : **lecture accélérée** (×5 à ×50, rapide et muette là où rien n'est consigné ni entendu, vitesse normale avec le son autour de chaque élément), commencer avant un contact, continuer après, ralentir sur l'activité entendue ; ce qui s'affiche (image SSTV, fiche de la station, S-mètre, fréquence RX, votre indicatif et locator sur la carte). Gardés sur le PC ; les réglages du téléphone ne changent pas.
+- Onglet **Fabriquer**, du morceau choisi ou du passage entier (taille de la vidéo, titre d'ouverture, bilan de fin, avec le son, accélérée comme le rejeu) : un **son** (WAV), une **image du moment**, une **vidéo** avec son son, un **GIF** animé (ciel ou carte), ou le **fichier du passage** (.zip). Le téléphone les fabrique, comme depuis son onglet Partager ; ils arrivent sur le PC avec un bouton **Télécharger**. Les enregistrements eux-mêmes se téléchargent aussi.
+
+Rien du journal, du carnet ni de la galerie n'est modifié ni supprimé depuis le PC.
+
 Voir aussi : [Images SSTV](Images-SSTV) · [Passages et suivi](Passages-et-suivi) · [Enregistrement audio](Enregistrement-audio)
