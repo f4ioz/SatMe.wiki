@@ -4,7 +4,7 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
-## Next version (after 20.80)
+## 20.81
 
 - **Rotator: a pass over the end stop is planned**, see [Rotator](Passes-and-tracking#rotator): the antennas go round the far side of the zenith, or tilt over the top with 180° of elevation, rather than turning back at the stop; a full turn only when worth it, never during an expected SSTV picture nor while transmitting (message). A **dial** with the stop, the dead zone, the overlap, the cable and the planned path; an **elevation gauge**; the **Mechanics** card (stop north/south, travel, dead zone).
 - **The rotator's path on the compass**, in white, behind an icon on the satellite's page (rotator connected).

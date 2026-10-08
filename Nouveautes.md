@@ -4,7 +4,7 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
-## Version suivante (après la 20.80)
+## 20.81
 
 - **Rotor : un passage par la butée est planifié**, voir [Rotor](Passages-et-suivi#rotor) : les antennes passent de l'autre côté du zénith, ou basculent par-dessus avec 180° d'élévation, plutôt que de repartir à la butée ; un tour seulement s'il vaut la peine, jamais pendant une image SSTV attendue ni en émission (message). Un **cadran** avec la butée, la zone morte, le recouvrement, le câble et le chemin prévu ; une **jauge d'élévation** ; la carte **Mécanique** (butée nord/sud, course, zone morte).
 - **Le trajet du rotor sur la boussole**, en blanc, derrière une icône sur la page du satellite (rotor connecté).

@@ -17,7 +17,7 @@ SatMe pilote ton transceiver par l'USB : il envoie les fréquences de réception
 | Choix dans **Paramètres › Radio (CAT) › Poste radio** | Ce que fait SatMe | État |
 |---|---|---|
 | **Icom IC-9700** | Mode satellite, MAIN/SUB, Doppler sur les deux VFO, mode et CTCSS | Essayé sur le vrai poste |
-| **Kenwood TS-2000 (mode SAT)** | Descente sur le VFO A, montée sur le VFO B, Doppler des deux côtés, mode de chaque côté et CTCSS | Essayé sur le vrai poste (FM, LSB/USB) — à partir de la version qui suit la 20.80 |
+| **Kenwood TS-2000 (mode SAT)** | Descente sur le VFO A, montée sur le VFO B, Doppler des deux côtés, mode de chaque côté et CTCSS | Essayé sur le vrai poste (FM, LSB/USB) — à partir de la 20.81 |
 | **Kenwood TH-D72 (FM, full duplex)** | Un câble, deux bandes : l'une reçoit la descente, l'autre émet la montée | Essayé depuis un PC ; pas encore depuis le téléphone en OTG |
 | **Yaesu FT-817 / Icom IC-705 (un poste par côté)** | Un poste reçoit, l'autre émet, chacun sur son câble | Paire de FT-817 essayée ; IC-705 ¹ |
 | Même entrée, réception **Clé SDR** | Un FT-817 ou un IC-705 émet, une clé RTL-SDR reçoit | FT-817 essayé ; IC-705 ¹ |
@@ -74,7 +74,7 @@ Avec la **Clé SDR** en réception, la cascade choisit le point d'écoute et le 
 
 ## Kenwood TS-2000
 
-*À partir de la version qui suit la 20.80.* Essayé avec un RigExpert Tiny (CAT sur son premier port) et une carte son USB pour l'audio.
+*À partir de la 20.81.* Essayé avec un RigExpert Tiny (CAT sur son premier port) et une carte son USB pour l'audio.
 
 - Sur le poste : **mode SAT** activé (touche SAT), la descente côté principal, la montée côté secondaire. SatMe le signale si le poste n'est pas en mode SAT.
 - **Vitesse CAT** (menu 56) : SatMe essaie 57600, puis 9600, 38400, 19200, 4800 et 115200, et garde celle qui répond.
