@@ -17,6 +17,7 @@ SatMe pilote ton transceiver par l'USB : il envoie les fréquences de réception
 | Choix dans **Paramètres › Radio (CAT) › Poste radio** | Ce que fait SatMe | État |
 |---|---|---|
 | **Icom IC-9700** | Mode satellite, MAIN/SUB, Doppler sur les deux VFO, mode et CTCSS | Essayé sur le vrai poste |
+| **Kenwood TS-2000 (mode SAT)** | Descente sur le VFO A, montée sur le VFO B, Doppler des deux côtés, mode de chaque côté et CTCSS | Essayé sur le vrai poste (FM, LSB/USB) — à partir de la version qui suit la 20.80 |
 | **Kenwood TH-D72 (FM, full duplex)** | Un câble, deux bandes : l'une reçoit la descente, l'autre émet la montée | Essayé depuis un PC ; pas encore depuis le téléphone en OTG |
 | **Yaesu FT-817 / Icom IC-705 (un poste par côté)** | Un poste reçoit, l'autre émet, chacun sur son câble | Paire de FT-817 essayée ; IC-705 ¹ |
 | Même entrée, réception **Clé SDR** | Un FT-817 ou un IC-705 émet, une clé RTL-SDR reçoit | FT-817 essayé ; IC-705 ¹ |
@@ -70,6 +71,16 @@ Sur l'IC-705 : **Set › Connectors › CI-V › CI-V USB Port** = « Link to [R
 - L'attribution est mémorisée par le numéro de série du câble quand il en a un.
 
 Avec la **Clé SDR** en réception, la cascade choisit le point d'écoute et le poste d'émission le suit (à l'envers sur un transpondeur inverseur). Voir [Extensions](Extensions-fr).
+
+## Kenwood TS-2000
+
+*À partir de la version qui suit la 20.80.* Essayé avec un RigExpert Tiny (CAT sur son premier port) et une carte son USB pour l'audio.
+
+- Sur le poste : **mode SAT** activé (touche SAT), la descente côté principal, la montée côté secondaire. SatMe le signale si le poste n'est pas en mode SAT.
+- **Vitesse CAT** (menu 56) : SatMe essaie 57600, puis 9600, 38400, 19200, 4800 et 115200, et garde celle qui répond.
+- SatMe règle le VFO A (descente) et le VFO B (montée), les relit, règle le mode de chaque côté (FM, LSB/USB, CW) et le CTCSS de la montée, et rend chaque fois la main à la descente. Le bouton RX est relu sur les transpondeurs linéaires. Le S-mètre va au [journal des passages](Journal-des-passages).
+- **SatMe n'émet jamais par le CAT**, et garde RTS et DTR bas : sur une interface comme le RigExpert, ils peuvent passer le poste en émission. Sur un RigExpert, seul le premier port (CAT) est ouvert ; le second (PTT/CW) n'est jamais écrit.
+- Garde une **antenne ou une charge** sur le poste pendant les réglages : une interface mal câblée peut le passer en émission.
 
 ## Kenwood TH-D72
 

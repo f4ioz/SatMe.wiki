@@ -4,6 +4,13 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
+## Version suivante (après la 20.80)
+
+- **Rotor : un passage par la butée est planifié**, voir [Rotor](Passages-et-suivi#rotor) : les antennes passent de l'autre côté du zénith, ou basculent par-dessus avec 180° d'élévation, plutôt que de repartir à la butée ; un tour seulement s'il vaut la peine, jamais pendant une image SSTV attendue ni en émission (message). Un **cadran** avec la butée, la zone morte, le recouvrement, le câble et le chemin prévu ; une **jauge d'élévation** ; la carte **Mécanique** (butée nord/sud, course, zone morte).
+- **Le trajet du rotor sur la boussole**, en blanc, derrière une icône sur la page du satellite (rotor connecté).
+- **Kenwood TS-2000 en mode SAT**, voir [Pilotage du poste (CAT)](Pilotage-CAT#kenwood-ts-2000) : Doppler sur les VFO A et B, mode de chaque côté, CTCSS, S-mètre.
+- La recherche du rotor au branchement n'ouvre plus une interface de poste.
+
 ## 20.80
 
 - **Le journal des passages sur le PC**, voir [Journal des passages](Journal-des-passages#le-journal-sur-le-pc-à-partir-de-la-2080) : active le poste de commande, ouvre l'adresse qu'il affiche (câble USB ou Wi-Fi, même code). Les passages rejoués en grand avec leur son, sur le ciel ou une carte OpenStreetMap (empreinte, ta station, les stations contactées ou entendues reliées au satellite) ; le moment avec la fréquence RX, le S-mètre, l'image SSTV qui arrive et la fiche de la station ; une frise à cliquer, glisser (un QSO entier) et zoomer ; la lecture accélérée et ses réglages ; le son, une image, une vidéo, un GIF ou le fichier du passage fabriqués par le téléphone et téléchargés sur le PC.

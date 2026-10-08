@@ -33,7 +33,34 @@ The polar plot shows the track across your sky, from AOS (●) to LOS (○), and
 - The needle is where your phone points. The arrow tells you how far you are: **magenta** = far, **amber** = close, **green** = on target, with the remaining azimuth and elevation (`←151° ↓48°`). A short vibration confirms alignment.
 - **Settings › Aiming**: *Slab* (phone flat, aim along the top edge) or *Back* (viewfinder style), on-screen mode buttons, full-screen aiming.
 
-With a rotator, the plot follows the antennas instead — see the Rotator settings.
+With a rotator, the plot follows the antennas instead — see [Rotator](#rotator) below.
+
+## Rotator
+
+**Settings › Rotator**: a Yaesu GS-232 controller (G-5500 and compatibles) over a USB cable, or Hamlib's rotctld over the network. *Simulated* moves nothing on the roof: watch the tracking first. Stay within reach of the controller's emergency stop.
+
+<p>
+<img src="images/en-62-rotor-dial.webp" width="270" alt="Rotator dial">
+<img src="images/en-63-rotor-path.webp" width="270" alt="Rotator path on the compass">
+</p>
+
+*Left: the dial of the ISS pass of 8 October (south stop, 450°). Right: the same pass on the satellite's page, the antennas' path in white.*
+
+**Mechanics** (the card of that name): where the **end stop** is (north or south), the **azimuth travel** (360°, 450°…), the **maximum elevation** (90°, or 180° for a rotator that tilts over the top), whether the controller counts **from its stop**, and the **dead zone** — the offset tolerated before the satellite counts as lost; the beam is wide.
+
+**The dial** (from the next version after 20.80):
+- **red**: the end stop; **orange**: the dead zone either side of it;
+- **cyan**: the pass, its dot at the start; **white**: the antennas, **dashed**: the target; **white dots**: the planned path;
+- **blue arc**: the overlap of a 450° rotator (the azimuths it reaches twice); **pink arc**: the cable wound from the stop;
+- beside it, the **elevation** gauge (0–90° or 0–180°), and a line saying whether the pass crosses the stop, how, and the largest miss expected.
+
+**A pass over the stop** (from the next version after 20.80). Before the pass, SatMe works out the antennas' whole path, at the rotator's real speed (measured while it turns), so as to miss the satellite as little as possible **on the sky**:
+- near the zenith a large azimuth gap is a small miss: the antennas go round **the far side of the zenith**, raised, rather than turning back at the stop;
+- with **180° elevation**, they **tilt over the top**: the mast aims the opposite way and the stop falls where the mast does not go. With 360° in azimuth and 180° in elevation, no pass ever needs a turn;
+- a full turn (about a minute sweeping the sky) only when clearly worth it — a low pass staying long behind the stop — and **never during an SSTV picture**: expected pictures are guessed from the pace of the last ones (the ISS sends them at a steady pace);
+- **never while transmitting**: the turn waits, and a message says so.
+
+**The path on the compass**: with the rotator connected, the **path icon** next to the calendar on the satellite's page draws the antennas' path in white over the pass (off by default; white again to hide it).
 
 ## Transponder and frequencies
 

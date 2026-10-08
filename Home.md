@@ -24,9 +24,9 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 
 | | |
 |---|---|
-| 🛰 [Passes and tracking](Passes-and-tracking) | Predictions, pass page, compass, world map, timeline, notifications |
+| 🛰 [Passes and tracking](Passes-and-tracking) | Predictions, pass page, compass, rotator, world map, timeline, notifications |
 | 📡 [Orbital elements](Orbital-elements) | AMSAT, CelesTrak, SatNOGS, the SatMe GP server, AMSAT names and status |
-| 📻 [Rig control (CAT)](Rig-control-CAT) | IC-9700, TH-D72, FT-817 / IC-705, SDR dongle, Doppler, test bench |
+| 📻 [Rig control (CAT)](Rig-control-CAT) | IC-9700, TS-2000, TH-D72, FT-817 / IC-705, SDR dongle, Doppler, test bench |
 | 🎙 [Audio recording](Audio-recording) | Microphone, Bluetooth, the rig's USB sound card, wiring |
 | 🖼 [SSTV](SSTV) | Live decoding, re-decoding, automatic SSTV (ISS or a favourite), the sheet — on the PC too |
 | 🎞 [Pass journal](Pass-journal) | Every pass followed: sky or map, replay with its sound, video and GIF — on the PC too |

@@ -4,6 +4,13 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
+## Next version (after 20.80)
+
+- **Rotator: a pass over the end stop is planned**, see [Rotator](Passes-and-tracking#rotator): the antennas go round the far side of the zenith, or tilt over the top with 180° of elevation, rather than turning back at the stop; a full turn only when worth it, never during an expected SSTV picture nor while transmitting (message). A **dial** with the stop, the dead zone, the overlap, the cable and the planned path; an **elevation gauge**; the **Mechanics** card (stop north/south, travel, dead zone).
+- **The rotator's path on the compass**, in white, behind an icon on the satellite's page (rotator connected).
+- **Kenwood TS-2000 in SAT mode**, see [Rig control (CAT)](Rig-control-CAT#kenwood-ts-2000): Doppler on VFO A and B, mode of each side, CTCSS, S-meter.
+- The rotator's search on plugging in no longer opens a rig interface.
+
 ## 20.80
 
 - **The pass journal on the PC**, see [Pass journal](Pass-journal#the-journal-on-the-pc-from-2080): turn on the control desk, open the address it shows (USB cable or Wi-Fi, same code). The passes replayed large with their sound, on the sky or an OpenStreetMap map (footprint, your station, the stations worked or heard linked to the satellite); the moment with the RX frequency, the S-meter, the SSTV picture arriving and the station's card; a timeline to click, drag (a whole QSO) and zoom; accelerated replay and its options; the sound, a picture, a video, a GIF or the pass file made by the phone and downloaded on the PC.

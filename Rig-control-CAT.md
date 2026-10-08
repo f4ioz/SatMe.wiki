@@ -17,6 +17,7 @@ SatMe drives your transceiver over USB: it sends Doppler-corrected receive and t
 | Choice in **Settings › Rig (CAT) › Radio** | What SatMe does | Status |
 |---|---|---|
 | **Icom IC-9700** | Satellite mode, MAIN/SUB, Doppler on both VFOs, mode and CTCSS | Tried on the real rig |
+| **Kenwood TS-2000 (SAT mode)** | Downlink on VFO A, uplink on VFO B, Doppler on both, mode of each side and CTCSS | Tried on the real rig (FM, LSB/USB) — from the next version after 20.80 |
 | **Kenwood TH-D72 (FM, full duplex)** | One cable, both bands: one receives the downlink, the other transmits the uplink | Bench-tested from a PC; not yet from the phone over OTG |
 | **Yaesu FT-817 / Icom IC-705 (one rig per side)** | One rig receives, one transmits, each on its own cable | FT-817 pair tried; IC-705 ¹ |
 | Same entry, receive side **SDR dongle** | One FT-817 or IC-705 transmits, an RTL-SDR dongle receives | FT-817 tried; IC-705 ¹ |
@@ -70,6 +71,16 @@ On the IC-705: **Set › Connectors › CI-V › CI-V USB Port** = "Link to [REM
 - The assignment is remembered by the cable's serial number when it has one.
 
 With the **SDR dongle** as the receive side, the waterfall picks the listening point and the transmitting rig follows it (inverted on an inverting transponder). See [Extensions](Extensions).
+
+## Kenwood TS-2000
+
+*From the next version after 20.80.* Tried with a RigExpert Tiny (CAT on its first port) and a USB sound card for the audio.
+
+- On the rig: **SAT mode** on (SAT key), the downlink on the main side, the uplink on the sub side. SatMe says so if the rig is not in SAT mode.
+- **CAT speed** (menu 56): SatMe tries 57600, then 9600, 38400, 19200, 4800 and 115200, and keeps the one that answers.
+- SatMe tunes VFO A (downlink) and VFO B (uplink), reads them back, sets the mode of each side (FM, LSB/USB, CW) and the uplink CTCSS tone, and gives control back to the downlink each time. The RX knob is read back on linear transponders. The S-meter goes to the [pass journal](Pass-journal).
+- **SatMe never transmits through CAT**, and keeps RTS and DTR low: on an interface such as the RigExpert they may key the rig. On a RigExpert, only the first port (CAT) is opened; the second (PTT/CW) is never written to.
+- Keep an **antenna or a dummy load** on the rig while setting up: a wrongly wired interface can key it.
 
 ## Kenwood TH-D72
 

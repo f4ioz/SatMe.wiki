@@ -60,8 +60,8 @@ Branche le téléphone au PC (ou partage le même Wi-Fi), ouvre l'adresse qu'il 
 
 ## En trafic, SatMe fait le travail
 
-- **Doppler** des deux côtés, transpondeurs linéaires et FM, le poste réglé **avant** que le satellite se lève : IC-9700, TH-D72, FT-817, IC-705, une clé SDR.
-- **Antennes** : la boussole du téléphone, un module Bluetooth sur le boom, ou un rotor GS-232 / rotctld.
+- **Doppler** des deux côtés, transpondeurs linéaires et FM, le poste réglé **avant** que le satellite se lève : IC-9700, TS-2000, TH-D72, FT-817, IC-705, une clé SDR.
+- **Antennes** : la boussole du téléphone, un module Bluetooth sur le boom, ou un rotor GS-232 / rotctld qui planifie un passage par sa butée.
 - **Préparer le passage** : neuf voyants vérifient la station avant l'AOS, chacun menant à ce qui le corrige.
 - **Le carnet** d'une main : un clavier d'indicatifs, le nouveau carré signalé pendant la frappe, QRZ.com, Wavelog / Cloudlog envoyé tout seul.
 - **APRS** par l'ISS : SatMe applaudit quand l'ISS répète ta trame, et dit qui d'autre était sur le passage.

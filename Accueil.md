@@ -24,9 +24,9 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 
 | | |
 |---|---|
-| 🛰 [Passages et suivi](Passages-et-suivi) | Prédictions, page d'un passage, boussole, carte du monde, timeline, notifications |
+| 🛰 [Passages et suivi](Passages-et-suivi) | Prédictions, page d'un passage, boussole, rotor, carte du monde, timeline, notifications |
 | 📡 [Éléments orbitaux](Elements-orbitaux) | AMSAT, CelesTrak, SatNOGS, le serveur GP SatMe, noms et statuts AMSAT |
-| 📻 [Pilotage du poste (CAT)](Pilotage-CAT) | IC-9700, TH-D72, FT-817 / IC-705, clé SDR, Doppler, banc d'essai |
+| 📻 [Pilotage du poste (CAT)](Pilotage-CAT) | IC-9700, TS-2000, TH-D72, FT-817 / IC-705, clé SDR, Doppler, banc d'essai |
 | 🎙 [Enregistrement audio](Enregistrement-audio) | Micro, Bluetooth, carte son USB du poste, câblage |
 | 🖼 [Images SSTV](Images-SSTV) | Décodage en direct, redécodage, SSTV automatique (ISS ou un favori), la planche — aussi sur le PC |
 | 🎞 [Journal des passages](Journal-des-passages) | Chaque passage suivi : ciel ou carte, rejeu avec le son, vidéo et GIF — aussi sur le PC |

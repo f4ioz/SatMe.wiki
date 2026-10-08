@@ -60,8 +60,8 @@ Plug the phone into the PC (or share the same Wi-Fi), open the address it shows:
 
 ## On the air, SatMe does the work
 
-- **Doppler** on both sides, linear transponders and FM, the rig tuned **before** the satellite rises: IC-9700, TH-D72, FT-817, IC-705, an SDR dongle.
-- **Antennas**: the phone's compass, a Bluetooth module on the boom, or a GS-232 / rotctld rotator.
+- **Doppler** on both sides, linear transponders and FM, the rig tuned **before** the satellite rises: IC-9700, TS-2000, TH-D72, FT-817, IC-705, an SDR dongle.
+- **Antennas**: the phone's compass, a Bluetooth module on the boom, or a GS-232 / rotctld rotator that plans a pass over its end stop.
 - **Prepare the pass**: nine lights check the station before AOS, each one leading to what fixes it.
 - **The log** with one hand: a callsign keypad, the new square flagged as you type, QRZ.com, Wavelog / Cloudlog sent by itself.
 - **APRS** through the ISS: SatMe cheers when the ISS repeats your frame, and tells who else was on the pass.

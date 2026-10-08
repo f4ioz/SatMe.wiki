@@ -33,7 +33,34 @@ La carte polaire montre la trajectoire dans ton ciel, de l'AOS (●) au LOS (○
 - L'aiguille montre où pointe ton téléphone. La flèche dit à quelle distance tu es : **magenta** = loin, **ambre** = proche, **verte** = dans l'axe, avec l'écart restant en azimut et en élévation (`←151° ↓48°`). Une courte vibration confirme l'alignement.
 - **Paramètres › Visée** : *Tranche* (téléphone à plat, visée par le bord) ou *Dos* (style viseur), boutons de mode à l'écran, visée plein écran.
 
-Avec un rotor, la carte suit les antennes à la place — voir les réglages Rotor.
+Avec un rotor, la carte suit les antennes à la place — voir [Rotor](#rotor) plus bas.
+
+## Rotor
+
+**Réglages › Rotor** : un contrôleur Yaesu GS-232 (G-5500 et compatibles) par câble USB, ou rotctld de Hamlib par le réseau. *Simulé* ne bouge rien sur le toit : regarde d'abord le suivi. Reste à portée de l'arrêt d'urgence du contrôleur.
+
+<p>
+<img src="images/fr-62-rotor-dial.webp" width="270" alt="Cadran du rotor">
+<img src="images/fr-63-rotor-path.webp" width="270" alt="Trajet du rotor sur la boussole">
+</p>
+
+*À gauche : le cadran du passage de l'ISS du 8 octobre (butée sud, 450°). À droite : le même passage sur la page du satellite, le trajet des antennes en blanc.*
+
+**Mécanique** (la carte de ce nom) : où est la **butée** (nord ou sud), la **course en azimut** (360°, 450°…), l'**élévation maximale** (90°, ou 180° pour un rotor qui bascule par-dessus), si le contrôleur compte **depuis sa butée**, et la **zone morte** — l'écart toléré avant de considérer le satellite perdu ; le faisceau est large.
+
+**Le cadran** (à partir de la version qui suit la 20.80) :
+- **rouge** : la butée ; **orange** : la zone morte de part et d'autre ;
+- **cyan** : le passage, son point au départ ; **blanc** : les antennes, **pointillés** : la cible ; **points blancs** : le chemin prévu ;
+- **arc bleu** : le recouvrement d'un rotor 450° (les azimuts qu'il atteint deux fois) ; **arc rose** : le câble enroulé depuis la butée ;
+- à côté, la jauge d'**élévation** (0–90° ou 0–180°), et une ligne qui dit si le passage franchit la butée, comment, et le plus grand écart prévu.
+
+**Un passage par la butée** (à partir de la version qui suit la 20.80). Avant le passage, SatMe calcule tout le trajet des antennes, à la vitesse réelle du rotor (mesurée quand il tourne), pour manquer le satellite le moins possible **sur le ciel** :
+- près du zénith, un grand écart d'azimut est un petit écart : les antennes passent **de l'autre côté du zénith**, levées, plutôt que de repartir à la butée ;
+- avec **180° d'élévation**, elles **basculent par-dessus** : le mât vise à l'opposé et la butée tombe là où le mât ne va pas. Avec 360° en azimut et 180° en élévation, aucun passage ne demande de tour ;
+- un tour complet (environ une minute à balayer le ciel) seulement s'il vaut vraiment la peine — un passage bas qui reste longtemps derrière la butée — et **jamais pendant une image SSTV** : les images attendues se déduisent du rythme des dernières (l'ISS les envoie à intervalle régulier) ;
+- **jamais en émission** : le tour attend, et un message le dit.
+
+**Le trajet sur la boussole** : rotor connecté, l'**icône trajet** à côté du calendrier, sur la page du satellite, dessine en blanc le trajet des antennes sur le passage (désactivée par défaut ; grise : masqué).
 
 ## Transpondeur et fréquences
 
