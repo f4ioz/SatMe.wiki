@@ -4,6 +4,10 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
+## Next version (after 20.81)
+
+- **METEOR pictures (LRPT)**, in beta, see [METEOR pictures](METEOR): METEOR-M2-3 and M2-4 decoded on the phone from an RTL-SDR dongle — colour by day and infrared, north up, a preview while the pass comes in; started by hand or by itself a minute before each pass; a raw I/Q WAV recording decoded too. Checked on the recording of a real pass, not yet live.
+
 ## 20.81
 
 - **Rotator: a pass over the end stop is planned**, see [Rotator](Passes-and-tracking#rotator): the antennas go round the far side of the zenith, or tilt over the top with 180° of elevation, rather than turning back at the stop; a full turn only when worth it, never during an expected SSTV picture nor while transmitting (message). A **dial** with the stop, the dead zone, the overlap, the cable and the planned path; an **elevation gauge**; the **Mechanics** card (stop north/south, travel, dead zone).

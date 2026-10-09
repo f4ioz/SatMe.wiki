@@ -8,6 +8,8 @@ Beyond satellite passes, SatMe carries a few receivers of its own. They are all 
 
 SatMe drives an RTL-SDR dongle plugged into the phone's USB-C port directly, with no other app: it corrects the receive Doppler, plays the sound on the phone loudspeaker (or headphones) and decodes SSTV.
 
+With a 137 MHz antenna it also decodes the **METEOR-M2-3 / M2-4 weather pictures** (from 20.82, beta): see [METEOR pictures](METEOR).
+
 **Hardware**: an RTL2832U dongle with an R820T or R820T2 tuner (most RTL-SDR and DVB-T sticks), a USB-C OTG adapter and a reasonable antenna — a dongle with no antenna hears nothing.
 
 1. Open **SDR dongle** from the ⋮ menu (it also appears on a satellite's page as soon as a dongle is plugged in).

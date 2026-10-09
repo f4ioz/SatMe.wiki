@@ -27,6 +27,8 @@ Sunday, 4 October, 15:02. The ISS comes up in the west and sends school pictures
 
 Automatic SSTV even does it **with the screen off**: arm the ISS, put the phone down, find the pictures after the pass.
 
+With an RTL-SDR dongle and a 137 MHz antenna, the **METEOR-M2-3 / M2-4 weather pictures** come in too, decoded on the phone (from 20.82, beta): [METEOR pictures](METEOR).
+
 ## Relive the pass, with its sound
 
 Every pass you follow goes into the **pass journal**: the trajectory really followed, the frequencies the rig was on, where the antennas pointed, the recording. Press **Replay**: the sound plays, the satellite moves, the SSTV picture is drawn line by line, a card says who each station is.

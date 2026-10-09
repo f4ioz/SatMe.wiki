@@ -4,6 +4,10 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
+## Version suivante (après la 20.81)
+
+- **Images METEOR (LRPT)**, en bêta, voir [Images METEOR](Images-METEOR) : METEOR-M2-3 et M2-4 décodés sur le téléphone depuis une clé RTL-SDR — couleur de jour et infrarouge, nord en haut, un aperçu pendant le passage ; démarrage à la main ou tout seul une minute avant chaque passage ; un enregistrement WAV I/Q brut décodé aussi. Vérifié sur l'enregistrement d'un vrai passage, pas encore en direct.
+
 ## 20.81
 
 - **Rotor : un passage par la butée est planifié**, voir [Rotor](Passages-et-suivi#rotor) : les antennes passent de l'autre côté du zénith, ou basculent par-dessus avec 180° d'élévation, plutôt que de repartir à la butée ; un tour seulement s'il vaut la peine, jamais pendant une image SSTV attendue ni en émission (message). Un **cadran** avec la butée, la zone morte, le recouvrement, le câble et le chemin prévu ; une **jauge d'élévation** ; la carte **Mécanique** (butée nord/sud, course, zone morte).

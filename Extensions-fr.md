@@ -8,6 +8,8 @@ Au-delà des passages de satellites, SatMe embarque quelques récepteurs à lui.
 
 SatMe pilote directement une clé RTL-SDR branchée sur le port USB-C du téléphone, sans autre application : il corrige le Doppler en réception, sort le son au haut-parleur (ou au casque) et décode le SSTV.
 
+Avec une antenne 137 MHz, elle décode aussi les **images météo de METEOR-M2-3 / M2-4** (à partir de la 20.82, en bêta) : voir [Images METEOR](Images-METEOR).
+
 **Matériel** : une clé RTL2832U avec tuner R820T ou R820T2 (la plupart des clés RTL-SDR et DVB-T), un adaptateur OTG USB-C et une antenne correcte — une clé sans antenne n'entend rien.
 
 1. Ouvre **Clé SDR** depuis le menu ⋮ (elle apparaît aussi sur la page d'un satellite dès qu'une clé est branchée).

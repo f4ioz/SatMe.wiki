@@ -29,6 +29,7 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 | 📻 [Pilotage du poste (CAT)](Pilotage-CAT) | IC-9700, TS-2000, TH-D72, FT-817 / IC-705, clé SDR, Doppler, banc d'essai |
 | 🎙 [Enregistrement audio](Enregistrement-audio) | Micro, Bluetooth, carte son USB du poste, câblage |
 | 🖼 [Images SSTV](Images-SSTV) | Décodage en direct, redécodage, SSTV automatique (ISS ou un favori), la planche — aussi sur le PC |
+| 🌦 [Images METEOR](Images-METEOR) | Images météo de METEOR-M2-3 / M2-4 avec une clé RTL-SDR : en direct, en automatique, depuis un enregistrement |
 | 🎞 [Journal des passages](Journal-des-passages) | Chaque passage suivi : ciel ou carte, rejeu avec le son, vidéo et GIF — aussi sur le PC |
 | 📍 [APRS](Guide-APRS) | ISS et terrestre, postes KISS, FT3D, carte, messages, trophées |
 | 📒 [Carnet de trafic](Carnet-de-trafic) | Contacts, ADIF, Wavelog / Cloudlog, le pupitre du PC |

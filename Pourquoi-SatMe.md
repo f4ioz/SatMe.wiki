@@ -27,6 +27,8 @@ Dimanche 4 octobre, 15 h 02. L'ISS monte à l'ouest et envoie des images d'écol
 
 Le SSTV automatique le fait même **écran éteint** : arme l'ISS, pose le téléphone, retrouve les images après le passage.
 
+Avec une clé RTL-SDR et une antenne 137 MHz, les **images météo de METEOR-M2-3 / M2-4** arrivent aussi, décodées sur le téléphone (à partir de la 20.82, en bêta) : [Images METEOR](Images-METEOR).
+
 ## Revivre le passage, avec son son
 
 Chaque passage suivi entre dans le **journal des passages** : la trajectoire vraiment suivie, les fréquences du poste, là où pointaient les antennes, l'enregistrement. Appuie sur **Rejouer** : le son repart, le satellite avance, l'image SSTV se dessine ligne à ligne, une fiche dit qui est chaque station.
