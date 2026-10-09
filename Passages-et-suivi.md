@@ -60,6 +60,8 @@ Avec un rotor, la carte suit les antennes à la place — voir [Rotor](#rotor) p
 - un tour complet (environ une minute à balayer le ciel) seulement s'il vaut vraiment la peine — un passage bas qui reste longtemps derrière la butée — et **jamais pendant une image SSTV** : les images attendues se déduisent du rythme des dernières (l'ISS les envoie à intervalle régulier) ;
 - **jamais en émission** : le tour attend, et un message le dit.
 
+**Moins de claquements de relais** (à partir de la version qui suit la 20.81). Chaque consigne démarre un moteur et l'arrête. En deçà de l'**Écart avant de bouger** (4° par défaut ; 4 à 6° suffisent pour le lobe d'une antenne de satellite) rien ne part ; au-delà, seul l'axe qui doit bouger reçoit une nouvelle valeur, le mât part un peu **en avance** du satellite sur sa trajectoire pour être rattrapé puis dépassé avant le mouvement suivant, et au plus une consigne part toutes les 6 s, sauf si l'écart dépasse le double (un tour, un nouveau passage).
+
 **Le trajet sur la boussole** : rotor connecté, l'**icône trajet** à côté du calendrier, sur la page du satellite, dessine en blanc le trajet des antennes sur le passage (désactivée par défaut ; grise : masqué).
 
 ## Transpondeur et fréquences

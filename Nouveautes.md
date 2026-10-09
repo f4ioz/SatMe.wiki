@@ -6,7 +6,8 @@ Les versions publiées sur Google Play, de la plus récente à la plus ancienne.
 
 ## Version suivante (après la 20.81)
 
-- **Images METEOR (LRPT)**, en bêta, voir [Images METEOR](Images-METEOR) : METEOR-M2-3 et M2-4 décodés sur le téléphone depuis une clé RTL-SDR — couleur de jour et infrarouge, nord en haut, un aperçu pendant le passage ; démarrage à la main ou tout seul une minute avant chaque passage ; un enregistrement WAV I/Q brut décodé aussi. Vérifié sur l'enregistrement d'un vrai passage, pas encore en direct.
+- **Images METEOR (LRPT)**, en bêta, voir [Images METEOR](Images-METEOR) : METEOR-M2-3 et M2-4 décodés sur le téléphone depuis une clé RTL-SDR — couleur de jour et infrarouge, nord en haut, un aperçu pendant le passage ; démarrage à la main ou tout seul une minute avant chaque passage ; un enregistrement WAV I/Q brut décodé aussi. Vérifié sur l'enregistrement d'un vrai passage, pas encore en direct. Sur la page d'un METEOR, une **carte METEOR** remplace la SSTV avec un bouton, **Recevoir les images** ; la voie LRPT 72 kbps est choisie d'office.
+- **Rotor : moins de claquements de relais**, voir [Rotor](Passages-et-suivi#rotor) : un axe à la fois, le mât un peu en avance du satellite, au plus une consigne toutes les 6 s ; le réglage s'appelle maintenant **Écart avant de bouger** (4° par défaut).
 
 ## 20.81
 

@@ -6,7 +6,8 @@ The versions published on Google Play, newest first. The [README](https://github
 
 ## Next version (after 20.81)
 
-- **METEOR pictures (LRPT)**, in beta, see [METEOR pictures](METEOR): METEOR-M2-3 and M2-4 decoded on the phone from an RTL-SDR dongle — colour by day and infrared, north up, a preview while the pass comes in; started by hand or by itself a minute before each pass; a raw I/Q WAV recording decoded too. Checked on the recording of a real pass, not yet live.
+- **METEOR pictures (LRPT)**, in beta, see [METEOR pictures](METEOR): METEOR-M2-3 and M2-4 decoded on the phone from an RTL-SDR dongle — colour by day and infrared, north up, a preview while the pass comes in; started by hand or by itself a minute before each pass; a raw I/Q WAV recording decoded too. Checked on the recording of a real pass, not yet live. On a METEOR page, a **METEOR card** replaces SSTV with one button, **Receive the pictures**; the LRPT 72 kbps channel is chosen by itself.
+- **Rotator: fewer relay clicks**, see [Rotator](Passes-and-tracking#rotator): one axis at a time, the mast a little ahead of the satellite, at most one command every 6 s; the setting is now called **Offset before moving** (4° by default).
 
 ## 20.81
 

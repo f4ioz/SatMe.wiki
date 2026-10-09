@@ -26,12 +26,16 @@
 
 ## Live
 
-1. Open the page of METEOR-M2-3 or M2-4 and **start the SDR dongle**, a little before AOS.
-2. SatMe tunes the LRPT channel (137.900 MHz, or the 137 MHz transmitter chosen) and follows the Doppler. Sound, MP3 recording and SSTV decoding stay off: there is nothing to hear.
-3. A strip on the satellite's page shows where the decoding stands; one tap opens the **METEOR pictures** page (also in the **⋮** menu).
+1. Open the page of METEOR-M2-3 or M2-4 a little before AOS. Under the compass, in place of SSTV, the **METEOR pictures (LRPT)** card says what is missing (the dongle, the antenna) or offers **Receive the pictures**.
+2. Press it: the dongle tunes the **LRPT 72 kbps** channel on 137.900 MHz (137.100 MHz when that is the one listed) and follows the Doppler. Sound, MP3 recording and SSTV decoding stay off: there is nothing to hear. Starting the dongle from its own card (▶) does the same.
+3. The card shows the search, then **Locked: N lines, N frames** and the picture building up; ■ stops. One tap opens the **METEOR pictures** page (also in the **⋮** menu).
 4. When the dongle stops, the pictures are written: **colour** (channels 2-2-1: land green-brown, sea dark blue, snow and clouds white) and **infrared** (day and night). North is up: a pass going north is turned half round. **Save now** writes them mid-pass.
 
 On the page: whether the decoder is **locked**, the lines and frames received, the symbol quality in dB (above about 6 dB the frames come through), the carrier offset found, the channels seen. If the phone falls behind, the blocks dropped are counted and show as a black band.
+
+## Which transmitter
+
+The METEOR lists on SatNOGS are long: LRPT at 72 and 80 kbps on 137.1, 137.9 and 137.9125 MHz, an "IQ recording" entry, HRPT on 1.7 GHz, L, S and X bands. SatMe decodes the **LRPT 72 kbps**: on a METEOR page it is the transmitter chosen at first, and the dongle always goes to it, whatever is selected. The **80 kbps** variant, which the satellites sometimes use, is not decoded yet: on such a day SatMe will not lock even on a good signal.
 
 ## Automatic
 

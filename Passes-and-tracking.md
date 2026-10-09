@@ -60,6 +60,8 @@ With a rotator, the plot follows the antennas instead — see [Rotator](#rotator
 - a full turn (about a minute sweeping the sky) only when clearly worth it — a low pass staying long behind the stop — and **never during an SSTV picture**: expected pictures are guessed from the pace of the last ones (the ISS sends them at a steady pace);
 - **never while transmitting**: the turn waits, and a message says so.
 
+**Fewer relay clicks** (from the next version after 20.81). Every command starts a motor and stops it. Below the **Offset before moving** (4° by default; 4 to 6° is plenty for a satellite beam) nothing is sent; beyond it, only the axis that has to move gets a new value, the mast goes a little **ahead** of the satellite along its path so that it is caught up and passed before the next move, and at most one command leaves every 6 s, unless the miss grows past twice the offset (a turn, a new pass).
+
 **The path on the compass**: with the rotator connected, the **path icon** next to the calendar on the satellite's page draws the antennas' path in white over the pass (off by default; white again to hide it).
 
 ## Transponder and frequencies

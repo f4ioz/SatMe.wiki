@@ -26,12 +26,16 @@
 
 ## En direct
 
-1. Ouvre la page de METEOR-M2-3 ou M2-4 et **démarre la clé SDR**, un peu avant l'AOS.
-2. SatMe se règle sur la voie LRPT (137,900 MHz, ou le transpondeur 137 MHz choisi) et suit le Doppler. Le son, l'enregistrement MP3 et le décodage SSTV restent coupés : il n'y a rien à entendre.
-3. Un encart sur la page du satellite dit où en est le décodage ; un appui ouvre la page **Images METEOR** (aussi dans le menu **⋮**).
+1. Ouvre la page de METEOR-M2-3 ou M2-4 un peu avant l'AOS. Sous la boussole, à la place de la SSTV, la carte **Images METEOR (LRPT)** dit ce qui manque (la clé, l'antenne) ou propose **Recevoir les images**.
+2. Appuie : la clé se règle sur la voie **LRPT 72 kbps** sur 137,900 MHz (137,100 MHz quand c'est celle de la liste) et suit le Doppler. Le son, l'enregistrement MP3 et le décodage SSTV restent coupés : il n'y a rien à entendre. Démarrer la clé depuis sa propre carte (▶) fait la même chose.
+3. La carte affiche la recherche, puis **Accroché : N lignes, N trames** et l'image qui se construit ; ■ arrête. Un appui ouvre la page **Images METEOR** (aussi dans le menu **⋮**).
 4. Quand la clé s'arrête, les images sont écrites : **couleur** (canaux 2-2-1 : terres vert-brun, mer bleu sombre, neige et nuages blancs) et **infrarouge** (de jour comme de nuit). Le nord est en haut : un passage qui monte vers le nord est retourné. **Enregistrer maintenant** les écrit en cours de passage.
 
 Sur la page : si le décodeur est **accroché**, les lignes et trames reçues, la qualité des symboles en dB (au-dessus d'environ 6 dB les trames passent), le décalage de porteuse trouvé, les canaux vus. Si le téléphone prend du retard, les blocs perdus sont comptés et font une bande noire.
+
+## Quel transpondeur
+
+Les listes METEOR de SatNOGS sont longues : LRPT à 72 et 80 kbps sur 137,1, 137,9 et 137,9125 MHz, une entrée « IQ recording », HRPT sur 1,7 GHz, bandes L, S et X. SatMe décode le **LRPT 72 kbps** : sur la page d'un METEOR c'est le transpondeur choisi d'emblée, et la clé y va toujours, quel que soit celui qui est sélectionné. La variante **80 kbps**, que les satellites utilisent parfois, n'est pas encore décodée : ce jour-là SatMe ne s'accrochera pas, même sur un bon signal.
 
 ## Automatique
 
