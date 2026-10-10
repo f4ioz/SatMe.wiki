@@ -34,6 +34,16 @@ SatMe drives your transceiver over USB: it sends Doppler-corrected receive and t
 
 CAT also connects **by itself** when it is wanted: when the rig's cable is plugged in, when automatic SSTV is armed, and a minute before each pass armed (again if it dropped). Only a port whose rig answers is kept; at most one try every 45 s. CAT only reads and sets frequencies: nothing transmits.
 
+### The whole station on one hub
+
+<img src="images/station-wiring-en.svg" width="760" alt="SatMe station wiring: the phone on a powered USB hub, with the rigs, sound card, SDR dongle, rotator interface and USB knob">
+
+- Take a **powered** hub, ideally with a USB-C PD input: it feeds the dongle and the interfaces, and it can charge the phone during the pass. An RTL-SDR dongle alone draws about 300 mA.
+- The **IC-9700** needs only one USB cable, which carries both CI-V and audio. The **TS-2000** needs two: a CAT interface and a USB sound card on its audio output.
+- Put the **RTL-SDR dongle** on a short USB extension, away from the hub and the phone: it picks up less noise at 137 MHz.
+- Since the phone's port is taken by the hub, the **PC control desk** works over Wi-Fi.
+- SatMe keeps **RTS and DTR low** on a rig's serial port. Another program on a PC may raise them when it opens the port, and on some interfaces that keys the transmitter.
+
 ## Icom IC-9700
 
 - **CI-V address (hex)**: `A2` by default.

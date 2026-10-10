@@ -34,6 +34,16 @@ SatMe pilote ton transceiver par l'USB : il envoie les fréquences de réception
 
 Le CAT se connecte aussi **tout seul** quand il le faut : au branchement du câble du poste, à l'armement de la SSTV automatique, et une minute avant chaque passage armé (de nouveau s'il est tombé). Seul un port dont le poste répond est gardé ; une tentative toutes les 45 s au plus. Le CAT ne fait que lire et régler les fréquences : rien n'émet.
 
+### Toute la station sur un hub
+
+<img src="images/station-wiring-fr.svg" width="760" alt="Câblage d'une station SatMe : le téléphone sur un hub USB alimenté, avec les postes, la carte son, la clé SDR, l'interface du rotor et la molette USB">
+
+- Prends un hub **alimenté**, de préférence avec une entrée USB-C PD : il alimente la clé et les interfaces, et il peut recharger le téléphone pendant le passage. Une clé RTL-SDR tire à elle seule environ 300 mA.
+- L'**IC-9700** n'a besoin que d'un câble USB, qui porte à la fois le CI-V et le son. Le **TS-2000** en demande deux : une interface CAT, et une carte son USB sur sa sortie BF.
+- Mets la **clé RTL-SDR** sur une rallonge USB courte, loin du hub et du téléphone : elle capte moins de bruit à 137 MHz.
+- Le hub occupe le port du téléphone : le **pupitre PC** passe donc par le Wi-Fi.
+- SatMe garde **RTS et DTR bas** sur le port série d'un poste. Un autre logiciel sur un PC peut les lever en ouvrant le port, et sur certaines interfaces cela met le poste en émission.
+
 ## Icom IC-9700
 
 - **Adresse CI-V (hex)** : `A2` par défaut.
