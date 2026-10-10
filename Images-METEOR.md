@@ -54,6 +54,7 @@ Elles sont dans la galerie de la page METEOR : partager, enregistrer, supprimer.
 
 - Un balayage manquant dans un seul canal est rebouché à partir de ses voisins ; les trous plus longs restent noirs.
 - En couleur, un endroit où l'un des deux canaux manque reste noir plutôt que de prendre une fausse couleur.
+- **Côtes et frontières** (interrupteur sur la page METEOR, activé par défaut) : tracées d'après l'orbite du satellite, les côtes en jaune, les frontières en blanc, sur l'aperçu et sur les images enregistrées. Il faut des éléments orbitaux à jour : avec de vieux éléments, les traits glissent le long de la trace (des éléments vieux de sept mois les décalent d'environ 140 km). Pour un enregistrement, le nom du satellite dans le nom du fichier (`meteor-m2-4…`) retrouve ses éléments, et l'orbite dit alors aussi si le passage montait ou descendait.
 
 ## Sous le capot
 

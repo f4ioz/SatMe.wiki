@@ -54,6 +54,7 @@ They are in the gallery of the METEOR page: share, save, delete. Like SSTV and N
 
 - A scan missing in one channel only is filled from its neighbours; longer gaps stay black.
 - In colour, a place where one of the two channels is missing stays black rather than taking a false colour.
+- **Coastlines and borders** (switch on the METEOR page, on by default): drawn from the satellite's orbit, coasts in yellow, borders in white, on the preview and the saved pictures. The satellite's orbital elements must be up to date: with old ones, the lines slide along the track (seven-month-old elements put them about 140 km off). For a recording, the satellite's name in the file name (`meteor-m2-4…`) finds its elements, and the orbit then also says whether the pass went north or south.
 
 ## Under the hood
 
