@@ -17,12 +17,15 @@ SatMe drives your transceiver over USB: it sends Doppler-corrected receive and t
 | Choice in **Settings › Rig (CAT) › Radio** | What SatMe does | Status |
 |---|---|---|
 | **Icom IC-9700** | Satellite mode, MAIN/SUB, Doppler on both VFOs, mode and CTCSS | Tried on the real rig |
+| **Icom IC-9100** | Same as the IC-9700: satellite mode, MAIN/SUB, Doppler, mode and CTCSS. CI-V address 7C, 19,200 baud | Bench-tested ² |
+| **Icom IC-910H** | Same, with its own satellite-mode command. CI-V address 60, 19,200 baud, through a CI-V interface (CT-17 type) on a USB serial adapter | Bench-tested ² |
 | **Kenwood TS-2000 (SAT mode)** | Downlink on VFO A, uplink on VFO B, Doppler on both, mode of each side and CTCSS | Tried on the real rig (FM, LSB/USB) — from 20.81 |
 | **Kenwood TH-D72 (FM, full duplex)** | One cable, both bands: one receives the downlink, the other transmits the uplink | Bench-tested from a PC; not yet from the phone over OTG |
 | **Yaesu FT-817 / Icom IC-705 (one rig per side)** | One rig receives, one transmits, each on its own cable | FT-817 pair tried; IC-705 ¹ |
 | Same entry, receive side **SDR dongle** | One FT-817 or IC-705 transmits, an RTL-SDR dongle receives | FT-817 tried; IC-705 ¹ |
 
 ¹ *Built and bench-tested with a simulated rig, not yet tried on a real IC-705.*
+² *Built and bench-tested with a simulated rig, not yet tried on the real rig. Turn the rig's tracking (TRACK) on in satellite mode: as with the IC-9700, the rig moves the uplink itself while you turn the dial.*
 
 ## Connecting
 

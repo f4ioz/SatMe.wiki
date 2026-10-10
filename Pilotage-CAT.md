@@ -17,12 +17,15 @@ SatMe pilote ton transceiver par l'USB : il envoie les fréquences de réception
 | Choix dans **Paramètres › Radio (CAT) › Poste radio** | Ce que fait SatMe | État |
 |---|---|---|
 | **Icom IC-9700** | Mode satellite, MAIN/SUB, Doppler sur les deux VFO, mode et CTCSS | Essayé sur le vrai poste |
+| **Icom IC-9100** | Comme l'IC-9700 : mode satellite, MAIN/SUB, Doppler, mode et CTCSS. Adresse CI-V 7C, 19 200 bauds | Éprouvé au banc ² |
+| **Icom IC-910H** | Pareil, avec sa propre commande de mode satellite. Adresse CI-V 60, 19 200 bauds, par une interface CI-V (type CT-17) sur un adaptateur série USB | Éprouvé au banc ² |
 | **Kenwood TS-2000 (mode SAT)** | Descente sur le VFO A, montée sur le VFO B, Doppler des deux côtés, mode de chaque côté et CTCSS | Essayé sur le vrai poste (FM, LSB/USB) — à partir de la 20.81 |
 | **Kenwood TH-D72 (FM, full duplex)** | Un câble, deux bandes : l'une reçoit la descente, l'autre émet la montée | Essayé depuis un PC ; pas encore depuis le téléphone en OTG |
 | **Yaesu FT-817 / Icom IC-705 (un poste par côté)** | Un poste reçoit, l'autre émet, chacun sur son câble | Paire de FT-817 essayée ; IC-705 ¹ |
 | Même entrée, réception **Clé SDR** | Un FT-817 ou un IC-705 émet, une clé RTL-SDR reçoit | FT-817 essayé ; IC-705 ¹ |
 
 ¹ *Écrit et éprouvé avec un poste simulé, pas encore essayé sur un vrai IC-705.*
+² *Écrit et éprouvé avec un poste simulé, pas encore essayé sur le vrai poste. Active le suivi (TRACK) du poste en mode satellite : comme l'IC-9700, le poste déplace lui-même la montée quand tu tournes le bouton.*
 
 ## Brancher
 
