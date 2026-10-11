@@ -4,10 +4,13 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
-## Version suivante (après la 20.81)
+## 20.82
 
 - **Images METEOR (LRPT)**, en bêta, voir [Images METEOR](Images-METEOR) : METEOR-M2-3 et M2-4 décodés sur le téléphone depuis une clé RTL-SDR — couleur de jour et infrarouge, nord en haut, un aperçu pendant le passage ; démarrage à la main ou tout seul une minute avant chaque passage ; un enregistrement WAV I/Q brut décodé aussi. Vérifié sur l'enregistrement d'un vrai passage, pas encore en direct. Sur la page d'un METEOR, une **carte METEOR** remplace la SSTV avec un bouton, **Recevoir les images** ; la voie LRPT 72 kbps est choisie d'office.
-- **Rotor : moins de claquements de relais**, voir [Rotor](Passages-et-suivi#rotor) : un axe à la fois, le mât un peu en avance du satellite, au plus une consigne toutes les 6 s ; le réglage s'appelle maintenant **Écart avant de bouger** (4° par défaut).
+- **Côtes et frontières sur les images METEOR**, tracées d'après l'orbite du satellite (interrupteur sur la page METEOR, activé par défaut) ; au rejeu d'un enregistrement, l'orbite donne aussi le sens du passage.
+- **Rotor : plus de claquements de relais en continu**, voir [Rotor](Passages-et-suivi#rotor) : un axe à la fois, le mât un peu en avance du satellite, au plus une consigne toutes les 6 s, et jamais deux fois la même tant que le mât reste où le contrôleur l'a laissé (un G-5400 s'arrête à quelques degrés de sa consigne) ; une consigne que le contrôleur n'a pas prise repart au bout de 10 s ; le réglage s'appelle maintenant **Écart avant de bouger** (4° par défaut). La recherche automatique du CAT n'ouvre plus le port du rotor ni une carte Arduino.
+- **Icom IC-910H et IC-9100** en mode satellite, voir [Pilotage du poste (CAT)](Pilotage-CAT) : éprouvés au banc.
+- Corrigé : un enregistrement arrêté à la main pendant que le rotor était connecté pouvait rester affiché en cours.
 
 ## 20.81
 

@@ -4,10 +4,13 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
-## Next version (after 20.81)
+## 20.82
 
 - **METEOR pictures (LRPT)**, in beta, see [METEOR pictures](METEOR): METEOR-M2-3 and M2-4 decoded on the phone from an RTL-SDR dongle — colour by day and infrared, north up, a preview while the pass comes in; started by hand or by itself a minute before each pass; a raw I/Q WAV recording decoded too. Checked on the recording of a real pass, not yet live. On a METEOR page, a **METEOR card** replaces SSTV with one button, **Receive the pictures**; the LRPT 72 kbps channel is chosen by itself.
-- **Rotator: fewer relay clicks**, see [Rotator](Passes-and-tracking#rotator): one axis at a time, the mast a little ahead of the satellite, at most one command every 6 s; the setting is now called **Offset before moving** (4° by default).
+- **Coastlines and borders on the METEOR pictures**, drawn from the satellite's orbit (switch on the METEOR page, on by default); when a recording is replayed, the orbit also tells the pass's direction.
+- **Rotator: no more endless relay clicking**, see [Rotator](Passes-and-tracking#rotator): one axis at a time, the mast a little ahead of the satellite, at most one command every 6 s, and never the same one again while the mast stays where the controller left it (a G-5400 stops a few degrees from its command); a command the controller did not take goes out again after 10 s; the setting is now called **Offset before moving** (4° by default). The automatic CAT search no longer opens the rotator's port nor an Arduino board.
+- **Icom IC-910H and IC-9100** in satellite mode, see [Rig control (CAT)](Rig-control-CAT): bench-tested.
+- Fixed: a recording stopped by hand while the rotator was connected could stay shown as running.
 
 ## 20.81
 
