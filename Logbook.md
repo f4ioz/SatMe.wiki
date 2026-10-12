@@ -43,7 +43,7 @@ These squares appear on the [grid squares map](Grid-squares-and-skeds).
 | Action | How |
 |---|---|
 | **ADIF file** | **Export ADIF** in the logbook |
-| **Send each contact to Wavelog** | **Configuration** tab: server address, read-write API key, station profile. Each contact leaves **one minute after it is logged**, time to hold it back or fix it from the PC control desk. Only contacts logged after turning this on are sent. |
+| **Send each contact to Wavelog** | **Configuration** tab: server address, read-write API key, station profile. Each contact leaves **after a delay** — one minute by default, from 30 s to 30 min to choose from 20.83 — time to hold it back or fix it from the PC control desk. Only contacts logged after turning this on are sent. |
 | **Upload by hand** | **Upload** on a contact |
 
 Each contact shows its state: waiting, sending, sent ✓, or held back ⏸. A refusal from Wavelog is shown with its reason; a duplicate is marked as sent. The station callsign sent is the one of the Wavelog profile used.
@@ -57,6 +57,10 @@ At home, enter your contacts in Wavelog choosing the **SatMe** radio: satellite,
 **Settings › Share and listen**: open the address shown in a PC browser on the same network and type the code. Nothing to install. From the PC you can log contacts on a real keyboard, follow the pass, record and switch satellite. While typing, the desk flags a **new square**, a square already worked or confirmed, and a duplicate on the same satellite within 24 h. The desk also lists the last 24 h of contacts, where you can fix, hold back or delete one, and the coming passes.
 
 From 20.80, two more pages under the same code, linked at the top of the desk: the [SSTV sheet](SSTV#the-sheet-on-the-pc-from-2080) laid out with the mouse, and the [pass journal](Pass-journal#the-journal-on-the-pc-from-2080) replayed large, on the sky or a map, with its sound. The phone can be plugged into the PC by its USB cable (**USB tethering**): no Wi-Fi needed.
+
+## SatMe PC (from 20.83)
+
+[SatMe PC](SatMe-PC) has its own log: the station live beside the contact being typed, the QRZ sheet, deletion, ADIF and the same automatic upload. The phone joins it by scanning its QR code (**Settings › Share and listen › Share › Scan the PC's QR code**): its passes come over with their pictures, recordings and contacts.
 
 ## PDF sheets and backup
 

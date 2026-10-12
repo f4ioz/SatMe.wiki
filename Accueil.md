@@ -35,6 +35,7 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 | 📒 [Carnet de trafic](Carnet-de-trafic) | Contacts, ADIF, Wavelog / Cloudlog, le pupitre du PC |
 | 🗺 [Carrés et skeds](Carres-et-skeds) | Carte Maidenhead, POTA, hams.at, sked mutuel |
 | 🌍 [QO-100](QO-100-fr) | Le transpondeur géostationnaire à bande étroite |
+| 💻 [SatMe PC](SatMe-PC-fr) | Toute la station dans un navigateur : carnet avec la station en direct, skeds, QO-100 et DATV (MiniTiouner), SDR, METEOR, le téléphone rejoint par QR code |
 | 🧩 [Extensions](Extensions-fr) | FT8 / FT4, radiosondes, clé RTL-SDR |
 
 ## Référence

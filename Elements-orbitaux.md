@@ -19,6 +19,7 @@ Les passages, le Doppler et la visée ne valent que ce que valent les éléments
 | **AMSAT GP (bulletin officiel)** | environ 90 satellites amateurs, choisis par AMSAT, avec leurs noms courts (AO-07, RS-44…). Activée par défaut. |
 | Groupes **Celestrak** | Amateur, Stations (ISS), Visual, Météo, CubeSat |
 | **SatNOGS DB** | environ 1 700 satellites suivis par SatNOGS |
+| **Satellites d'images (SSTV, SSDV)** (à partir de la 20.83) | les satellites qui envoient des images, la plupart absents du bulletin AMSAT : LAPAN-A2, ASRTU-1, HADES-SA, Geoscan-2/4/5, 239Alferov, UmKA-1, UTMN2, SONATE-2… demandés un par un par leur numéro, au serveur GP SatMe ou à SatNOGS DB, sous leur nom usuel |
 
 Avec AMSAT activé, SatMe lit aussi le bulletin TLE d'AMSAT en plus du bulletin JSON : il est parfois plus frais (l'ISS du jour quand le JSON avait plusieurs jours).
 

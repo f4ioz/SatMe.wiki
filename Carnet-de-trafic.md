@@ -43,7 +43,7 @@ Ces carrés apparaissent sur la [carte des carrés](Carres-et-skeds).
 | Action | Comment |
 |---|---|
 | **Fichier ADIF** | **Exporter ADIF** dans le carnet |
-| **Envoyer chaque contact vers Wavelog** | Onglet **Configuration** : adresse du serveur, clé API en lecture et écriture, profil de station. Chaque contact part **une minute après sa saisie**, le temps de le mettre en pause ou de le corriger depuis le pupitre du PC. Seuls les contacts saisis après l'activation partent. |
+| **Envoyer chaque contact vers Wavelog** | Onglet **Configuration** : adresse du serveur, clé API en lecture et écriture, profil de station. Chaque contact part **après un délai** — une minute d'origine, de 30 s à 30 min au choix à partir de la 20.83 — le temps de le mettre en pause ou de le corriger depuis le pupitre du PC. Seuls les contacts saisis après l'activation partent. |
 | **Envoi à la main** | **Déposer** sur un contact |
 
 Chaque contact montre son état : en attente, en cours d'envoi, envoyé ✓, ou en pause ⏸. Un refus de Wavelog s'affiche avec sa raison ; un doublon est marqué envoyé. L'indicatif de station envoyé est celui du profil Wavelog utilisé.
@@ -57,6 +57,10 @@ Au QRA, saisis tes contacts dans Wavelog en choisissant la radio **SatMe** : sat
 **Paramètres › Partage et écoute** : ouvre l'adresse affichée dans le navigateur d'un PC du même réseau, puis tape le code. Rien à installer. Depuis le PC, tu notes tes contacts sur un vrai clavier, tu suis le passage, tu enregistres et tu changes de satellite. Pendant la frappe, le pupitre signale un **nouveau carré**, un carré déjà travaillé ou confirmé, et un doublon sur le même satellite en 24 h. Il liste aussi les contacts des dernières 24 h, que l'on peut corriger, mettre en pause ou supprimer, et les prochains passages.
 
 À partir de la 20.80, deux pages de plus sous le même code, en lien en haut du pupitre : la [planche SSTV](Images-SSTV#la-planche-sur-le-pc-à-partir-de-la-2080) faite à la souris, et le [journal des passages](Journal-des-passages#le-journal-sur-le-pc-à-partir-de-la-2080) rejoué en grand, sur le ciel ou une carte, avec son son. Le téléphone peut être branché au PC par son câble USB (**partage de connexion USB**) : pas besoin de Wi-Fi.
+
+## SatMe PC (à partir de la 20.83)
+
+[SatMe PC](SatMe-PC-fr) a son propre carnet : la station en direct à côté du contact qu'on saisit, la fiche QRZ, la suppression, l'ADIF et le même envoi automatique. Le téléphone le rejoint en scannant son QR code (**Paramètres › Partage et écoute › Partage › Scanner le QR code du PC**) : ses passages arrivent avec leurs images, enregistrements et contacts.
 
 ## Fiches PDF et sauvegarde
 
