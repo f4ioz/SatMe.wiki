@@ -58,9 +58,9 @@ At home, enter your contacts in Wavelog choosing the **SatMe** radio: satellite,
 
 From 20.80, two more pages under the same code, linked at the top of the desk: the [SSTV sheet](SSTV#the-sheet-on-the-pc-from-2080) laid out with the mouse, and the [pass journal](Pass-journal#the-journal-on-the-pc-from-2080) replayed large, on the sky or a map, with its sound. The phone can be plugged into the PC by its USB cable (**USB tethering**): no Wi-Fi needed.
 
-## SatMe PC (from 20.83)
+## SatMe-PC (from 20.83)
 
-[SatMe PC](SatMe-PC) has its own log: the station live beside the contact being typed, the QRZ sheet, deletion, ADIF and the same automatic upload. The phone joins it by scanning its QR code (**Settings › Share and listen › Share › Scan the PC's QR code**): its passes come over with their pictures, recordings and contacts.
+[SatMe-PC](SatMe-PC) has its own log: the station live beside the contact being typed, the QRZ sheet, deletion, ADIF and the same automatic upload. The phone joins it by scanning its QR code (**Settings › Share and listen › Share › Scan the PC's QR code**): its passes come over with their pictures, recordings and contacts.
 
 ## PDF sheets and backup
 

@@ -1,30 +1,24 @@
 🇬🇧 [English version](SatMe-PC)
 
-# SatMe PC — la station dans un navigateur
+# SatMe-PC — la station dans un navigateur
 
 *Octobre 2026. L'application Android reste la référence ; le PC fait ce qu'il fait, et ce qui est fait sur le PC vient aussi sur le téléphone.*
 
 SatMe tourne sur un PC (Linux, Windows, Raspberry Pi) et se pilote depuis un navigateur. Son cœur est **le même code que sur le téléphone** : boucle Doppler, suivi du rotor, journal des passages, SSTV, METEOR, APRS, FT8 et carnet viennent du module commun `:moteur`.
 
-<p align="center"><img src="images/pc-station.webp" width="100%" alt="SatMe PC, onglet Station : les prochains passages, FO-29 suivi sur le ciel, les fréquences corrigées du Doppler, un IC-9700 et un rotor simulés"></p>
+<p align="center"><img src="images/pc-station.webp" width="100%" alt="SatMe-PC, onglet Station : les prochains passages, FO-29 suivi sur le ciel, les fréquences corrigées du Doppler, un IC-9700 et un rotor simulés"></p>
 
-## Le lancer
+## L'installer
 
-Il faut Java 17 ou plus récent.
-
-```
-./gradlew :pc:installDist
-pc/build/install/satme/bin/satme          # Linux, macOS
-pc\build\install\satme\bin\satme.bat      # Windows
-```
-
-puis ouvrir **http://localhost:8090/**.
+- **Linux** : [Installer SatMe-PC](Installer-SatMe-PC) — télécharger `satme-pc.tar`, le décompresser, le lancer, puis ouvrir **http://localhost:8090/**.
+- **Le MiniTiouner près de l'antenne** : [Installer SatMe-Node sur un Raspberry Pi](Installer-SatMe-Node).
 
 | Option | Effet |
 |---|---|
 | `--port 8090` | le port de la page |
 | `--reseau` | page ouverte aux autres machines du réseau (une station au pied du mât, pilotée depuis la maison) ; sans elle, ce PC seulement |
 | `--dossier DIR` | où sont gardés réglages, carnet, journal et enregistrements (`~/.satme`, `%APPDATA%\SatMe` sous Windows) |
+| `--noeud` | SatMe-Node : seulement le MiniTiouner, piloté par le réseau |
 
 ## Les onglets
 
@@ -85,11 +79,27 @@ L'onglet **DATV** reçoit le DVB-S/S2 avec un **MiniTiouner** (tuner et démodul
 - Accrochage (DVB-S / DVB-S2), MER, MODCOD, porteuse et écart, service et fournisseur, flux vidéo et audio, la constellation en direct.
 - L'image dans la page, le son sur le PC, le même flux dans **VLC**, et l'**enregistrement** en fichier `.ts`.
 - L'**alimentation du LNB** par le MiniTiouner **reste coupée** tant qu'on ne la choisit pas (13 V ou 18 V), avec un avertissement.
-- Linux : installer la règle udev de LongMynd pour qu'il ouvre le MiniTiouner (`sudo cp minitiouner.rules /etc/udev/rules.d/`, puis le débrancher et le rebrancher).
+- Linux : une règle udev permet à LongMynd d'ouvrir le MiniTiouner. Le fichier de LongMynd oublie le Pro TS2 (son nom USB est `MiniTiouner_Pro_TS2`) ; celle-ci les couvre tous, puis le débrancher et le rebrancher :
+
+  ```
+  echo 'SUBSYSTEMS=="usb", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6010", ATTRS{product}=="MiniTiouner*", MODE:="0666"' | sudo tee /etc/udev/rules.d/60-satme-minitiouner.rules
+  sudo udevadm control --reload-rules && sudo udevadm trigger
+  ```
+- Branché, le MiniTiouner apparaît aussi comme deux ports série (`/dev/ttyUSB…`) : ne jamais les choisir comme port du poste ou du rotor.
 
 <p align="center"><img src="images/pc-datv.webp" width="100%" alt="Onglet DATV : un signal de test DVB-S2 accroché, MER, MODCOD, la constellation"></p>
 
-*Ci-dessus, un signal de test (le MiniTiouner lui-même reste à essayer sur l'air).*
+### SatMe-Node : le MiniTiouner à côté de l'antenne
+
+Le MiniTiouner travaille mieux près du LNB. Un **SatMe-Node**, c'est SatMe sur un petit ordinateur là-bas — un Raspberry Pi (un **Pi 3 suffit** : le node ne fait que recevoir, il ne décode rien) — piloté par le réseau depuis SatMe-PC et depuis le téléphone (écran **QO-100** → **DATV** : les mêmes réglages, l'image par le décodeur du téléphone). Il fait tourner LongMynd ; son état et le flux de transport (0,3 à 2 Mbit/s) arrivent au PC, qui les montre, les joue et les enregistre comme si le MiniTiouner y était branché.
+
+L'installer sur le Pi : [Installer SatMe-Node sur un Raspberry Pi](Installer-SatMe-Node) — trois commandes, une dizaine de minutes sur un Pi 3.
+
+Le script installe Java, compile LongMynd, lui donne accès au MiniTiouner (udev) et démarre le service **satme-noeud** (`satme --noeud`, port 8090). À son premier démarrage, le node tire un **code à six chiffres**, affiché à la fin de l'installation (le revoir : `journalctl -u satme-noeud | grep Code`). Dans SatMe-PC, onglet DATV, MiniTiouner **Changer** : l'adresse du node et son code, **Associer**. Le PC garde la clé que le node lui a donnée : l'un comme l'autre peut redémarrer. Une adresse vide revient au MiniTiouner du PC.
+
+Sans sa clé, le node ne dit que ce qu'il est ; ce qui le change est un POST ; son alimentation LNB reste coupée tant qu'on ne la choisit pas.
+
+*Ci-dessus, un signal de test. Le MiniTiouner Pro TS2 lui-même est reconnu et cherche (tuner, démodulateur, LNA), sur le PC et par un node ; le premier signal sur l'air reste à venir.*
 
 ## Encore sur le PC
 

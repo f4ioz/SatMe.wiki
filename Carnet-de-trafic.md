@@ -58,9 +58,9 @@ Au QRA, saisis tes contacts dans Wavelog en choisissant la radio **SatMe** : sat
 
 À partir de la 20.80, deux pages de plus sous le même code, en lien en haut du pupitre : la [planche SSTV](Images-SSTV#la-planche-sur-le-pc-à-partir-de-la-2080) faite à la souris, et le [journal des passages](Journal-des-passages#le-journal-sur-le-pc-à-partir-de-la-2080) rejoué en grand, sur le ciel ou une carte, avec son son. Le téléphone peut être branché au PC par son câble USB (**partage de connexion USB**) : pas besoin de Wi-Fi.
 
-## SatMe PC (à partir de la 20.83)
+## SatMe-PC (à partir de la 20.83)
 
-[SatMe PC](SatMe-PC-fr) a son propre carnet : la station en direct à côté du contact qu'on saisit, la fiche QRZ, la suppression, l'ADIF et le même envoi automatique. Le téléphone le rejoint en scannant son QR code (**Paramètres › Partage et écoute › Partage › Scanner le QR code du PC**) : ses passages arrivent avec leurs images, enregistrements et contacts.
+[SatMe-PC](SatMe-PC-fr) a son propre carnet : la station en direct à côté du contact qu'on saisit, la fiche QRZ, la suppression, l'ADIF et le même envoi automatique. Le téléphone le rejoint en scannant son QR code (**Paramètres › Partage et écoute › Partage › Scanner le QR code du PC**) : ses passages arrivent avec leurs images, enregistrements et contacts.
 
 ## Fiches PDF et sauvegarde
 

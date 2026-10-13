@@ -35,7 +35,7 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 | 📒 [Logbook](Logbook) | Contacts, ADIF, Wavelog / Cloudlog, the PC desk |
 | 🗺 [Grid squares and skeds](Grid-squares-and-skeds) | Maidenhead map, POTA, hams.at, mutual sked |
 | 🌍 [QO-100](QO-100) | The geostationary narrowband transponder |
-| 💻 [SatMe PC](SatMe-PC) | The whole station in a browser: log with the station live, skeds, QO-100 and DATV (MiniTiouner), SDR, METEOR, the phone joined by QR code |
+| 💻 [SatMe-PC](SatMe-PC) | The whole station in a browser: log with the station live, skeds, QO-100 and DATV (MiniTiouner), SDR, METEOR, the phone joined by QR code — [install on Linux](Install-SatMe-PC), [SatMe-Node on a Raspberry Pi](Install-SatMe-Node) |
 | 🧩 [Extensions](Extensions) | FT8 / FT4, radiosondes, RTL-SDR dongle |
 
 ## Reference
