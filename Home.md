@@ -13,6 +13,12 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 <img src="images/en-19-aprs-map.webp" width="200" alt="APRS map">
 </p>
 
+## One station, three SatMe
+
+<p align="center"><img src="images/satme-ensemble-en.svg" width="100%" alt="The three SatMe: the phone, SatMe-PC and SatMe-Node at the mast; the phone joins the PC with a QR code; the same engine everywhere"></p>
+
+**SatMe** in your pocket, **[SatMe-PC](SatMe-PC)** for the whole station in a browser (Linux, Windows, Raspberry Pi), **[SatMe-Node](Install-SatMe-Node)** on a Raspberry Pi at the mast for QO-100 DATV. The same engine everywhere; the phone hands its passes to the PC by scanning a QR code. New: the **automatic mode** follows and records every pass of the satellites you choose, rig and rotator included — on the PC as on the phone.
+
 **New here? [Why SatMe](Why-SatMe)** — a real ISS pass, its pictures, its sound, and what SatMe does on the air.
 
 ## Start here
@@ -40,7 +46,7 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 
 ## Reference
 
-- [What's new, version by version](Release-notes) — current version: **20.81**
+- [What's new, version by version](Release-notes) — current version: **20.82**
 - [SatMe GP server](SatMe-GP-server) — the element relay SatMe uses, and how to host your own
 - [FAQ and troubleshooting](FAQ)
 - [Privacy](Privacy)

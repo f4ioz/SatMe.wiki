@@ -54,6 +54,21 @@ Always start low and come up. The decoders do not care about volume as long as i
 - Automatic SSTV, when armed, keeps the recorder. This recording does not pass for automatic SSTV: no warning on changing satellite, the transmitter left alone, its notification reads "every pass recorded (CAT)".
 - Best with **Rig sound card** as the audio source.
 
+## Automatic mode: miss no pass (from 20.83)
+
+**Settings › Recording / SSTV & NOAA › Automatic mode** (off by default), as on [SatMe-PC](SatMe-PC#automatic-mode-miss-no-pass):
+
+- The satellites chosen ("Add a satellite", or "★ favourites" for all of them), a minimum maximum elevation, and the list of their passes over 24 h, each one to **keep** or not.
+- 5 min before AOS, the pass's satellite is chosen by itself: the rig under CAT and the rotator follow it.
+- The sound of each kept pass is recorded from 5 s before AOS to 30 s after LOS, screen off included; the notification says the next one.
+- Two passes at once: the first goes on, the other is marked lost.
+- Android lets the recorder be armed only with SatMe on screen: it is armed for the next 16 passes (about a day) and armed again each time SatMe opens. It also needs the microphone permission (a first ⏺ recording asks for it).
+- The automatic mode has the recorder: "Record every pass under CAT" waits until it is off.
+
+<p align="center"><img src="images/fr-veille.webp" width="300" alt="The automatic mode on the phone: ISS, RS-44 and SO-50 chosen, 16 passes armed, the 24 h passes to keep"></p>
+
+**Stop the recording at the end of the pass** (on by default): a recording started by hand stops 5 s after the LOS of the chosen satellite's pass; without the option, it goes on until "Stop".
+
 ## Room taken (from 20.79)
 
 **Settings › Recording / SSTV & NOAA › Room taken on the phone**: what the recordings and the SSTV pictures (with their videos and sounds) take. Recordings older than 30 days that serve no pass of the [journal](Pass-journal) and no SSTV picture, and are not being written, are offered for deletion — their list is shown before confirming. The pictures and the journal stay as they are.

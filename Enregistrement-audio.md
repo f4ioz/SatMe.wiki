@@ -54,6 +54,21 @@ Toujours partir bas et monter. Les décodeurs se moquent du volume tant qu'il ne
 - La SSTV automatique, quand elle est armée, garde l'enregistreur. Cet enregistrement ne passe pas pour la SSTV automatique : pas d'avertissement en changeant de satellite, transpondeur laissé tel quel, sa notification dit « enregistrement de chaque passage (CAT) ».
 - Au mieux avec **Carte son du poste** comme source du son.
 
+## Mode automatique : ne manquer aucun passage (à partir de la 20.83)
+
+**Réglages › Enregistrement / SSTV & NOAA › Mode automatique** (désactivé par défaut), comme sur [SatMe-PC](SatMe-PC-fr#mode-automatique--ne-manquer-aucun-passage) :
+
+- Les satellites choisis (« Ajouter un satellite », ou « ★ favoris » pour tous les favoris), une élévation maximale minimale, et la liste de leurs passages des 24 h, chacun à **garder** ou non.
+- 5 min avant l'AOS, le satellite du passage est choisi tout seul : le poste en CAT et le rotor le suivent.
+- Le son de chaque passage gardé est enregistré de 5 s avant l'AOS à 30 s après le LOS, écran éteint compris ; la notification dit le prochain.
+- Deux passages en même temps : le premier continue, l'autre est marqué perdu.
+- Android ne laisse armer l'enregistreur que SatMe à l'écran : il est armé pour les 16 prochains passages (environ un jour) et se réarme à chaque ouverture. Il faut aussi l'autorisation du micro (un premier enregistrement ⏺ la demande).
+- Le mode automatique a l'enregistreur : « Enregistrer chaque passage en CAT » attend qu'il soit coupé.
+
+<p align="center"><img src="images/fr-veille.webp" width="300" alt="Le mode automatique sur le téléphone : ISS, RS-44 et SO-50 choisis, 16 passages armés, les passages des 24 h à garder"></p>
+
+**Arrêter l'enregistrement à la fin du passage** (activé par défaut) : un enregistrement lancé à la main s'arrête 5 s après le LOS du passage du satellite choisi ; sans l'option, il continue jusqu'à « Arrêter ».
+
 ## Place prise (à partir de la 20.79)
 
 **Réglages › Enregistrement / SSTV & NOAA › Place prise sur le téléphone** : ce que prennent les enregistrements et les images SSTV (avec leurs vidéos et sons). Les enregistrements de plus de 30 jours qui ne servent à aucun passage du [journal](Journal-des-passages) ni à aucune image SSTV, et qui ne sont pas en cours, sont proposés à la suppression — leur liste est montrée avant de confirmer. Les images et le journal ne bougent pas.

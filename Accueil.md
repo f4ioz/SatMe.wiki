@@ -13,6 +13,12 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 <img src="images/fr-19-aprs-map.webp" width="200" alt="Carte APRS">
 </p>
 
+## Une station, trois SatMe
+
+<p align="center"><img src="images/satme-ensemble-fr.svg" width="100%" alt="Les trois SatMe : le téléphone, SatMe-PC et SatMe-Node au pied du mât ; le téléphone rejoint le PC par un QR code ; le même moteur partout"></p>
+
+**SatMe** dans la poche, **[SatMe-PC](SatMe-PC-fr)** pour toute la station dans un navigateur (Linux, Windows, Raspberry Pi), **[SatMe-Node](Installer-SatMe-Node)** sur un Raspberry Pi au pied du mât pour le DATV de QO-100. Le même moteur partout ; le téléphone donne ses passages au PC en scannant un QR code. Nouveau : le **mode automatique** suit et enregistre chaque passage des satellites choisis, poste et rotor compris — sur le PC comme sur le téléphone.
+
 **Tu découvres ? [Pourquoi SatMe](Pourquoi-SatMe)** — un vrai passage de l'ISS, ses images, son son, et ce que SatMe fait en trafic.
 
 ## Pour commencer
@@ -40,7 +46,7 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 
 ## Référence
 
-- [Nouveautés, version par version](Nouveautes) — version actuelle : **20.81**
+- [Nouveautés, version par version](Nouveautes) — version actuelle : **20.82**
 - [Serveur GP SatMe](Serveur-GP-SatMe) — le relais d'éléments qu'utilise SatMe, et comment héberger le tien
 - [FAQ et dépannage](FAQ-fr)
 - [Confidentialité](Confidentialite)
