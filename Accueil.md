@@ -19,6 +19,13 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 
 **SatMe** dans la poche, **[SatMe-PC](SatMe-PC-fr)** pour toute la station dans un navigateur (Linux, Windows, Raspberry Pi), **[SatMe-Node](Installer-SatMe-Node)** sur un Raspberry Pi au pied du mât pour le DATV de QO-100. Le même moteur partout ; le téléphone donne ses passages au PC en scannant un QR code. Nouveau : le **mode automatique** suit et enregistre chaque passage des satellites choisis, poste et rotor compris — sur le PC comme sur le téléphone.
 
+**Nouveau sur SatMe-PC (octobre 2026)** : un **cockpit QO-100** qui nomme chaque signal de la cascade ; la **DATV** reçue avec un MiniTiouner, un ADALM-PLUTO ou un bladeRF 2.0 (le démodulateur DVB-S2 de SatMe), sa qualité en clair, des sous-titres en direct, et **émise** avec le modulateur DVB-S2 de SatMe ; la **SSTV** comme sur le téléphone et à l'émission ; un décodeur **FT8 / FT4** plus fort et PSK Reporter ; **phonie → texte** traduite sans Internet. → [SatMe-PC](SatMe-PC-fr)
+
+<p align="center">
+<img src="images/pc-datv.webp" width="49%" alt="SatMe-PC, DATV : un essai en intérieur sur 23 cm, l'ADALM-PLUTO émet et le bladeRF 2.0 reçoit avec le démodulateur DVB-S2 de SatMe">
+<img src="images/pc-datv-qualite.webp" width="49%" alt="Qualité de réception DATV : la marge face au MODCOD, paquets, courbes, PID, constellation">
+</p>
+
 **Tu découvres ? [Pourquoi SatMe](Pourquoi-SatMe)** — un vrai passage de l'ISS, ses images, son son, et ce que SatMe fait en trafic.
 
 ## Pour commencer
@@ -41,7 +48,7 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 | 📒 [Carnet de trafic](Carnet-de-trafic) | Contacts, ADIF, Wavelog / Cloudlog, le pupitre du PC |
 | 🗺 [Carrés et skeds](Carres-et-skeds) | Carte Maidenhead, POTA, hams.at, sked mutuel |
 | 🌍 [QO-100](QO-100-fr) | Le transpondeur géostationnaire à bande étroite |
-| 💻 [SatMe-PC](SatMe-PC-fr) | Toute la station dans un navigateur : carnet avec la station en direct, skeds, QO-100 et DATV (MiniTiouner), SDR, METEOR, le téléphone rejoint par QR code — [installer sous Linux](Installer-SatMe-PC), [SatMe-Node sur un Raspberry Pi](Installer-SatMe-Node) |
+| 💻 [SatMe-PC](SatMe-PC-fr) | Toute la station dans un navigateur : carnet avec la station en direct, skeds, cockpit QO-100, DATV en réception et en émission, SSTV, FT8, phonie → texte, SDR (RTL-SDR, ADALM-PLUTO, bladeRF), METEOR, le téléphone rejoint par QR code — [installer sous Linux](Installer-SatMe-PC), [SatMe-Node sur un Raspberry Pi](Installer-SatMe-Node) |
 | 🧩 [Extensions](Extensions-fr) | FT8 / FT4, radiosondes, clé RTL-SDR |
 
 ## Référence

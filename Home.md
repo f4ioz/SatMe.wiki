@@ -19,6 +19,13 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 
 **SatMe** in your pocket, **[SatMe-PC](SatMe-PC)** for the whole station in a browser (Linux, Windows, Raspberry Pi), **[SatMe-Node](Install-SatMe-Node)** on a Raspberry Pi at the mast for QO-100 DATV. The same engine everywhere; the phone hands its passes to the PC by scanning a QR code. New: the **automatic mode** follows and records every pass of the satellites you choose, rig and rotator included — on the PC as on the phone.
 
+**New on SatMe-PC (October 2026)**: a **QO-100 cockpit** that names every signal on the waterfall; **DATV** received with a MiniTiouner, an ADALM-PLUTO or a bladeRF 2.0 (SatMe's own DVB-S2 demodulator), its quality in plain words, live subtitles, and **transmitted** with SatMe's own DVB-S2 modulator; **SSTV** as on the phone and on the air; a stronger **FT8 / FT4** decoder and PSK Reporter; **voice to text** translated offline. → [SatMe-PC](SatMe-PC)
+
+<p align="center">
+<img src="images/pc-datv.webp" width="49%" alt="SatMe-PC, DATV: an indoor test at 23 cm, ADALM-PLUTO transmitting and bladeRF 2.0 receiving with SatMe's DVB-S2 demodulator">
+<img src="images/pc-datv-qualite.webp" width="49%" alt="DATV reception quality: the margin against the MODCOD, packets, curves, PIDs, constellation">
+</p>
+
 **New here? [Why SatMe](Why-SatMe)** — a real ISS pass, its pictures, its sound, and what SatMe does on the air.
 
 ## Start here
@@ -41,7 +48,7 @@ SatMe is an Android app for radio amateurs working satellites: pass predictions,
 | 📒 [Logbook](Logbook) | Contacts, ADIF, Wavelog / Cloudlog, the PC desk |
 | 🗺 [Grid squares and skeds](Grid-squares-and-skeds) | Maidenhead map, POTA, hams.at, mutual sked |
 | 🌍 [QO-100](QO-100) | The geostationary narrowband transponder |
-| 💻 [SatMe-PC](SatMe-PC) | The whole station in a browser: log with the station live, skeds, QO-100 and DATV (MiniTiouner), SDR, METEOR, the phone joined by QR code — [install on Linux](Install-SatMe-PC), [SatMe-Node on a Raspberry Pi](Install-SatMe-Node) |
+| 💻 [SatMe-PC](SatMe-PC) | The whole station in a browser: log with the station live, skeds, QO-100 cockpit, DATV reception and transmission, SSTV, FT8, voice to text, SDR (RTL-SDR, ADALM-PLUTO, bladeRF), METEOR, the phone joined by QR code — [install on Linux](Install-SatMe-PC), [SatMe-Node on a Raspberry Pi](Install-SatMe-Node) |
 | 🧩 [Extensions](Extensions) | FT8 / FT4, radiosondes, RTL-SDR dongle |
 
 ## Reference
