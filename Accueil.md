@@ -19,11 +19,15 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 
 **SatMe** dans la poche, **[SatMe-PC](SatMe-PC-fr)** pour toute la station dans un navigateur (Linux, Windows, Raspberry Pi), **[SatMe-Node](Installer-SatMe-Node)** sur un Raspberry Pi au pied du mât pour le DATV de QO-100. Le même moteur partout ; le téléphone donne ses passages au PC en scannant un QR code. Nouveau : le **mode automatique** suit et enregistre chaque passage des satellites choisis, poste et rotor compris — sur le PC comme sur le téléphone.
 
-**Nouveau sur SatMe-PC (octobre 2026)** : un **cockpit QO-100** qui nomme chaque signal de la cascade ; la **DATV** reçue avec un MiniTiouner, un ADALM-PLUTO ou un bladeRF 2.0 (le démodulateur DVB-S2 de SatMe), sa qualité en clair, des sous-titres en direct, et **émise** avec le modulateur DVB-S2 de SatMe ; la **SSTV** comme sur le téléphone et à l'émission ; un décodeur **FT8 / FT4** plus fort et PSK Reporter ; **phonie → texte** traduite sans Internet. → [SatMe-PC](SatMe-PC-fr)
+**Nouveau sur SatMe-PC (octobre 2026)** : une **nouvelle page** (rail des espaces de travail, bandeau, palette Ctrl+K, manuel intégré sur F1, la puce « Son ») ; le **Montage**, la station dessinée telle qu'elle est câblée et allumée en direct, modifiée par glisser-déposer ; un **récepteur SDR** avec mémoires en dossiers, balayage, nettoyage du son, CTCSS, I/Q « remonter le temps », générateur d'essai et mesures ; l'**IC-9700 par le réseau** (CAT et son reçu, AF ou FI) ; le **cockpit QO-100** avec jusqu'à quatre décodeurs à la fois, PSK31, RTTY et la télémesure de la balise ; la **DATV** en DVB-S2 et DVB-S ; la **télémesure** (paquets 9600 bit/s, SSDV, FUNcube) ; **ADS-B**, **AIS** et **météo spatiale** sur une carte sans Internet ; un **rapport de passage** ; rigctld, la molette USB, des annonces vocales, l'accès à distance derrière un mot de passe. → [SatMe-PC](SatMe-PC-fr)
 
 <p align="center">
+<img src="images/pc-espaces-palette.png" width="49%" alt="SatMe-PC : le rail des espaces de travail, le bandeau, la barre d'état et la palette Ctrl+K">
+<img src="images/pc-montage.png" width="49%" alt="Montage d'une station QO-100, allumé pour une émission simulée, les fonctions de SatMe à droite">
+</p>
+<p align="center">
+<img src="images/pc-sdr.png" width="49%" alt="Onglet SDR avec le générateur d'essai : spectre, loupe et cascade">
 <img src="images/pc-datv.webp" width="49%" alt="SatMe-PC, DATV : un essai en intérieur sur 23 cm, l'ADALM-PLUTO émet et le bladeRF 2.0 reçoit avec le démodulateur DVB-S2 de SatMe">
-<img src="images/pc-datv-qualite.webp" width="49%" alt="Qualité de réception DATV : la marge face au MODCOD, paquets, courbes, PID, constellation">
 </p>
 
 **Tu découvres ? [Pourquoi SatMe](Pourquoi-SatMe)** — un vrai passage de l'ISS, ses images, son son, et ce que SatMe fait en trafic.
@@ -48,7 +52,7 @@ SatMe est une application Android pour les radioamateurs qui trafiquent par sate
 | 📒 [Carnet de trafic](Carnet-de-trafic) | Contacts, ADIF, Wavelog / Cloudlog, le pupitre du PC |
 | 🗺 [Carrés et skeds](Carres-et-skeds) | Carte Maidenhead, POTA, hams.at, sked mutuel |
 | 🌍 [QO-100](QO-100-fr) | Le transpondeur géostationnaire à bande étroite |
-| 💻 [SatMe-PC](SatMe-PC-fr) | Toute la station dans un navigateur : carnet avec la station en direct, skeds, cockpit QO-100, DATV en réception et en émission, SSTV, FT8, phonie → texte, SDR (RTL-SDR, ADALM-PLUTO, bladeRF), METEOR, le téléphone rejoint par QR code — [installer sous Linux](Installer-SatMe-PC), [SatMe-Node sur un Raspberry Pi](Installer-SatMe-Node) |
+| 💻 [SatMe-PC](SatMe-PC-fr) | Toute la station dans un navigateur : carnet avec la station en direct, skeds, cockpit QO-100, DATV en réception et en émission, SSTV, FT8, télémesure, phonie → texte, SDR (RTL-SDR, ADALM-PLUTO, bladeRF, FI de l'IC-9700), le Montage de la station, ADS-B, AIS, météo spatiale, METEOR, le téléphone rejoint par QR code — [installer sous Linux](Installer-SatMe-PC), [SatMe-Node sur un Raspberry Pi](Installer-SatMe-Node) |
 | 🧩 [Extensions](Extensions-fr) | FT8 / FT4, radiosondes, clé RTL-SDR |
 
 ## Référence
