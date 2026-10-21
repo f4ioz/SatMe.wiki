@@ -46,6 +46,12 @@ En face de chaque choix, SatMe affiche la fréquence que le poste montrerait pou
 
 L'oscillateur d'un downconverter dérive, surtout à froid. Avec la clé SDR, SatMe cherche la balise médiane et affiche son écart ; **Caler sur la balise** écrit l'écart dans le calage et toutes les fréquences se remettent d'aplomb d'un coup. Sans clé, accorde la balise, lis la fréquence réellement entendue et tape-la sous **Calage sur la balise**.
 
+## Un LNB qui dérive
+
+Un LNB sans référence extérieure bouge avec la température, parfois de quelques hertz par seconde, parfois par sauts de ±25 Hz en une seconde ; les tons de FT8 sont à 6,25 Hz les uns des autres. Le calage sur la balise suit maintenant une dérive réelle de plus près, et le décodeur FT8 cherche et ôte la dérive commune d'un créneau. SatMe-PC ajoute un **verrouillage sur la balise** qui ôte les sautillements de tout le transpondeur (voir [SatMe-PC › Un LNB qui dérive](SatMe-PC-fr#un-lnb-qui-dérive)).
+
+Cela atténue, sans régler : **la vraie réponse est un LNB tenu par une référence** — par exemple un LNB Twin dont la PLL prend le 25 MHz d'un GPSDO (voir [LNB et référence GPSDO](SatMe-PC-fr#lnb-et-référence-gpsdo)). Le calage reste alors utile pour l'écart fixe.
+
 ## Astuces
 
 - Un oscillateur de montée non mesuré est signalé : vérifie ce que le poste affiche avant d'émettre.

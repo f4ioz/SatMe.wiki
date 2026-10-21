@@ -4,6 +4,14 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
+## 20.83 (coming to Google Play)
+
+- **CAT**: the rig moves to the new satellite at once (linear or FM). See [Rig control (CAT)](Rig-control-CAT).
+- **Rotator**: the pass planned before AOS, a 180° flip instead of a full turn. See [Rotator](Passes-and-tracking#rotator).
+- **Log**: the satellite taken from the rig; satellite, date and time editable; compound calls (EA3/M5JFS) and flags. See [Logbook](Logbook).
+- **QO-100**: the beacon calibration follows a drifting LNB; FT8 tolerates drift. See [QO-100](QO-100#a-drifting-lnb).
+- **SatMe-PC**: many new features (station layout, IC-9700 over the LAN, telemetry, SSTV campaigns…), see [SatMe-PC](SatMe-PC).
+
 ## 20.82
 
 - **METEOR pictures (LRPT)**, in beta, see [METEOR pictures](METEOR): METEOR-M2-3 and M2-4 decoded on the phone from an RTL-SDR dongle — colour by day and infrared, north up, a preview while the pass comes in; started by hand or by itself a minute before each pass; a raw I/Q WAV recording decoded too. Checked on the recording of a real pass, not yet live. On a METEOR page, a **METEOR card** replaces SSTV with one button, **Receive the pictures**; the LRPT 72 kbps channel is chosen by itself.

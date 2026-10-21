@@ -4,6 +4,14 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
+## 20.83 (bientôt sur Google Play)
+
+- **CAT** : le poste se cale aussitôt sur le nouveau satellite (linéaire ou FM). Voir [Pilotage du poste (CAT)](Pilotage-CAT).
+- **Rotor** : le passage planifié avant l'AOS, retournement à 180° plutôt que le grand tour. Voir [Rotor](Passages-et-suivi#rotor).
+- **Carnet** : le satellite noté d'après le poste ; satellite, date et heure modifiables ; indicatifs composés (EA3/M5JFS) et drapeaux. Voir [Carnet de trafic](Carnet-de-trafic).
+- **QO-100** : le calage sur la balise suit un LNB qui dérive ; FT8 tolère la dérive. Voir [QO-100](QO-100-fr#un-lnb-qui-dérive).
+- **SatMe-PC** : nombreuses nouveautés (Montage, IC-9700 par le réseau, télémesure, campagnes SSTV…), voir [SatMe-PC](SatMe-PC-fr).
+
 ## 20.82
 
 - **Images METEOR (LRPT)**, en bêta, voir [Images METEOR](Images-METEOR) : METEOR-M2-3 et M2-4 décodés sur le téléphone depuis une clé RTL-SDR — couleur de jour et infrarouge, nord en haut, un aperçu pendant le passage ; démarrage à la main ou tout seul une minute avant chaque passage ; un enregistrement WAV I/Q brut décodé aussi. Vérifié sur l'enregistrement d'un vrai passage, pas encore en direct. Sur la page d'un METEOR, une **carte METEOR** remplace la SSTV avec un bouton, **Recevoir les images** ; la voie LRPT 72 kbps est choisie d'office.
