@@ -4,6 +4,25 @@
 
 The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
 
+## Upcoming (after 20.83)
+
+On the main branch, not yet in a published version.
+
+- **SatMe-Node in SatMe-PC**: a **Station › SatMe-Node** page — the Pi's health (temperature and throttling, load, memory, microSD, network and I/Q stream, USB boards), **each board's role** (DATV receiver, SDR receiver, transmitter), services, version against the PC's, log; **restart or switch off the Pi**, after a confirmation. The node's SDR as the PC's receiver, its transmitter (off by default, allowed only on the node itself); Montage draws the node and proposes a Twin LNB's wiring. The install guide redone: which Pi for which boards, Twin LNB, bladeRF and Pluto, Java on Debian 13. See [SatMe-PC › SatMe-Node](SatMe-PC#satme-node-its-sdr-its-transmitter-its-health) and [Install SatMe-Node](Install-SatMe-Node).
+- **DATV**: the node's LNB supply kept when changing station, from the PC as from the phone; SatMe-PC finds a receiving node by itself. On the phone, the wide band's stations received with a touch and the picture full screen (see [QO-100](QO-100#datv-through-a-satme-node)); on the PC, **Émis | Reçu**: the picture transmitted beside the one received, each enlarged.
+- **SSTV sheet**: fewer pictures than the template, chosen and reordered, laid out as large as can be; one copy of each slide of a series sent again and again; a **Background** tab: a background (built in, four NASA pictures or your own, fitted to the sheet) and up to three patches dragged and resized, their surround removed. On the phone and the PC. See [SSTV](SSTV#sstv-sheet).
+- **The IC-9700 transmits from SatMe-PC**: PTT held (one client, 2 s watchdog, time-out), the page's microphone to the rig (USB sound card or network), RF power capped; HTTPS for the page opened from another machine. See [SatMe-PC › The IC-9700 transmitting](SatMe-PC#the-ic-9700-transmitting).
+- **SSTV**: a picture ends when only FM noise remains; pictures named after the sound that made them (QO-100 when it is the dongle on QO-100); a picture's satellite corrected from the viewer.
+- Fixed: a pass's contacts are no longer drawn on top of each other in the log.
+
+<p align="center">
+<img src="images/pc-satme-node.webp" width="100%" alt="SatMe-PC, Station › SatMe-Node: the Pi's health, the board roles, the services with Redémarrer le Pi and Éteindre le Pi, the version, the log">
+</p>
+<p align="center">
+<img src="images/pc-planche-decor.webp" width="58%" alt="The sheet in SatMe-PC, Décor tab: six ISS pictures fitted large on a twelve-box template, the NASA « Earth's glow » background, the Expedition 75 patch, surround removed">
+<img src="images/pc-datv-emis-recu.webp" width="40%" alt="DATV, Émis | Reçu (states simulated for the screenshot): the test card sent on the left, the picture received on the right, MER 7.4 dB">
+</p>
+
 ## 20.83 (coming to Google Play)
 
 - **CAT**: the rig moves to the new satellite at once (linear or FM). See [Rig control (CAT)](Rig-control-CAT).

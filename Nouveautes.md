@@ -4,6 +4,25 @@
 
 Les versions publiées sur Google Play, de la plus récente à la plus ancienne. Le [README](https://github.com/f4ioz/SatMe/blob/main/README.fr.md) donne la liste complète des fonctions.
 
+## En cours (après la 20.83)
+
+Sur la branche principale, pas encore dans une version publiée.
+
+- **SatMe-Node dans SatMe-PC** : une page **Station › SatMe-Node** — santé du Pi (température et bridage, charge, mémoire, microSD, réseau et flux I/Q, cartes USB), **rôle de chaque carte** (réception DATV, récepteur SDR, émetteur), services, version face à celle du PC, journal ; **redémarrer ou éteindre le Pi**, après confirmation. Le SDR du node comme récepteur du PC, son émetteur (décoché au départ, autorisé seulement sur le node) ; le Montage dessine le node et propose le câblage d'un LNB Twin. Le guide d'installation refait : quel Pi pour quelles cartes, LNB Twin, bladeRF et Pluto, Java sur Debian 13. Voir [SatMe-PC › SatMe-Node](SatMe-PC-fr#satme-node--son-sdr-son-émetteur-sa-santé) et [Installer SatMe-Node](Installer-SatMe-Node).
+- **DATV** : l'alimentation LNB du node gardée quand on change de station, depuis le PC comme depuis le téléphone ; SatMe-PC retrouve seul un node qui reçoit. Sur le téléphone, les stations de la bande large à recevoir d'un toucher et l'image en plein écran (voir [QO-100](QO-100-fr#la-datv-par-un-satme-node)) ; sur le PC, **Émis | Reçu** : l'image émise à côté de l'image reçue, chacune agrandie.
+- **Planche SSTV** : moins d'images que le modèle, choisies et rangées, disposées le plus grand possible ; une seule copie de chaque diapo d'une série envoyée en boucle ; un onglet **Décor** : un fond (intégré, quatre images NASA ou la vôtre, ajustée à la planche) et jusqu'à trois écussons glissés et redimensionnés, leur contour enlevé. Sur le téléphone et sur le PC. Voir [Images SSTV](Images-SSTV#planche-sstv).
+- **L'IC-9700 émet depuis SatMe-PC** : PTT tenu (un seul client, 2 s de garde, minuterie), le micro de la page vers le poste (carte son USB ou réseau), puissance plafonnée ; HTTPS pour la page ouverte d'une autre machine. Voir [SatMe-PC › L'IC-9700 en émission](SatMe-PC-fr#lic-9700-en-émission).
+- **SSTV** : une image finit quand il ne reste que le bruit FM ; les images nommées d'après le son qui les a faites (QO-100 quand c'est la clé sur QO-100) ; le satellite d'une image corrigé depuis la visionneuse.
+- Corrigé : les contacts d'un passage ne se dessinent plus les uns sur les autres dans le carnet.
+
+<p align="center">
+<img src="images/pc-satme-node.webp" width="100%" alt="SatMe-PC, Station › SatMe-Node : la santé du Pi, les rôles des cartes, les services avec Redémarrer le Pi et Éteindre le Pi, la version, le journal">
+</p>
+<p align="center">
+<img src="images/pc-planche-decor.webp" width="58%" alt="La planche dans SatMe-PC, onglet Décor : six images de l'ISS ajustées en grand sur un modèle de douze cases, le fond NASA « Lueur de la Terre », l'écusson de l'Expédition 75, contour enlevé">
+<img src="images/pc-datv-emis-recu.webp" width="40%" alt="DATV, Émis | Reçu (états simulés pour la capture) : la mire émise à gauche, l'image reçue à droite, MER 7,4 dB">
+</p>
+
 ## 20.83 (bientôt sur Google Play)
 
 - **CAT** : le poste se cale aussitôt sur le nouveau satellite (linéaire ou FM). Voir [Pilotage du poste (CAT)](Pilotage-CAT).

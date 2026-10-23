@@ -95,6 +95,13 @@ Tap a picture to see it. Each picture received from 20.76 on keeps **its own sou
 
 Templates are kept, ready for the next series.
 
+**Fewer pictures than the template** *(upcoming, after 20.83)*: **Pictures on the sheet** — *Template (12)*, or 1, 2, 3, 4, 6, 8, 9… — keeps the background and lays that many pictures out as large as they can be; a tap on a picture puts it on the sheet or takes it off, **◀ Before** / **After ▶** move it. **Fill in order of reception** takes one copy of each slide of a series sent again and again, the one least spoilt by the decoder's green noise.
+
+**Background** *(upcoming)*, a fifth tab:
+
+- **Sheet background**: Starry sky, Dusk, Abyss, Slate, or four NASA pictures (aurora australis and Earth's glow seen from the ISS, an orbital sunrise, Hubble's Lagoon Nebula); or **your picture**, which fills the sheet without being stretched (what overflows is cut off around the centre). An imported template keeps its own background.
+- **Patches**: up to three (a mission patch, a club logo…), dragged with a finger, pinched or pulled by their corner to resize them. **Remove the surround** makes the plain background round the patch (black, white…) transparent; a round patch is cut to its circle.
+
 ### The sheet on the PC (from 20.80)
 
 On a big screen, with the mouse: the same sheets, made from the PC. Turn on the **control desk** (**Settings › Share and listen › Share**, under the broadcast): below its address, **SSTV sheet on the PC** gives the same address followed by `planche`, opened in the PC's browser with the same six-digit code — or the **SSTV sheet** link at the top of the control desk. The phone can be plugged into the PC by its USB cable (**USB tethering** in Android's settings): no Wi-Fi, no internet needed.
@@ -106,6 +113,14 @@ On a big screen, with the mouse: the same sheets, made from the PC. Turn on the 
 - **Texts**: callsign, name, locator, dates and title typed on the keyboard; free texts, their colour and background.
 - **Import a template** straight from the PC (a JPEG or PNG, 25 MB at most): the phone finds its boxes and frames, as when imported on the phone.
 - **Download the sheet (PNG)**: made by the phone at full resolution and saved on the PC.
+- *(upcoming, after 20.83)* **Pictures on the sheet**: fewer pictures than the template, clicked one by one or by number, the sheet fitted so they are as large as can be; **Background** (the page's *Décor* tab in French): a background (built in, a NASA picture or your own) and up to three patches dragged with the mouse, the wheel or their corner for their size, the surround removed if need be.
+
+<p>
+<img src="images/pc-planche-decor.webp" width="74%" alt="The sheet in SatMe-PC (French page), Décor tab: six ISS pictures (ARISS, October 2026) on a twelve-box template, fitted large, the « Lueur de la Terre (NASA, ISS) » background, the Expedition 75 patch placed on the left, its surround removed">
+<img src="images/pc-planche-choix.webp" width="22%" alt="Images tab: pictures on the sheet — Template (12), 1, 2, 3, 4, 6, 8, 9, 12 — and the gallery, the picture placed marked 6/6">
+</p>
+
+*Captured on SatMe-PC (French page); the phone's control desk page has the same tabs.*
 
 What the page shows is drawn by the phone, with the very drawing of its own screen: the sheet downloaded is the one seen. Everything is saved on the phone as you go, ready on the phone too. Nothing can be deleted from the PC: a template is deleted on the phone only.
 

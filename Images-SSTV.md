@@ -95,6 +95,13 @@ Touchez une image pour la voir. Chaque image reçue à partir de la 20.76 garde 
 
 Les modèles sont gardés, prêts pour la série suivante.
 
+**Moins d'images que le modèle** *(en cours, après la 20.83)* : **Images sur la planche** — *Modèle (12)*, ou 1, 2, 3, 4, 6, 8, 9… — garde le décor et place ce nombre d'images aussi grandes que possible ; un toucher sur une image la met sur la planche ou l'en retire, **◀ Avant** / **Après ▶** changent sa place. **Remplir par ordre de réception** ne prend qu'une copie de chaque diapo d'une série envoyée en boucle, la moins abîmée par le bruit vert du décodeur.
+
+**Décor** *(en cours)*, un cinquième onglet :
+
+- **Fond de la planche** : Ciel étoilé, Crépuscule, Abysse, Ardoise, ou quatre images de la NASA (aurore australe et lueur de la Terre vues de l'ISS, lever de soleil orbital, nébuleuse de la Lagune par Hubble) ; ou **votre image**, qui remplit la planche sans être déformée (ce qui dépasse est coupé autour du centre). Un modèle importé garde son propre fond.
+- **Écussons** : jusqu'à trois (un écusson de mission, un logo de club…), glissés au doigt, pincés ou tirés par leur coin pour changer leur taille. **Enlever le contour** rend transparent le fond uni autour de l'écusson (noir, blanc…) ; un écusson rond est découpé en cercle.
+
 ### La planche sur le PC (à partir de la 20.80)
 
 Sur un grand écran, à la souris : les mêmes planches, faites depuis le PC. Activez le **poste de commande** (**Réglages › Partage et écoute › Partage**, sous la diffusion) : sous son adresse, **Planche SSTV sur le PC** donne la même adresse suivie de `planche`, à ouvrir dans le navigateur du PC avec le même code à six chiffres — ou le lien **Planche SSTV** en haut du poste de commande. Le téléphone peut être branché au PC par son câble USB (**partage de connexion USB** dans les réglages d'Android) : ni Wi-Fi ni internet nécessaires.
@@ -106,6 +113,14 @@ Sur un grand écran, à la souris : les mêmes planches, faites depuis le PC. Ac
 - **Textes** : indicatif, nom, locator, dates et titre tapés au clavier ; textes libres, leur couleur et leur fond.
 - **Importer un modèle** directement depuis le PC (un JPEG ou un PNG, 25 Mo au plus) : le téléphone trouve ses cases et ses cadres, comme à l'import sur le téléphone.
 - **Télécharger la planche (PNG)** : fabriquée par le téléphone en pleine résolution et enregistrée sur le PC.
+- *(en cours, après la 20.83)* **Images sur la planche** : moins d'images que le modèle, cliquées une à une ou par nombre, la planche ajustée pour qu'elles soient les plus grandes ; **Décor** : un fond (intégré, image NASA ou la vôtre) et jusqu'à trois écussons glissés à la souris, la molette ou le coin pour leur taille, contour enlevé au besoin.
+
+<p>
+<img src="images/pc-planche-decor.webp" width="74%" alt="La planche dans SatMe-PC, onglet Décor : six images de l'ISS (ARISS, octobre 2026) sur un modèle de douze cases, ajustées en grand, le fond « Lueur de la Terre (NASA, ISS) », l'écusson de l'Expédition 75 placé à gauche, son contour enlevé">
+<img src="images/pc-planche-choix.webp" width="22%" alt="Onglet Images : Images sur la planche — Modèle (12), 1, 2, 3, 4, 6, 8, 9, 12 — et la galerie, l'image placée marquée 6/6">
+</p>
+
+*Captures faites sur SatMe-PC ; la page du poste de commande du téléphone a les mêmes onglets.*
 
 Ce que montre la page est dessiné par le téléphone, avec le dessin même de son écran : la planche téléchargée est celle qu'on a vue. Tout est enregistré sur le téléphone au fur et à mesure, prêt aussi sur le téléphone. Rien ne peut être supprimé depuis le PC : un modèle se supprime sur le téléphone seulement.
 

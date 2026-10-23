@@ -52,6 +52,16 @@ Un LNB sans référence extérieure bouge avec la température, parfois de quelq
 
 Cela atténue, sans régler : **la vraie réponse est un LNB tenu par une référence** — par exemple un LNB Twin dont la PLL prend le 25 MHz d'un GPSDO (voir [LNB et référence GPSDO](SatMe-PC-fr#lnb-et-référence-gpsdo)). Le calage reste alors utile pour l'écart fixe.
 
+## La DATV par un SatMe-Node
+
+*En cours, après la 20.83.* Écran **QO-100** → **DATV bande large (MiniTiouner sur un SatMe-Node)** : le téléphone pilote le MiniTiouner d'un [SatMe-Node](Installer-SatMe-Node) posé près de la parabole (son adresse et son code, **Associer**) et montre l'image par son propre décodeur, avec l'accrochage, la MER et la constellation.
+
+- **Stations sur la bande large** (décoché d'origine) : le spectre public de la station sol de QO-100 (BATC), reçu par Internet tant que l'écran est ouvert — rien n'y est envoyé ; les stations en l'air, nommées une fois reçues, à **recevoir d'un toucher**.
+- Le téléphone reprend du node l'oscillateur calé, l'entrée et l'**alimentation LNB** en cours : changer de station ne coupe plus le LNB que le node alimente (de même depuis SatMe-PC, qui retrouve seul un node en réception).
+- L'image en **plein écran**, en paysage, d'un toucher.
+
+Le même node vu de SatMe-PC (santé, rôles des cartes, redémarrer ou éteindre le Pi) : [SatMe-PC › SatMe-Node](SatMe-PC-fr#satme-node--le-récepteur-à-côté-de-lantenne).
+
 ## Astuces
 
 - Un oscillateur de montée non mesuré est signalé : vérifie ce que le poste affiche avant d'émettre.
