@@ -56,7 +56,7 @@ Always start low and come up. The decoders do not care about volume as long as i
 
 ## Automatic mode: miss no pass (from 20.83)
 
-**Settings › Recording / SSTV & NOAA › Automatic mode** (off by default), as on [SatMe-PC](SatMe-PC#automatic-mode-miss-no-pass):
+**Settings › Recording / SSTV & NOAA › Automatic mode** (off by default), as on [SatMe-PC](SatMe-PC-Passes-and-Agenda#the-agenda-and-the-automatic-mode):
 
 - The satellites chosen ("Add a satellite", or "★ favourites" for all of them), a minimum maximum elevation, and the list of their passes over 24 h, each one to **keep** or not.
 - 5 min before AOS, the pass's satellite is chosen by itself: the rig under CAT and the rotator follow it.

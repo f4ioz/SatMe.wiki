@@ -1,0 +1,112 @@
+🇫🇷 [Version française](SatMe-PC-Carnet-et-Journal)
+
+# SatMe-PC — logbook, pass journal, phone
+
+← [SatMe-PC guide](SatMe-PC) · *October 2026*
+
+The **Carnet** workspace (key **5**): the logbook with the station live, the pass journal replayed with its sound (video, GIF, report), and the passes that came from the phone. The SSTV sheet has its own page: [SSTV sheet](SatMe-PC-SSTV-sheet).
+
+## The logbook
+
+**Where**: Carnet › **Carnet** (key **N**: the cursor on the callsign).
+
+<p align="center">
+<img src="images/pc-carnet.webp" width="49%" alt="Carnet tab: a new contact, and beside it the station live — FO-29, its frequencies, the polar plot, the rotator">
+<img src="images/pc-carnet-contacts.webp" width="49%" alt="Carnet tab, the contacts: tick several to delete them, the upload state of each">
+</p>
+
+### Logging a contact
+
+**Nouveau contact** card (new contact):
+
+1. **INDICATIF** (callsign): predicted from the log and QRZ (**Tab** goes from one prediction to the next). The station's record shows beside it.
+2. **Carré** (square), **RS ↑** and **↓** (59 / 59 by default), **Note**.
+3. **Enregistrer (Entrée)** (save, Enter). The contact is timed at saving, with the satellite's azimuth and elevation, your square, the mode and the frequencies.
+
+- **Which satellite**: the **Noté sur** (logged on) line says it, and why. The contact is logged on the **Satellite** chosen in the list (for this contact), otherwise on the rig's (the followed satellite, Doppler by CAT), on QO-100 when *Appliquer au poste* (apply to the rig) is ticked in the QO-100 cockpit or when the contact is typed in the cockpit; **auto** goes back to the rule. An SDR receiver listening to QO-100 in the background does not change the log.
+- **After the pass**: tick *Après le passage : un passage déjà fini, à son heure* (after the pass: a pass already over, at its time), choose the satellite, the mode, the pass and the time.
+- **● Enregistrer le son** and *couper à la fin du passage*, as in Suivi.
+- **Compound callsigns** (`EA3/M5JFS`, `DL1ABC/P`, `F/ON4ABC/P`): the country is that of the operating prefix, with its **flag**. When QRZ does not have the compound form, the record is the operator's, identity only. A square taken from a record belongs to the callsign as typed.
+- **CW decoder** (a card under the entry, off as long as *Décodeur CW* is not ticked): the tone found by itself (or 500 to 900 Hz), the speed and the Doppler followed; a decoded callsign goes into the entry with one click.
+- **Voice to text** (a card under the entry): see [Voice to text](SatMe-PC-Digital-modes#voice-to-text-phonie--texte).
+
+### The station, the contacts, the records
+
+Three views on the right: **Station en direct** (station live), **Contacts**, **🏆 Records**.
+
+- **Station en direct**: the followed satellite, azimuth and elevation, range, AOS / LOS, the elevation profile and the sky, the transmitter and its frequencies, the rig (RX, TX, mode, Doppler), where you are in a linear transponder, the rotator, the recording, the SDR dongle. When you type a callsign: its **record** (QRZ photo, name, location, distance, map, QSL) and **all your past contacts** with their notes.
+- **Contacts**: *Filtrer* (filter: callsign, square, satellite…), **⤓ ADIF**, **⤓ Lot pour le téléphone** (batch for the phone), and on each row:
+  - the upload state to the online log: ✓ uploaded, « ⏱ 25 s » (goes at the end of the countdown) and **⏸** (pause it), **▶** (resume; or refused, with the reason), **⬆** (upload by hand);
+  - **⌖**: its pass on the sky and the rotator's path as it went, taken from the journal (cyan: the satellite, yellow: the moment of the contact);
+  - **✎**: **Modifier le contact** (edit the contact) — callsign, square, **Satellite** (the list, QO-100, a free name, « terrestre »), **Date** and **UTC** time (**maintenant**, now), mode, reports, name, QTH, note, **QRZ**; **Enregistrer**, **Annuler**, **Supprimer** (save, cancel, delete). Azimuth, elevation, frequencies and the log's order follow; a duplicate (same callsign, same satellite, 10 min) is reported. A contact already uploaded online is not corrected there: do it there too;
+  - **🗑**: delete (those already uploaded online stay there).
+  - Tick several rows: ADIF, batch, or **Supprimer** in one go.
+- **🏆 Records**: the farthest contact of all, of each satellite, mode and country; the continents (WAC); the distances passed.
+
+### Exporting, uploading, importing
+
+- **Exporter en ADIF** (export as ADIF: `carnet.adi`); **Déposer au carnet en ligne** (upload to the online log: the contacts not uploaded yet).
+- **The online log** (Wavelog / Cloudlog) is set in *Réglages › Services en ligne*: the address, the API key, **Lire les profils** (read the profiles: the station profile for the place you operate from, chosen or **created**), and *Envoyer chaque nouveau contact au carnet en ligne* (send each new contact to the online log) after a delay of your choice (30 s to 30 min), time to correct it or hold it back (⏸).
+- **Importer** (import; folded under the log): **Depuis le carnet en ligne (Wavelog)…** (from the online log: tick the profiles, *Importer les contacts satellite*) or **an ADIF file** (Wavelog export, LoTW…); *ces contacts sont déjà dans le carnet en ligne* (these contacts are already in the online log) avoids uploading them again. Satellite contacts missing from the log come in with the satellite's position at their time; their passes are rebuilt in the Journal.
+
+## SatMe on the phone
+
+**Where**: Carnet › Importer › **Depuis le téléphone (Wi-Fi)…** (from the phone)
+
+<p align="center"><img src="images/satme-qr-en.svg" width="100%" alt="From the phone to the PC in three gestures: the PC shows a QR code, the phone scans it, the ticked passes arrive with their contacts, SSTV pictures and sounds"></p>
+
+- **By QR code**: the PC shows one (choose its **address** if it has several); on the phone, *Settings → Share and listen → Share → Scan the PC's QR code*. The phone opens its control desk and the PC connects to it by itself (same Wi-Fi). On Linux, open the page's port + 1 (`8091` by default): `sudo ufw allow from 192.168.1.0/24 to any port 8091 proto tcp`.
+- **Or by hand**: the address (`http://…/c/…/`) and the code shown by the phone, **Connecter**.
+- The phone's passes are listed; the ticked ones (**tout**, all) arrive with their **SSTV pictures**, their **recordings** (as WAV, the spoken announcement removed) and their **contacts** (*contacts déjà au carnet en ligne*, contacts already in the online log, ticked by default): **Importer la sélection** (import the selection).
+- A **pass file (.zip)** made on the phone (« Fichier du passage » in its journal) can also be given under *SatMe sur le téléphone*.
+- The phone's settings (its `.json` backup): *Réglages › Téléphone*.
+
+## Pass journal
+
+**Where**: Carnet › **Journal** (a separate page, `http://localhost:8090/journal`). Every pass followed by SatMe-PC is kept there: its track, its sound, its contacts, its SSTV pictures, its APRS frames, its S-meter.
+
+<p align="center"><img src="images/pc-journal-carte.webp" width="100%" alt="Journal: RS-44 replayed on the map, the planned track dashed, the footprint, F5RRO in its place on the track and at its square"></p>
+
+**The list** (on the left, the most recent first; **Tous les satellites**, all satellites, or a single one): each pass with its date, its duration, its max elevation, and what it holds — **♪** a recording, *N QSO*, *N SSTV*, *N APRS*, *S-mètre*, *reconstitué* (rebuilt). A click opens it. (The list is read when the page opens: reload it to see a pass that has just ended.)
+
+**The replay**:
+
+- **Ciel** | **Carte**: the pass on the sky (planned dashed, done in cyan, the SSTV pictures in orange), or on the map (planned track dashed, followed part solid, footprint, each contact on the track at its moment and at its square; drag, wheel, double-click: the whole pass). The map loads the OpenStreetMap tiles (kept 30 days).
+- **The moment** (on the right): the time, Az / El, the RX frequency, the **S-meter** read over CAT (IC-9700, IC-9100, IC-910H, TS-2000), the SSTV picture coming in, the record of the station worked.
+- **▶ Lecture** / **⏸ Pause** (play / pause), **−10 s**, **+10 s**, **Vitesse** (speed) ×1 / ×2 / ×4, *Lecture accélérée* (fast playback: quick and silent where nothing is logged or heard). Without a recording, the replay goes ten times faster.
+- **The timeline** under the replay: click = go to that moment, **drag** = choose a section, wheel = zoom, double-click = the whole pass; **Space** play / pause, **← →** ±5 s (**Shift**: ±30 s).
+- **Rapport du passage** (pass report; a link in the pass's header): see below.
+
+Four tabs on the right:
+
+- **Moments**: each contact, APRS frame, SSTV picture, at its time (a click goes there); **Choisir ce morceau** (choose this section) takes the whole moment; then the **Enregistrements** (recordings, ⤓) and the pass's **Journal Doppler / CAT (CSV)**.
+- **Rejeu** (replay): fast playback and its speed (×5 to ×50), start N s before a contact, carry on N s after, slow down on the activity heard; **Afficher** (show): the SSTV picture coming in, the station's record, the S-meter, the RX frequency, my callsign and my locator on the map. Kept in this browser.
+- **Fabriquer** (make; see below).
+- **Ajouter** (add): **a contact, at its time** (callsign predicted and QRZ, square, mode — *auto (selon le passage)* (according to the pass) —, RS, comment, the time of the paused replay; **Ajouter** or Enter: it goes to the log); **a sound** (WAV or MP3, its start; 400 MB at most); **pictures** (PNG or JPEG, received at…, their mode).
+
+**+ Passage** (at the top): a pass made from nothing — the **Satellite**, the **Passage** (those of the last 7 days, or *autres heures…*, other times: start and end by hand), **Créer le passage** (create the pass); then its recording, its pictures and its contacts in *Ajouter*. Passes can only be deleted on the phone.
+
+### Fabriquer: sound, picture, video, GIF, pass file
+
+<p align="center">
+<img src="images/pc-journal.webp" width="49%" alt="Pass journal: an ISS pass replayed on the map">
+<img src="images/pc-journal-cadre.webp" width="49%" alt="A 3:4 video: the file's frame on the map, the caption below">
+</p>
+
+1. **Le morceau choisi** (the chosen section: dragged on the timeline, or *Choisir ce morceau*; with a **title**: « QSO EA4XYZ ») or **Le passage entier** (the whole pass).
+2. **Taille de la vidéo** (video size: 480, 720 or 1080 px), **Vue** (view) *Ciel* or *Carte*, **Format** *écran (16:9)* (screen) or *téléphone (3:4)* (phone). **The file's frame is drawn on the replay**: what is inside the frame is what the file shows, the caption at the bottom.
+3. Options: *Ouvrir sur un titre* (open on a title), *Finir sur un bilan (passage entier)* (end on a summary, whole pass), *Avec le son de l'enregistrement* (with the recording's sound), *Accélérée comme le rejeu* (sped up like the replay), *Fichier du passage avec ses contacts* (pass file with its contacts).
+4. **Son (WAV)**, **Image de ce moment** (picture of this moment), **Vidéo**, **GIF animé** or **Fichier du passage (.zip)**; then **⤓ Télécharger** (download; files `SatMe_<SAT>_<date>Z_<titre>.mp4`… in `exports/`). The video needs **ffmpeg**.
+
+**The video's SSTV picture, with the mouse**: when *l'image SSTV qui arrive* (the SSTV picture coming in) is ticked, a dashed orange frame (« Image SSTV de la vidéo ») appears when hovering over the replay: **drag** it to move it, pull its **corner** (or use the **wheel**) for its size (4:3, from 15 to 90 % of the width). It is kept by the station and used as it is by the picture, the GIF and the video, in 16:9 as in 3:4. **Auto** puts it back in its original place: at the top, in the corner opposite the satellite.
+
+<p align="center"><img src="images/pc-journal-sstv.webp" width="100%" alt="Journal: an ISS pass of 24 October 2026 replayed on the sky, the SSTV picture coming in at the top right of the replay and in the moment, the S-meter at S8, the three SSTV pictures in Moments, the timeline with the pictures in orange"></p>
+
+### Pass report
+
+**Rapport du passage** (in the open pass's header; a new tab): the pass's observation report, on one page.
+
+- **Passage** (AOS, TCA, LOS and azimuths, max elevation, transponder), **Station** (the operator, the hardware as drawn in the [Montage](SatMe-PC-Montage), the Kp index at the time), **Qualité du passage** (pass quality: rating *Excellent*, *Bon*, *Moyen*, *Faible* (excellent, good, fair, weak); time with signal, max S/N, decodes).
+- **Chronologie** (timeline): the waterfall following the Doppler (taken from the pass's SigMF I/Q recording, or from the *Journal détaillé* (detailed log) — *Réglages › Poste et rotor › Journal Doppler / CAT*), the level, the elevation and the events.
+- **Décodé pendant le passage** (decoded during the pass: SSTV, APRS, FT8 / FT4, CW, telemetry, voice), **Contacts**, **Enregistrements et fichiers** (recordings and files).
+- **HTML** (a single file, pictures inside), **ZIP** (with the sounds, pictures, Doppler logs, waterfall), **Partager** (share: the HTML file, nothing is sent online), **Imprimer** (print).

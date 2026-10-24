@@ -1,0 +1,109 @@
+🇫🇷 [Version française](SatMe-PC-Planche)
+
+# SatMe-PC — the SSTV sheet
+
+← [SatMe-PC guide](SatMe-PC) · *October 2026*
+
+The SSTV pictures of an event (an ARISS series, a satellite sending its pictures for a few days) laid out on a template — SatMe's grid, an « around the title » template, or the blank picture of an ARISS series —, with a background, patches, the callsign and the locator; downloaded at full size, sent in SSTV, or put in the **event report** (web page or PDF). It is the same sheet as on the phone.
+
+**Where**: workspace **Carnet** (key **5**) › **Planche** (a separate page, `http://localhost:8090/planche`; also **Planche SSTV ›** in SSTV › Images). The pictures come from this PC's [SSTV gallery](SatMe-PC-SSTV#the-pictures).
+
+<p align="center"><img src="images/pc-planche-evenement.webp" width="100%" alt="SatMe-PC's sheet filled by slide: ARISS series 34, slides 1 to 12 in their places, boxes 5 and 6 empty (not received); on the right the Images tab, the event chosen from the pictures, Remplir par diapo, and the panel of box 7: its version (Auto, Reçue, Fusion) and the received copy"></p>
+
+## The page
+
+- **At the top**: **Modèle** (template: the list of sheets, « name · event (number of pictures) »), **Renommer** (rename), **+ Grille** (grid), **+ Autour du titre** (around the title), **Importer un modèle…** (import a template), **Exporter le modèle…** (export the template), **Rapport** (report), **Télécharger la planche (PNG)** (download the sheet).
+- **On the left**: the sheet itself; below it, what is missing (« 10/12 images · manquent : 5, 6 », missing: 5, 6, or « Série complète », series complete).
+- **On the right**: four tabs, **Images**, **Disposition** (layout), **Textes** (texts), **Décor** (decoration).
+
+Everything is saved by itself (half a second after each change) in SatMe-PC's `planches/` folder. The page opens on the last sheet modified.
+
+**Gestures on the sheet**: a click selects a box (the Images tab opens), a text or a patch (the Décor tab opens); **dragging** moves; the square **handle** at the bottom right of the selected element resizes it; the **mouse wheel** on a patch changes its size; the keyboard **arrows** move by small steps (**Shift**: large steps). A click on empty space deselects. You can also **drag a thumbnail** from the gallery onto a box.
+
+## Starting a sheet
+
+- **+ Grille**: a new sheet « Modèle N » of 12 4:3 boxes in the right two thirds, the title, the dates, the callsign and « name @ locator » on the left, on a starry sky.
+- **+ Autour du titre**: 12 boxes around the centre, which is left to the title.
+- **Importer un modèle…**: the **blank picture of an ARISS series** (JPEG, PNG, 25 MB at most) — its « NO IMAGE » boxes are found by themselves (« Modèle importé : 12 case(s) trouvée(s). », template imported: 12 box(es) found) — or a **SatMe template** (`.satme-planche`, see below). A `.satme-planche` can also be **dropped** anywhere on the page.
+- **Renommer**: the sheet's name (60 characters at most).
+
+There is no button to delete a sheet: remove its file `planches/<id>.planche` by hand.
+
+## The sheet's event
+
+At the top of the **Images** tab, the **Événement** (event) box: an auto-pilot campaign (*Agenda › SSTV*), an announced SSTV activity (*Agenda › Activités à venir*), or failing that a **series seen in the gallery** (the pictures of one satellite less than two days apart). Chosen by itself — *D'après les images* (from the pictures): the one that holds the most pictures of the sheet, the auto-pilot first — or by hand in the list; *Aucun événement* (no event) is possible. Its dates and its satellite are recalled below. It is kept in the sheet's file, even if the campaign is deleted afterwards.
+
+## Filling the sheet
+
+**Images** tab:
+
+- The list of pictures shown: **Images de l'événement** (the event's pictures; the default), **Tous les satellites** (all satellites), or one satellite.
+- **Une par diapo (copies groupées)** (one per slide, copies grouped; ticked): the gallery shows only one tile per slide, the best scored, with its badge (« 2/12 », « 2/12✎ », « ≈2/12 ») and its score; « ▸ +3 copie(s) » unfolds the others.
+- **Remplir par diapo (1/12, 2/12…)** (fill by slide): slide *n* in box *n*, its best-scored copy. **Strictly by place**: a missing slide leaves its box empty (no slide 5: box 5 empty), nothing moves up; groups without a number are not placed (« 1 groupe(s) sans numéro mis après », 1 group(s) without a number put after); an estimated number only takes a slide that no number read or given by hand has; a template of *k* boxes takes slides 1 to *k*. Versions and copies chosen by hand are kept, except with **Tout réinitialiser** (reset everything) ticked. The message says what is missing (« Rempli par diapo ; manquent : 5, 6. », filled by slide; missing: 5, 6).
+- **Remplir par ordre de réception** (fill in order of reception): the pictures shown in the order they arrived, one copy per slide.
+- **By hand**: select a box, then click a picture (the selection moves to the next box); or drag the thumbnail onto the box. **◀ Avant** / **Après ▶** (before / after) swap the selected box with its neighbour, **Vider la case** (empty the box), **Tout vider** (empty all).
+- **Images sur la planche** (pictures on the sheet): **Modèle (12)**, or 1, 2, 3, 4, 6, 8, 9… pictures: the sheet is **fitted** so that these pictures are as large as possible (on an imported ARISS picture, the boxes too many are hidden). On a fitted sheet, a click on a picture adds or removes it.
+- **Relancer l'analyse** (run the analysis again): measures the pictures again, reads the numbers again, rebuilds the groups (with *Oublier aussi les numéros et groupes donnés à la main*, also forget the numbers and groups given by hand, after confirmation).
+
+In the editor each box carries the number of the slide it received (« 7/12 », « ≈5/12 »), which follows the picture if it is moved.
+
+### Each box's version
+
+A click on a full box opens, under the fill buttons, the panel **Case n : version montrée** (box n: version shown):
+
+<p align="center"><img src="images/pc-planche-case.webp" width="45%" alt="The panel of box 7: Auto (la mieux notée), Reçue score 88, Fusion ×3 score 96; « Meilleures versions traitées est éteinte : Auto montre la reçue »; below, the four received copies of slide 7 with their score"></p>
+
+- **Auto (la mieux notée)** (the best scored), **Reçue** (received), **Corrigée** (corrected), **Fusion ×N** (merge) — those that exist, with their thumbnail and their score. A corrected version is made in the [SSTV viewer](SatMe-PC-SSTV#corrected-picture-decoded-again-cleaned-merged); a merge can be made here: **＋ Créer la fusion** (create the merge; the slide has at least two copies), then it is selected.
+- **Copie reçue dans la case** (received copy in the box): the copies of this slide (time, score, ✨ if a corrected version exists); a click puts another one in.
+- A box set by hand carries a small mark in the editor only (« Reçue », « Fusion », « ✋ »); a version chosen then deleted shows Auto, with « ⚠ ».
+- *Auto* follows the **Meilleures versions traitées** option (best processed versions; Disposition tab): unticked (the default), Auto shows the received one.
+
+Each box's choice is kept with its slide by *Remplir par diapo*; *Tout réinitialiser* puts everything back to Auto.
+
+## Layout, texts, decoration
+
+**Disposition**:
+
+- **Nom du modèle** (template name).
+- **Une ligne sous chaque image (mode, heure, indicatif)** (a line under each picture: mode, time, callsign): « PD 120 | 2025/05/31 20:00 UTC | F4IOZ ».
+- **Numéro sur chaque case** (number on each box): « n/12 » or the slide number, at the top left of each picture.
+- **Meilleures versions traitées (reçue, corrigée ou fusion : la mieux notée)** (best processed versions: received, corrected or merge, the best scored; unticked: the sheet stays clean, as received) and **Marquer « corrigée » / « fusion » sur la planche** (mark « corrected » / « merge » on the sheet; in the caption, else a badge in a corner).
+- **+ Case** (box), **Retirer la case choisie** (remove the selected box), and the **position and size** (in % of the sheet) of the selected element.
+
+**Textes**: **Indicatif** (callsign), **Nom** (name), **Locator**, **Dates** (empty: the default values — Réglages, the pictures' locator, the pictures' dates — are shown in grey), **Titre** (title); **+ Texte libre** (free text); for the selected text: its field, its **colour** (six swatches), its **background** (none, white veil, black veil), its position, **Retirer le texte choisi** (remove the selected text). The SatMe logo places itself next to the callsign. *Callsign, Name, Locator and Dates typed here are used for the preview and the downloaded PNG, but are not kept in the sheet.*
+
+**Décor**:
+
+- **Fond de la planche** (sheet background): Ciel étoilé (starry sky; the default), Crépuscule (dusk), Abysse (abyss), Ardoise (slate), four NASA pictures (Aurore australe, Lueur de la Terre, Lever de soleil orbital, Nébuleuse de la Lagune — aurora australis, airglow, orbital sunrise, Lagoon Nebula) or **Ton image** (your picture; **Choisir une image…**, choose a picture: it fills the sheet without being distorted, what sticks out is cropped). A template made from an imported ARISS picture keeps its own background.
+- **Écussons** (patches; three at most): **+ Écusson…** (PNG, JPEG), then drag, the wheel or the corner for the size; **Enlever le contour** (remove the surround) makes the plain background around it transparent (a round patch is cut out as a circle); **Retirer l'écusson choisi** (remove the selected patch).
+
+<p align="center"><img src="images/pc-planche-decor.webp" width="100%" alt="The sheet, Décor tab: six ISS pictures fitted large on a twelve-box template, the NASA background « Lueur de la Terre », the Expedition 75 patch, surround removed"></p>
+
+## Downloading, sending in SSTV
+
+- **Télécharger la planche (PNG)**: at full resolution (the width of the imported ARISS picture, else 2400 px), named `SatMe_Planche_<satellite>_<date>.png`.
+- **Transmitting it in SSTV**: SSTV › Émission › *Image*: *Planche SSTV* (see [Transmitting a picture](SatMe-PC-SSTV#transmitting-a-picture)).
+
+## Sharing a template (.satme-planche)
+
+**Exporter le modèle…**: a file `SatMe_Modele_<name>.satme-planche` to give to another operator — the layout, the boxes, the texts and their styles, the number of pictures, the background, the patches (cut out when *Enlever le contour* is ticked) and the version chosen for each box. **Without the SSTV pictures**: the callsign and the « name @ locator » remain fields filled in by the station that imports it — unless **Garder mon indicatif écrit en dur** (keep my callsign hard-written) is ticked. **Télécharger le fichier** (download the file).
+
+**Importer un modèle…** (or the file dropped on the page) always makes it a **new** template, never over another one (« Modèle « … » importé : remplissez-le avec vos images. », template « … » imported: fill it with your pictures). A file made by a newer version of SatMe is refused with a message.
+
+## The event report
+
+**Rapport** (at the top) opens the **Rapport de l'événement** (event report) window: the sheet's event, **Ajouter la chaîne de réception** (add the receiving chain; with the **Plan de la station**, station plan, to choose among those of [Station › Montage](SatMe-PC-Montage)), the **Format** — **Page web** (web page) or **Rapport PDF** (PDF report) — then **Ouvrir** (open; a new tab) or **Télécharger** (download).
+
+<p align="center"><img src="images/pc-planche-rapport.webp" width="70%" alt="The Rapport de l'événement window: ARISS SSTV Series 34 · Pilote auto, Ajouter la chaîne de réception, Format Page web or Rapport PDF, Ouvrir, Télécharger, Annuler"></p>
+
+The report, without looking anything up on the internet:
+
+- the **header**: the event (series, dates, satellite), the callsign, the locator, and four figures: slides received, pictures received, passes received, best score;
+- **the sheet**;
+- **the slides** 1 to *n*: received or not, the best score, the number of copies; for a missing slide, the past passes that should have sent it;
+- **the pass timeline** and the **pass table**: UTC time, max elevation, AOS → LOS azimuths, slides planned and received, outcome (*reçu*, received; *reçu sous l'élévation minimale*, received below the minimum elevation; *prévu, rien reçu*, planned, nothing received; *trop bas*, too low; *à venir*, upcoming) and what the auto-pilot says about it;
+- **the sky of each pass**: the track, each picture in orange at the place where it arrived, the elevation profile and the slides' time slots;
+- **the slide schedule** (fitted period, landmarks, restarts);
+- with *Ajouter la chaîne de réception*: the pieces of the chosen plan (antennas → rig → interface → SatMe) and, for a campaign, what the auto-pilot set up at each pass; <!-- TODO montage-rapport: check after the branch is merged --> **the drawing of the set-up in the report** (the station plan drawn) and the SatMe logo at the top.
+
+The geometry of past passes is **recomputed** with the orbital elements loaded (SatMe does not keep those of the time): the report says so, with their date. The **web page** is a single HTML file (pictures inside, charts in SVG), to print to PDF from the browser if wanted; the **PDF report** is made by SatMe-PC itself (A4, the event's name and « page n/N » at the top of each page; a card too long continues on the next page, « (suite) », continued), `SatMe_Rapport_<event>_<day>.pdf`. The report contains no address of the station; nothing is sent.

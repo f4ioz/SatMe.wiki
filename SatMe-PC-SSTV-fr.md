@@ -82,7 +82,7 @@ L'image reçue n'est **jamais modifiée** : une version traitée est un fichier 
 - **✨ Corriger** : re-décodée depuis le son gardé de l'image quand il existe (et si le résultat est meilleur), sinon ses taches retirées. **⟳ Re-décoder depuis l'enregistrement** force le son. Le re-décodage prend toute l'image d'un coup : durée de ligne cherchée sur toutes les synchros (horloge qui dérive, image penchée), chaque ligne recalée sur ses voisines, l'accord lu sur les synchros propres, la couleur de Robot 36 votée sur toute l'image, l'échelle des tons recalée (un signal faible ne vire plus au vert), chaque point la médiane de sa durée (plus de moucheté). Puis les taches retirées ; rien n'est inventé ni accentué.
 - **⧉ Fusionner les copies** : les copies d'une diapo, chacune re-décodée de son son quand il est gardé, calées sur la meilleure, puis chaque point la médiane pondérée des copies. Utile surtout quand aucune copie n'est propre.
 - Après une correction, la visionneuse passe d'elle-même en **Brute | Corrigée** : **glisser** sur l'image (ou le curseur) déplace la séparation. La ligne d'état dit ce qui a été fait (« Traitée — Re-décodée depuis son enregistrement (horloge +x ppm, bruit y Hz), taches retirées · note 49 → 79 »). Une seule correction à la fois pour toute la station.
-- Les images d'avant que SatMe garde leur son : « Le son de cette image n'est pas gardé » — taches seulement.
+- Les images reçues avant que SatMe ne garde leur son : « Le son de cette image n'est pas gardé » — taches seulement.
 
 Mesuré sur la série 34 (23–24 octobre 2026) : note moyenne 91,6 → 95,8 sur les 40 images dont le son est gardé ; des images mal décodées en direct 24 → 91, 49 → 79 ; les plus faibles 17 → 44 (le texte revient, la photo reste bruitée).
 
