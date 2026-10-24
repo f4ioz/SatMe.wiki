@@ -103,6 +103,44 @@ Four tabs on the right:
 
 <p align="center"><img src="images/pc-journal-sstv.webp" width="100%" alt="Journal: an ISS pass of 24 October 2026 replayed on the sky, the SSTV picture coming in at the top right of the replay and in the moment, the S-meter at S8, the three SSTV pictures in Moments, the timeline with the pictures in orange"></p>
 
+### SSTV pictures and report elements
+
+In **Fabriquer**, under the buttons: what is chosen for the pass. It is **kept with the pass** and used by the picture, the GIF, the video and the replay.
+
+**Images SSTV du passage** (the pass's SSTV pictures):
+
+- **Version par défaut du passage** (the pass's default version): **Brute (reçue)** (raw, as received) at first (videos made before do not change), **Auto (meilleure note)** (best mark), **Corrigée** (corrected) or **Fusion** (fused).
+- Then **picture by picture**: « comme le passage · … » (as the pass: the version that gives, with its mark), or a version of that picture that exists, each with its mark. A version chosen that has gone shows Auto, and says so: « absente : Auto montrée » (missing: Auto shown).
+- **Créer la fusion** (make the fusion): when the slide has several copies and no fusion yet (made in the background, « Fusion en cours… »).
+- **Marquer corrigée/fusion** (mark corrected/fused; unticked at first, as on the sheet): writes « corrigée » or « fusion » on the processed picture; without it, a clean picture.
+
+<p align="center"><img src="images/pc-journal-sstv-versions.webp" width="100%" alt="Journal, Fabriquer tab: the pass's SSTV pictures, the default version Auto (meilleure note), then each picture of the pass set to « comme le passage · Auto » and the version shown (Fusion, mark 98; Corrigée, mark 98; Corrigée, mark 95)"></p>
+
+**Éléments du rapport** (report elements): the pieces of the report of the pass's SSTV event (the [sheet](SatMe-PC-SSTV-sheet)'s event, found the same way; its name is written: « Événement : … »):
+
+- **Montage de réception** (receive montage): the plan that draws the pass's reception best, or the one chosen in **Plan du montage** (montage plan);
+- **Grille des diapos** (slide grid): this pass's slides framed;
+- **Ciel du passage** (pass sky plot): the pictures on the track;
+- **Profil d'élévation** (elevation profile): the slides' slots;
+- **Bilan SSTV** (SSTV figures): slides of this pass, best mark, slides of the series, pictures of this pass;
+- **Planche de l'événement** (the event's sheet);
+- **Logo SatMe**.
+
+Each is ticked **incrusté** (overlay) and/or **carte** (card):
+
+- **incrusté**: laid on the replay and placed **with the mouse**, as the video's SSTV picture: **drag** it, its **corner** or the **wheel** for its size, **Auto** to put it back in its own place. The picture, the GIF and the video take it at that place.
+- **carte**: a frame of its own in the video and the GIF — the montage right after the opening title (4 s in the video), the others at the end (4 s each).
+
+All are **unticked at first**. Without an SSTV event for the pass, the slide grid, the figures and the sheet are not offered; the sky and the profile then come from the pass's own track. An element with nothing to show says so (« rien à montrer pour ce passage »).
+
+<p align="center"><img src="images/pc-journal-sstv-elements.webp" width="100%" alt="Journal, Fabriquer tab: report elements of the event ARISS SSTV Series 34, each with its incrusté and carte boxes, the Plan du montage; on the replay, the montage, the elevation profile, the SSTV figures, the pass sky plot and the logo as overlays"></p>
+
+<p align="center"><img src="images/pc-journal-sstv-incrustations.webp" width="100%" alt="A picture made by the journal: the corrected SSTV picture at the top left (marked « corrigée »), the receive montage, the elevation profile with the slides' slots, the SSTV figures (4/4 slides of this pass, best mark 96, 10/12 slides of the series, 4 pictures), the pass sky plot and the SatMe logo"></p>
+
+The **Rapport du passage** (pass report) shows its SSTV pictures in the version chosen too.
+
+**On the phone** (*Pass journal › Share*): the pass's default version, **Mark corrected/fused** and the same elements, **overlay** and/or **card** — each at its own place, and the montage as the simple chain. Choosing picture by picture and placing with the mouse are done on the journal page served to the PC (in the phone's language); they stay with the pass.
+
 ### Pass report
 
 **Rapport du passage** (in the open pass's header; a new tab): the pass's observation report, on one page.

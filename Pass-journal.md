@@ -112,6 +112,8 @@ A pass's **Share** tab, one path (from 20.79):
 
 What is exported is the view as shown — sky or map, as zoomed.
 
+**SSTV pictures and report elements** (in *Share*, kept with the pass): **The pass's default version** of the SSTV pictures — **Raw (as received)** at first, **Auto (best mark)**, **Corrected**, **Fused** — and **Mark corrected/fused** (unticked at first); then the **Report elements** of the pass's SSTV event: **Receive montage** (the simple chain here), **Slide grid**, **Pass sky plot**, **Elevation profile**, **SSTV figures**, **Event's sheet**, **SatMe logo**, each an **overlay** (at its own place) and/or a **card** (a frame of its own in the video and the GIF: the montage after the title, the others at the end); all unticked at first. Choosing picture by picture and placing with the mouse are done on the journal page served to the PC (below); details in [SatMe-PC › SSTV pictures and report elements](SatMe-PC-Logbook-and-Journal#sstv-pictures-and-report-elements).
+
 ## Journal summary (from 20.79)
 
 The page's **Summary** tab: the totals (passes, contacts and callsigns, SSTV pictures, APRS stations heard, bookmarks), then one line per satellite. **Stations map** draws on OpenStreetMap every station worked (at its locator) and every APRS station heard (where it said it was), and your station in black; to share or save.
@@ -151,7 +153,8 @@ The same passes, replayed on a big screen. Turn on the **control desk** (**Setti
 - **Moments** tab: a click replays from just before; **Pick this stretch** selects it, with a title ("QSO EA4XYZ").
 - **Replay** tab: **accelerated replay** (×5 to ×50, fast and silent where nothing was logged or heard, normal speed with the sound around each item), start before a contact, go on after it, slow down on activity heard; what shows (SSTV picture, station card, S-meter, RX frequency, your callsign and square on the map). Kept on the PC; the phone's own settings do not change.
 - **Make** tab, from the stretch picked or the whole pass (video size, opening title, closing summary, with the sound, accelerated as the replay): a **sound** (WAV), a **picture of the moment**, a **video** with its sound, an animated **GIF** (sky or map), or the **pass file** (.zip). The phone makes them, as from its Share tab; they arrive on the PC with a **Download** button. The recordings themselves download too.
+- In **Make**, the **SSTV pictures** (the pass's version, then picture by picture, **Make the fusion**) and the **report elements**, as overlays placed with the mouse or as cards — as in [SatMe-PC](SatMe-PC-Logbook-and-Journal#sstv-pictures-and-report-elements).
 
-Nothing in the journal, the log or the gallery is changed or deleted from the PC.
+Nothing in the journal, the log or the gallery is deleted from the PC; only the pass's SSTV picture and element choices change (kept with it), and a fusion made beside the received pictures.
 
 See also: [SSTV](SSTV) · [Passes and tracking](Passes-and-tracking) · [Audio recording](Audio-recording)

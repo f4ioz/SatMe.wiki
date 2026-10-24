@@ -103,6 +103,44 @@ Quatre onglets à droite :
 
 <p align="center"><img src="images/pc-journal-sstv.webp" width="100%" alt="Journal : un passage de l'ISS du 24 octobre 2026 rejoué sur le ciel, l'image SSTV qui arrive en haut à droite du rejeu et dans le moment, le S-mètre S8, les trois images SSTV dans Moments, la frise avec les images en orange"></p>
 
+### Images SSTV et éléments du rapport
+
+Dans **Fabriquer**, sous les boutons : ce qui est choisi pour le passage. C'est **gardé avec le passage** et repris par l'image, le GIF, la vidéo et le rejeu.
+
+**Images SSTV du passage** :
+
+- **Version par défaut du passage** : **Brute (reçue)** d'origine (les vidéos faites avant ne changent pas), **Auto (meilleure note)**, **Corrigée** ou **Fusion**.
+- Puis **image par image** : « comme le passage · … » (la version que cela donne, avec sa note), ou une version présente de cette image, chacune avec sa note. Une version choisie qui a disparu montre Auto, et le dit : « absente : Auto montrée ».
+- **Créer la fusion** : quand la diapo a plusieurs copies et pas encore de fusion (faite en arrière-plan, « Fusion en cours… »).
+- **Marquer corrigée/fusion** (décochée d'origine, comme sur la planche) : écrit « corrigée » ou « fusion » sur l'image traitée ; sans, une image propre.
+
+<p align="center"><img src="images/pc-journal-sstv-versions.webp" width="100%" alt="Journal, onglet Fabriquer : Images SSTV du passage, la version par défaut Auto (meilleure note), puis chaque image du passage avec « comme le passage · Auto » et la version montrée (Fusion, note 98 ; Corrigée, note 98 ; Corrigée, note 95)"></p>
+
+**Éléments du rapport** : les pièces du rapport de l'événement SSTV du passage (celui de la [planche](SatMe-PC-Planche), trouvé de même ; son nom est écrit : « Événement : … ») :
+
+- **Montage de réception** : le plan qui dessine le mieux la réception du passage, ou celui choisi dans **Plan du montage** ;
+- **Grille des diapos** : celles de ce passage encadrées ;
+- **Ciel du passage** : les images sur la trace ;
+- **Profil d'élévation** : les créneaux des diapos ;
+- **Bilan SSTV** : diapos de ce passage, meilleure note, diapos de la série, images de ce passage ;
+- **Planche de l'événement** ;
+- **Logo SatMe**.
+
+Chacun se coche **incrusté** et/ou **carte** :
+
+- **incrusté** : posé sur le rejeu et placé **à la souris**, comme l'image SSTV de la vidéo : le **glisser**, son **coin** ou la **molette** pour sa taille, **Auto** pour le remettre à sa place d'origine. L'image, le GIF et la vidéo le reprennent à cette place.
+- **carte** : une image à part dans la vidéo et le GIF — le montage juste après le titre d'ouverture (4 s dans la vidéo), les autres à la fin (4 s chacun).
+
+Tous sont **décochés d'origine**. Sans événement SSTV pour le passage, la grille des diapos, le bilan et la planche ne sont pas proposés ; le ciel et le profil viennent alors de la trace du passage. Un élément sans rien à montrer le dit (« rien à montrer pour ce passage »).
+
+<p align="center"><img src="images/pc-journal-sstv-elements.webp" width="100%" alt="Journal, onglet Fabriquer : Éléments du rapport de l'événement ARISS SSTV Series 34, chacun avec ses cases incrusté et carte, le Plan du montage ; sur le rejeu, le montage, le profil d'élévation, le bilan SSTV, le ciel du passage et le logo incrustés"></p>
+
+<p align="center"><img src="images/pc-journal-sstv-incrustations.webp" width="100%" alt="Une image faite par le journal : l'image SSTV corrigée en haut à gauche (marquée « corrigée »), le montage de réception, le profil d'élévation avec les créneaux des diapos, le bilan SSTV (4/4 diapos de ce passage, meilleure note 96, 10/12 diapos de la série, 4 images), le ciel du passage et le logo SatMe"></p>
+
+Le **Rapport du passage** montre aussi ses images SSTV dans la version choisie.
+
+**Sur le téléphone** (*Journal des passages › Partager*) : la version par défaut du passage, **Marquer corrigée/fusion** et les mêmes éléments, incrusté et/ou carte — chacun à sa place d'origine, et le montage en chaîne simple. Le choix image par image et la place à la souris se font sur la page du journal servie au PC ; ils restent avec le passage.
+
 ### Rapport de passage
 
 **Rapport du passage** (en-tête du passage ouvert ; un nouvel onglet) : le compte rendu d'observation du passage, en une page.

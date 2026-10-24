@@ -32,6 +32,9 @@ Options:
 - **Auto (VIS)**: the mode is read from the header. Picking a mode by hand means no header is expected any more; **Lock now** locks the frame onto the next sync pulse.
 - **Continuous decoding** (on by default): starts a picture on its sync pulses, even without a header — a header lost as the satellite rose no longer costs the picture.
 - **Clean the pictures** (on by default): a line, or two, lost in a fade and the dashes a burst of noise leaves are mended from the lines around them. Only what clearly breaks from its neighbours is touched: a clean picture comes out unchanged. For the raw picture, untick and decode the sound again.
+- **Decode each picture again at its end** (**SSTV options** card, on by default): each picture received, once kept with its sound, is decoded again from the whole of that sound and corrected, in the background, without holding back the next picture; the corrected version is kept beside it only when it marks better — the received picture is never changed. Skipped in battery saver. See [SatMe-PC › SSTV](SatMe-PC-SSTV#decoding-each-picture-again-at-its-end) (with a comparison with other decoders).
+
+The live decoder no longer gets stuck on a wrong line length after a noisy stretch or a jump in the sound.
 
 ## Automatic SSTV
 

@@ -112,6 +112,8 @@ Onglet **Partager** de la fiche, un seul parcours (à partir de la 20.79) :
 
 La vue exportée est celle affichée — ciel ou carte, avec son zoom.
 
+**Images SSTV et éléments du rapport** (dans *Partager*, gardés avec le passage) : la **Version par défaut du passage** des images SSTV — **Brute (reçue)** d'origine, **Auto (meilleure note)**, **Corrigée**, **Fusion** — et **Marquer corrigée/fusion** (décochée d'origine) ; puis les **Éléments du rapport** de l'événement SSTV du passage : **Montage de réception** (ici la chaîne simple), **Grille des diapos**, **Ciel du passage**, **Profil d'élévation**, **Bilan SSTV**, **Planche de l'événement**, **Logo SatMe**, chacun **incrusté** (à sa place d'origine) et/ou en **carte** (une image à part dans la vidéo et le GIF : le montage après le titre, les autres à la fin) ; tous décochés d'origine. Le choix image par image et la place à la souris se font sur la page du journal servie au PC (plus bas) ; voir le détail dans [SatMe-PC › Images SSTV et éléments du rapport](SatMe-PC-Carnet-et-Journal#images-sstv-et-éléments-du-rapport).
+
 ## Bilan du journal (à partir de la 20.79)
 
 Onglet **Bilan** de la page : le total (passages, QSO et indicatifs, images SSTV, stations APRS entendues, signets), puis une ligne par satellite. **Carte des stations** dessine sur OpenStreetMap chaque station contactée (à son locator) et chaque station APRS entendue (à sa position), et votre station en noir ; à partager ou enregistrer.
@@ -151,7 +153,8 @@ Les mêmes passages, rejoués sur un grand écran. Activez le **poste de command
 - Onglet **Moments** : un clic rejoue juste avant ; **Choisir ce morceau** le sélectionne, avec un titre (« QSO EA4XYZ »).
 - Onglet **Rejeu** : **lecture accélérée** (×5 à ×50, rapide et muette là où rien n'est consigné ni entendu, vitesse normale avec le son autour de chaque élément), commencer avant un contact, continuer après, ralentir sur l'activité entendue ; ce qui s'affiche (image SSTV, fiche de la station, S-mètre, fréquence RX, votre indicatif et locator sur la carte). Gardés sur le PC ; les réglages du téléphone ne changent pas.
 - Onglet **Fabriquer**, du morceau choisi ou du passage entier (taille de la vidéo, titre d'ouverture, bilan de fin, avec le son, accélérée comme le rejeu) : un **son** (WAV), une **image du moment**, une **vidéo** avec son son, un **GIF** animé (ciel ou carte), ou le **fichier du passage** (.zip). Le téléphone les fabrique, comme depuis son onglet Partager ; ils arrivent sur le PC avec un bouton **Télécharger**. Les enregistrements eux-mêmes se téléchargent aussi.
+- Dans **Fabriquer**, les **images SSTV** (version du passage, puis image par image, **Créer la fusion**) et les **éléments du rapport**, incrustés et placés à la souris ou en carte — comme dans [SatMe-PC](SatMe-PC-Carnet-et-Journal#images-sstv-et-éléments-du-rapport).
 
-Rien du journal, du carnet ni de la galerie n'est modifié ni supprimé depuis le PC.
+Rien du journal, du carnet ni de la galerie n'est supprimé depuis le PC ; seuls changent les choix d'images SSTV et d'éléments du passage (gardés avec lui) et une fusion créée à côté des images reçues.
 
 Voir aussi : [Images SSTV](Images-SSTV) · [Passages et suivi](Passages-et-suivi) · [Enregistrement audio](Enregistrement-audio)

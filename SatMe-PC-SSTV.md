@@ -20,7 +20,7 @@ Receiving SSTV (ISS, cubesats, QO-100), sorting the pictures by slide, scoring t
 4. The small spectrum shows the tones (1200 sync, 1500 black, 1900 VIS, 2300 white): the signal must fall between 1500 and 2300 Hz.
 5. **Calage automatique …** (automatic tuning; off by default): the tones' offset is measured on the header (read over ±1 kHz) and on the sync pulses, and the receiver — the SDR dongle, or the rig while the CAT loop drives it — is nudged by 20 Hz a second at most, up to ±2 kHz. **↺ Remettre à zéro** (reset) restores the previous tuning and forgets the measurements.
 
-The live picture is drawn at its true size from the first line (the lines to come dark, the arriving one marked). Every picture is kept from an eighth of its lines, **with its own sound** (`sstv/<name>.png`, `.meta` and `.wav`): it can be decoded again or corrected later. The ISS's SSTV is on **437.550 MHz FM in Robot 36** since the 2026 series.
+The live picture is drawn at its true size from the first line (the lines to come dark, the arriving one marked). Every picture is kept from an eighth of its lines, **with its own sound** (`sstv/<name>.png`, `.meta` and `.wav`): it can be decoded again or corrected later. The live decoder no longer gets stuck on a wrong line length after a noisy stretch or a jump in the sound. The ISS's SSTV is on **437.550 MHz FM in Robot 36** since the 2026 series.
 
 ### Reception quality, live
 
@@ -79,12 +79,33 @@ From top to bottom:
 
 The received picture is **never modified**: a processed version is a separate file (`sstv/corrigees/<name>_corrigee.png`, `<group>_fusion.png`, with a companion file: method, score before → after, copies used), always marked « Traitée » (processed), never filed with the receptions.
 
-- **✨ Corriger**: decoded again from the picture's kept sound when there is one (and if the result is better), otherwise its specks removed. **⟳ Version corrigée depuis l'enregistrement** forces the sound: a corrected version apart, not one more picture in the gallery (that is the difference with *⟳ Redécoder en nouvelle image*). Decoding again takes the whole picture at once: line length searched over all the syncs (drifting clock, slanted picture), each line realigned on its neighbours, the tuning read on the clean syncs, Robot 36's colour voted over the whole picture, the tone scale realigned (a weak signal no longer turns green), each pixel the median of its duration (no more speckle). Then the specks removed; nothing is invented or sharpened.
+- **✨ Corriger**: decoded again from the picture's kept sound when there is one (and if the result is better), otherwise its specks removed. **⟳ Version corrigée depuis l'enregistrement** forces the sound: a corrected version apart, not one more picture in the gallery (that is the difference with *⟳ Redécoder en nouvelle image*). Decoding again takes the whole picture at once: line length searched over all the syncs (drifting clock, slanted picture), each line realigned on its neighbours, the tuning read on the clean syncs, Robot 36's colour voted over the whole picture, the tone scale realigned (a weak signal no longer turns green), each pixel the median of its duration (no more speckle); a jump in the sound of more than ±25 ms is re-fitted on each side. Then the specks removed — on a weak picture (under about 18 dB), the colour smoothed wider (5×5, 7×7 under 12 dB), less colour grain; nothing is invented or sharpened.
 - **⧉ Fusionner les copies**: the copies of a slide, each decoded again from its sound when kept, aligned on the best one, then each pixel the weighted median of the copies. Mostly useful when no copy is clean.
 - After a correction, the viewer switches by itself to **Brute | Corrigée**: **dragging** on the picture (or the slider) moves the split. The status line says what was done (« Traitée — Re-décodée depuis son enregistrement (horloge +x ppm, bruit y Hz), taches retirées · note 49 → 79 » — processed: decoded again from its recording, clock +x ppm, noise y Hz, specks removed, score 49 → 79). One correction at a time for the whole station.
 - Pictures from before SatMe kept their sound: « Le son de cette image n'est pas gardé » (this picture's sound is not kept) — specks only.
 
 Measured on series 34 (23–24 October 2026): mean score 91.6 → 95.8 over the 40 pictures whose sound is kept; pictures badly decoded live 24 → 91, 49 → 79; the weakest 17 → 44 (the text comes back, the photo stays noisy).
+
+### Decoding each picture again at its end
+
+**Re-décoder chaque image à la fin** (decode each picture again at its end; on by default; on the PC in SSTV › **Réglages**, **Décodage** card; on the phone, "Decode each picture again at its end" in the **SSTV options** card of the SSTV screen): each picture received live, once kept with its sound, is decoded again from the whole of that sound and corrected as by **✨ Corriger**, on its own, **in the background** (a low-priority thread, one picture at a time): the live decoder and the next picture never wait for it.
+
+- The received picture is **never modified**; the corrected version is kept beside it (`corrigees/`) **only when it marks better**, never instead of a version made by hand. The gallery, the **Auto** of the sheets and the journal, and **Brute | Corrigée** then take it.
+- On the phone it is skipped in **battery saver**.
+
+### Compared with other decoders
+
+A measurement, not a ranking: **one station** (F4IOZ, JN18), **one mode** (Robot 36), the ISS's series 34 of 23–24 October 2026 — **42 transmissions** received (one picture each). Every decoder was given **the same WAVs**; their pictures were judged by **the same rule**: SatMe's mark (0–100, see above; a picture not found counts 0) and the **distance to a reference** (the gap to the fusion of the other copies of the same slide, averaged over the pictures where it can be measured; lower is closer).
+
+| Decoder | Mean mark | Distance |
+|---|---|---|
+| SatMe, live (pictures kept on 23–24/10) | 82.8 | 13.2 |
+| SatMe, live, new decoder | 84.4 | 12.2 |
+| SatMe, live + decoded again at the end (best version kept) | **90.2** | **10.1** |
+| OscarWatch 1.1.4 (40 pictures found out of 42) | 79.2 | 15.0 |
+| QSSTV 9.5.8 (39 out of 42) | 85.5 | 17.0 |
+
+On strong signals (≥ 23 dB, 30 pictures) all are within a few points (92.5 to 96.4); the gap comes from the weak pictures. The mark is SatMe's own: it counts what SatMe can measure (missing or damaged lines, slips) and may favour it; the distance does not depend on any decoder. Other stations, other modes and other settings of the other programs may give something else.
 
 ### QSL, picture to keep, ARISS pack
 
@@ -106,7 +127,7 @@ The ARISS SSTV award, as read on 24 October 2026 (check the page of the current 
 
 The other cards of the Réglages sub-tab:
 
-- **Décodage** (decoding): **Décodage continu …** (continuous decoding: a picture starts on its sync pulses even without a header, the mode recognised from the line length); **Nettoyer les images** (clean the pictures: repairs lines and strokes lost in the noise).
+- **Décodage** (decoding): **Décodage continu …** (continuous decoding: a picture starts on its sync pulses even without a header, the mode recognised from the line length); **Nettoyer les images** (clean the pictures: repairs lines and strokes lost in the noise); **Re-décoder chaque image à la fin** *(version corrigée gardée si meilleure)* (decode each picture again at its end, the corrected version kept if better), on by default (see [above](#decoding-each-picture-again-at-its-end)).
 - **Décoder un enregistrement** (decode a recording): choose a WAV on the PC (`enregistrements/`), **⟳ Décoder** (with the forced mode and continuous decoding chosen; **Annuler**, cancel, meanwhile): the pictures found take back the time of their reception and arrive in the gallery, marked « redécodée ». The phone's MP3s are decoded on the phone.
 
 ## Transmitting a picture

@@ -20,7 +20,7 @@ Recevoir la SSTV (ISS, cubesats, QO-100), ranger les images par diapo, les noter
 4. Le petit spectre montre les tons (1200 synchro, 1500 noir, 1900 VIS, 2300 blanc) : le signal doit tomber entre 1500 et 2300 Hz.
 5. **Calage automatique …** (coupé d'origine) : l'écart des tons est mesuré sur l'en-tête (lu sur ±1 kHz) et sur les tops de synchro, et la réception — la clé SDR, ou le poste quand la boucle CAT le pilote — est recalée de 20 Hz par seconde au plus, jusqu'à ±2 kHz. **↺ Remettre à zéro** rend l'accord d'avant et oublie les mesures.
 
-L'image en direct est dessinée à sa vraie taille dès la première ligne (les lignes à venir sombres, celle qui arrive marquée). Chaque image est gardée dès un huitième de ses lignes, **avec son propre son** (`sstv/<nom>.png`, `.meta` et `.wav`) : elle pourra être redécodée ou corrigée plus tard. La SSTV de l'ISS est sur **437,550 MHz FM en Robot 36** depuis les séries de 2026.
+L'image en direct est dessinée à sa vraie taille dès la première ligne (les lignes à venir sombres, celle qui arrive marquée). Chaque image est gardée dès un huitième de ses lignes, **avec son propre son** (`sstv/<nom>.png`, `.meta` et `.wav`) : elle pourra être redécodée ou corrigée plus tard. Le décodeur en direct ne se piège plus sur une durée de ligne fausse après un moment bruité ou un saut du son. La SSTV de l'ISS est sur **437,550 MHz FM en Robot 36** depuis les séries de 2026.
 
 ### La qualité de réception, en direct
 
@@ -79,12 +79,33 @@ De haut en bas :
 
 L'image reçue n'est **jamais modifiée** : une version traitée est un fichier à part (`sstv/corrigees/<nom>_corrigee.png`, `<groupe>_fusion.png`, avec un fichier compagnon : méthode, note avant → après, copies utilisées), toujours marquée « Traitée », jamais rangée avec les réceptions.
 
-- **✨ Corriger** : re-décodée depuis le son gardé de l'image quand il existe (et si le résultat est meilleur), sinon ses taches retirées. **⟳ Version corrigée depuis l'enregistrement** force le son : une version corrigée à part, pas une image de plus dans la galerie (c'est la différence avec *⟳ Redécoder en nouvelle image*). Le re-décodage prend toute l'image d'un coup : durée de ligne cherchée sur toutes les synchros (horloge qui dérive, image penchée), chaque ligne recalée sur ses voisines, l'accord lu sur les synchros propres, la couleur de Robot 36 votée sur toute l'image, l'échelle des tons recalée (un signal faible ne vire plus au vert), chaque point la médiane de sa durée (plus de moucheté). Puis les taches retirées ; rien n'est inventé ni accentué.
+- **✨ Corriger** : re-décodée depuis le son gardé de l'image quand il existe (et si le résultat est meilleur), sinon ses taches retirées. **⟳ Version corrigée depuis l'enregistrement** force le son : une version corrigée à part, pas une image de plus dans la galerie (c'est la différence avec *⟳ Redécoder en nouvelle image*). Le re-décodage prend toute l'image d'un coup : durée de ligne cherchée sur toutes les synchros (horloge qui dérive, image penchée), chaque ligne recalée sur ses voisines, l'accord lu sur les synchros propres, la couleur de Robot 36 votée sur toute l'image, l'échelle des tons recalée (un signal faible ne vire plus au vert), chaque point la médiane de sa durée (plus de moucheté) ; un saut du son de plus de ±25 ms est recalé de chaque côté. Puis les taches retirées — sur une image faible (sous 18 dB environ), la couleur lissée plus large (5×5, 7×7 sous 12 dB), moins de grain coloré ; rien n'est inventé ni accentué.
 - **⧉ Fusionner les copies** : les copies d'une diapo, chacune re-décodée de son son quand il est gardé, calées sur la meilleure, puis chaque point la médiane pondérée des copies. Utile surtout quand aucune copie n'est propre.
 - Après une correction, la visionneuse passe d'elle-même en **Brute | Corrigée** : **glisser** sur l'image (ou le curseur) déplace la séparation. La ligne d'état dit ce qui a été fait (« Traitée — Re-décodée depuis son enregistrement (horloge +x ppm, bruit y Hz), taches retirées · note 49 → 79 »). Une seule correction à la fois pour toute la station.
 - Les images reçues avant que SatMe ne garde leur son : « Le son de cette image n'est pas gardé » — taches seulement.
 
 Mesuré sur la série 34 (23–24 octobre 2026) : note moyenne 91,6 → 95,8 sur les 40 images dont le son est gardé ; des images mal décodées en direct 24 → 91, 49 → 79 ; les plus faibles 17 → 44 (le texte revient, la photo reste bruitée).
+
+### Re-décoder chaque image à la fin
+
+**Re-décoder chaque image à la fin** (cochée d'origine ; sur le PC dans SSTV › **Réglages**, carte **Décodage** ; sur le téléphone dans la carte **Options SSTV** de l'écran SSTV) : chaque image reçue en direct, une fois gardée avec son son, est re-décodée de ce son en entier puis corrigée comme par **✨ Corriger**, toute seule, **en arrière-plan** (un fil de basse priorité, une image à la fois) : le décodage en direct et l'image suivante ne l'attendent jamais.
+
+- L'image reçue **n'est jamais modifiée** ; la version corrigée est gardée à côté (`corrigees/`) **seulement si sa note est meilleure**, jamais à la place d'une version faite à la main. La galerie, l'**Auto** des planches et du journal, et **Brute | Corrigée** la prennent ensuite.
+- Sur le téléphone, elle est sautée en **économie d'énergie**.
+
+### Comparaison avec d'autres décodeurs
+
+Une mesure, pas un classement : **une seule station** (F4IOZ, JN18), **un seul mode** (Robot 36), la série 34 de l'ISS des 23–24 octobre 2026 — **42 émissions** reçues (une image chacune). Chaque décodeur a reçu **les mêmes WAV** ; leurs images ont été jugées avec **la même règle** : la note de SatMe (0–100, voir plus haut ; une image non trouvée compte 0) et la **distance à une référence** (l'écart à la fusion des autres copies de la même diapo, en moyenne sur les images où elle se mesure ; plus bas, plus proche).
+
+| Décodeur | Note moyenne | Distance |
+|---|---|---|
+| SatMe, en direct (images gardées les 23–24/10) | 82,8 | 13,2 |
+| SatMe, en direct, nouveau décodeur | 84,4 | 12,2 |
+| SatMe, en direct + re-décodage à la fin (meilleure version gardée) | **90,2** | **10,1** |
+| OscarWatch 1.1.4 (40 images trouvées sur 42) | 79,2 | 15,0 |
+| QSSTV 9.5.8 (39 sur 42) | 85,5 | 17,0 |
+
+Sur les signaux forts (≥ 23 dB, 30 images), tous se tiennent à quelques points (92,5 à 96,4) ; l'écart vient des images faibles. La note est celle de SatMe : elle compte ce que SatMe sait mesurer (lignes manquantes ou abîmées, glissements) et peut l'avantager ; la distance, elle, ne dépend d'aucun décodeur. D'autres stations, d'autres modes et d'autres réglages des autres logiciels peuvent donner autre chose.
 
 ### QSL, image à garder, pack ARISS
 
@@ -106,7 +127,7 @@ Le diplôme ARISS SSTV, tel que lu le 24 octobre 2026 (vérifier la page de la s
 
 Les autres cartes du sous-onglet Réglages :
 
-- **Décodage** : **Décodage continu …** (une image démarre sur ses tops de synchro même sans en-tête, le mode reconnu à la durée des lignes) ; **Nettoyer les images** (répare les lignes et traits perdus dans le bruit).
+- **Décodage** : **Décodage continu …** (une image démarre sur ses tops de synchro même sans en-tête, le mode reconnu à la durée des lignes) ; **Nettoyer les images** (répare les lignes et traits perdus dans le bruit) ; **Re-décoder chaque image à la fin** *(version corrigée gardée si meilleure)*, cochée d'origine (voir [plus haut](#re-décoder-chaque-image-à-la-fin)).
 - **Décoder un enregistrement** : choisir un WAV du PC (`enregistrements/`), **⟳ Décoder** (avec le mode imposé et le décodage continu choisis ; **Annuler** pendant) : les images trouvées reprennent l'heure de leur réception et arrivent dans la galerie, marquées « redécodée ». Les MP3 du téléphone se décodent sur le téléphone.
 
 ## Émettre une image

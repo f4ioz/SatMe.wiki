@@ -32,6 +32,9 @@ Options :
 - **Auto (VIS)** : le mode est lu dans l'en-tête. Un mode imposé à la main n'attend plus d'en-tête ; **Caler maintenant** accroche la trame sur la prochaine impulsion de synchro.
 - **Décodage continu** (activé par défaut) : démarre une image sur ses tops de synchronisation, même sans en-tête — un en-tête perdu au lever du satellite ne coûte plus l'image.
 - **Nettoyer les images** (cochée par défaut) : une ligne, ou deux, perdue dans un évanouissement et les traits qu'un paquet de bruit laisse sont refaits à partir des lignes voisines. Seul ce qui tranche nettement avec ses voisines est touché : une image propre ressort identique. Pour l'image brute, décochez et re-décodez le son.
+- **Re-décoder chaque image à la fin** (carte **Options SSTV**, cochée d'origine) : chaque image reçue, une fois gardée avec son son, est re-décodée de ce son en entier puis corrigée, en arrière-plan, sans retenir l'image suivante ; la version corrigée est gardée à côté seulement si sa note est meilleure — l'image reçue n'est jamais modifiée. Sautée en économie d'énergie. Voir [SatMe-PC › SSTV](SatMe-PC-SSTV-fr#re-décoder-chaque-image-à-la-fin) (avec une comparaison à d'autres décodeurs).
+
+Le décodeur en direct ne se piège plus sur une durée de ligne fausse après un moment bruité ou un saut du son.
 
 ## SSTV automatique
 
