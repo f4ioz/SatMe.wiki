@@ -13,6 +13,10 @@ bash installe-satme.sh
 
 It looks at what is plugged in (rig or rotator adapters, RTL-SDR dongle, MiniTiouner) and ticks what goes with it; you choose, it installs, then starts SatMe-PC and opens the page. Run it again to update. `bash installe-satme.sh --oui` takes what it detected without asking.
 
+- The box **Page ouverte aux autres machines du réseau** (page open to the other machines of the network) writes `reseau=true` in SatMe-PC's [startup file](#the-startup-options-command-line-file-settings), no longer on its command line: *Réglages › Démarrage* can change it later. Unticked, the file is left as it is.
+- The launcher `~/satme/lance-satme.sh` (the shortcut's) reads the page's port from that same file (8090 otherwise): a port changed in *Réglages › Démarrage* is opened at the right place.
+- A launcher made by an older version of the script put `--reseau` on the command line, which wins over the page's settings: **run `bash installe-satme.sh` again** to make the launchers anew (`lance-satme.sh`, and `satme-pc.service` when *Start SatMe-PC with the session* is ticked).
+
 The steps below do the same by hand.
 
 ## 1. Java
@@ -44,7 +48,19 @@ Then open **http://localhost:8090/** in your browser. The first start downloads 
 | `--port 8090` | the page's port |
 | `--reseau` | the page open to the other machines of your network; without it, this PC only |
 | `--dossier DIR` | where settings, log, journal and recordings are kept (`~/.satme` by default) |
+| `--local` | this PC only, even when the startup file says `reseau=true` |
 | `--version` | the version installed |
+
+At the first start, the **quick setup** opens in the page (callsign, locator, time, language, network and port); see [Getting around](SatMe-PC-Getting-around#quick-setup).
+
+### The startup options: command line, file, settings
+
+`--reseau`, `--port` and `--dossier` can also be set from the page, **Réglages › Démarrage**, which writes them in a **startup file** read at launch:
+
+- `~/.config/satme/satme-pc.properties` (or `$XDG_CONFIG_HOME/satme/satme-pc.properties` when `XDG_CONFIG_HOME` is set) on Linux and macOS;
+- `%APPDATA%\SatMe\satme-pc.properties` on Windows.
+
+Lines `port=8090`, `reseau=true`, `dossier=/path`, editable by hand while SatMe-PC is stopped. **The order**: the command line wins over the file, the file over the defaults (this PC only, port 8090, `~/.satme`). An option left in a launcher therefore wins over the page: remove it for *Réglages › Démarrage* to count. The details: [Startup options](SatMe-PC-Settings#startup-options).
 
 ## 3. What each function needs
 
@@ -74,6 +90,8 @@ Unplug and plug the MiniTiouner in again. SatMe-PC finds LongMynd in `~/longmynd
 
 ## 4. Start it with the session (optional)
 
+The simplest: *Réglages › Sauvegarde › Déploiement* › **⤓ satme-pc.service (Linux)** gives the unit ready made, with the commands to install it at the top of the file (see [Starting SatMe-PC with the session](SatMe-PC-Settings#starting-satme-pc-with-the-session)). Or by hand:
+
 ```
 mkdir -p ~/.config/systemd/user
 cat > ~/.config/systemd/user/satme-pc.service <<'EOF'
@@ -91,9 +109,11 @@ systemctl --user daemon-reload
 systemctl --user enable --now satme-pc
 ```
 
+The options come from the startup file (*Réglages › Démarrage*): no need for `--reseau` on the `ExecStart` line. Optional, `loginctl enable-linger $USER`: started at power-on, without opening a session. After a change in *Réglages › Démarrage*: `systemctl --user restart satme-pc` (the *Redémarrer SatMe-PC* button is not offered under systemd).
+
 ## 5. Update, remove
 
-- **Update**: the same commands as in step 2 (stop SatMe-PC first). Settings, log, journal and recordings stay in `~/.satme`.
+- **Update**: run `bash installe-satme.sh` again, or the same commands as in step 2 (stop SatMe-PC first). Settings, log, journal and recordings stay in `~/.satme`. SatMe-PC itself says when a newer version is published: a **⬆ 2026.10.NN** badge in the header (see [A new version](SatMe-PC-Getting-around#a-new-version)); it downloads and installs nothing by itself.
 - **Remove**: `rm -rf ~/satme` (and `~/.satme` to remove your data too).
 
 ## Building it yourself
@@ -105,3 +125,16 @@ pc/build/install/satme/bin/satme
 ```
 
 Building needs a JDK 17 or later and the Android SDK (the project also holds the phone app).
+
+## For maintainers: publishing a release
+
+The release notes are in the repository's `pc/NOUVEAUTES.md`: SatMe-PC bundles them into its **Quoi de neuf** window at build time, and the GitHub release takes its version's section.
+
+1. As changes come, write under **`## Prochaine version`**, in two parts **`### fr`** and **`### en`**: short lists, what the user sees and where to click (plain Markdown).
+2. Before tagging, rename `## Prochaine version` to **`## AAAA.MM.NN`** (the version number, for example `## 2026.10.28`), put an empty `## Prochaine version` section above it, and commit.
+3. Push the annotated tag **`satme-pc-AAAA.MM.NN`**:
+   ```
+   git tag -a satme-pc-2026.10.28 -m "SatMe-PC 2026.10.28"
+   git push origin satme-pc-2026.10.28
+   ```
+   The `satme-pc-release.yml` workflow builds `satme-pc.tar`, `satme-pc-windows.msi` and `SHA256SUMS`, and puts the `## AAAA.MM.NN` section of `pc/NOUVEAUTES.md` (its fr and en parts) into the GitHub release text, after the downloads — the text SatMe-PC's *Nouvelle version* window shows. Without that section, a warning in the workflow and no notes. The *Quoi de neuf* window skips the `## Prochaine version` section while it is empty.

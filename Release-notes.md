@@ -2,11 +2,39 @@
 
 # What's new, version by version
 
-The versions published on Google Play, newest first. The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
+The versions published on Google Play, newest first. **SatMe-PC** has versions of its own (YYYY.MM.NN), published on GitHub: [below](#satme-pc-the-versions-published-on-github). The [README](https://github.com/f4ioz/SatMe) gives the full feature list.
+
+## SatMe-PC: the versions published on GitHub
+
+Each version on [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases): `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows), `SHA256SUMS`. SatMe-PC shows these notes itself (the **Quoi de neuf** window) and says when a newer version is published.
+
+### SatMe-PC 2026.10.28
+
+[The release page](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.28) — start-up and updates.
+
+- **Quick setup** (*Configuration rapide*) at the first start: callsign and name, locator (checked) or latitude and longitude (the square computed without the Internet), minimum elevation, UTC or local time, language, access from the network and port, in four steps; **Passer** (skip) at any time. Always there in *Réglages › Démarrage*. See [Quick setup](SatMe-PC-Getting-around#quick-setup).
+- **What's new** (*Quoi de neuf*): once after an update (never on a new install); later from the help (**?**), the palette (**Ctrl K**) and *Réglages › Démarrage*.
+- **New version available**: once a day SatMe-PC looks at the latest release on GitHub; a **⬆ 2026.10.NN** badge at the top, its notes, the release page and the right file (`.msi` on Windows, `satme-pc.tar` on Linux), **Masquer** (hide). Nothing is downloaded or installed by itself; turned off in *Réglages › Démarrage › Mise à jour*. See [A new version](SatMe-PC-Getting-around#a-new-version).
+- **Réglages › Démarrage**: *Accès depuis le réseau* (`--reseau`), *Port* (`--port`) and *Dossier des données* (`--dossier`) set from the page, with where each value comes from; kept in `satme-pc.properties`, taken into account at the next start, **⟳ Redémarrer SatMe-PC** where the launcher allows it. The command line always wins; new option `--local`. Another data folder: copy your data or start empty, the old one never deleted. See [Startup options](SatMe-PC-Settings#startup-options).
+- **Deployment** (*Réglages › Sauvegarde*): the settings and the startup options in one file, without the secrets (unless the box is ticked), imported on another PC after a preview setting by setting; `satme-pc.service` (systemd) or `SatMe-PC-demarrage.cmd` (Windows) to start SatMe-PC with the session, to install yourself. See [Deployment](SatMe-PC-Settings#deployment).
+- **Guided install** (`installe-satme.sh`): the box *Page ouverte aux autres machines du réseau* writes into the startup file, and `lance-satme.sh` reads the port from it; run the script again to make the launchers anew. See [Install SatMe-PC](Install-SatMe-PC#the-quickest-the-guided-install).
+
+<p align="center"><img src="images/pc-demarrage-configuration-rapide.webp" width="49%" alt="The Configuration rapide window, first step"> <img src="images/pc-demarrage-nouvelle-version.webp" width="49%" alt="The 2026.10.28 badge and its window Nouvelle version disponible"></p>
+
+### SatMe-PC 2026.10.27
+
+[The release page](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.27) — each point in detail under [Upcoming](#upcoming-after-2083), below.
+
+- **SSTV gallery by slide**: copies of one slide together, a mark from 0 to 100 per picture, the number read at the bottom of ARISS slides; **Brute | Corrigée | Fusion** in the viewer — the received picture is never changed. See [SSTV](SatMe-PC-SSTV#the-pictures).
+- **A sturdier SSTV decoder**: each picture **decoded again at its end** from its own sound (kept only when it marks better); the live decoder no longer gets stuck after a noisy stretch.
+- **SSTV sheet** tied to its event, *Remplir par diapo*, each box's version, the **event report** as a web page or a PDF with the Montage drawing. See [SSTV sheet](SatMe-PC-SSTV-sheet).
+- **Journal**: SSTV versions and report elements in the pass's pictures, GIFs and videos; *Supprimer* (delete) a pass.
+- **SSTV options**: live reception quality, missing slide alert, each pass's sound and its retention, QSL picture, ARISS award pack.
+- **Montage**: several plans of the same station. **Rotator**: *Calibrer le rotor…*, a step-by-step assistant (K3NG) and a software correction. See [Calibrating the rotator](SatMe-PC-Settings#calibrating-the-rotator).
 
 ## Upcoming (after 20.83)
 
-On the main branch, not yet in a published version.
+On the main branch, not yet in a version published for the phone. On the PC, these are in [SatMe-PC 2026.10.27](#satme-pc-20261027) (and the SatMe-PC versions before it).
 
 - **The SatMe-PC guide** rewritten in twelve chapters — every function and where to click: [SatMe-PC guide](SatMe-PC); also as a PDF manual.
 - **Upcoming activities** (*Agenda › Activités à venir*): SSTV from the ISS and other satellites, ARISS school contacts, SSDV, METEOR, read from the ARISS calendar, AMSAT-UK and AMSAT-F news, SatNOGS and AMSAT listener reports; your passes during each activity; alerts (new activity, useful pass, « ça émet maintenant » — it is on the air now); **Préparer la campagne SSTV** in one click. The ISS SSTV is on 437.550 MHz FM in Robot 36. See [Upcoming activities](SatMe-PC-Passes-and-Agenda#upcoming-activities-the-online-sources).

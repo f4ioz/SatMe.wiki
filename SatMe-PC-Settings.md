@@ -18,8 +18,9 @@
 | **Téléphone** (phone) | taking over the phone's settings |
 | **Accord fin** (fine tuning) | magnifier, vernier, voice netting (SDR dongle) |
 | **Émission** (transmission) | IC-9700 (PTT, time-out, power), cut-off if the page goes silent, transmitters' I/Q correction |
+| **Démarrage** (start-up) | access from the network, port, data folder; looking for a new version; the quick setup and « Quoi de neuf » (what's new) |
 | **Accès à distance** (remote access) | password for other machines, HTTPS, remote mode, app, screen kept on |
-| **Sauvegarde** (backup) | the whole station in one file, and restoring it |
+| **Sauvegarde** (backup) | the whole station in one file, and restoring it; deployment to another PC, starting with the session |
 
 <p align="center"><img src="images/pc-reglages-materiel.webp" width="100%" alt="Réglages: the rig (CAT) and the rotator, their ports and connection"></p>
 
@@ -197,9 +198,34 @@ For other programs on the PC (a logger, a dashboard, a script): **Réglages › 
 
 **Correction I/Q des émetteurs** card: the **Émetteur** (transmitter: *ADALM-PLUTO*, *bladeRF 2.0*, *HackRF One*), the sliders, **Remettre à zéro** (reset); *Mesure et calibration* (measurement and calibration): the attenuation, **Porteuse d'essai** (test carrier; *la mesurer*, measure it), **Calibration automatique**, **Arrêter** (stop). For each transmitting board (ADALM-PLUTO, bladeRF, HackRF, by serial number), the LO leakage, the image and the crystal error corrected just before the transmitter, for DATV as for SSTV. Neutral by default: samples and LO exactly as before. Sliders (applied live to a transmission on that board), a test tone and an **automatic closed-loop calibration**, indoors only (1245 MHz, −40 dB at most, the HackRF's VGA at 0): another SDR receiver of the station hears the tone, the leakage and the image, and SatMe looks for the bottom; the receiver lent by the SDR tab is given back as it was.
 
+## Start-up
+
+*Réglages › Démarrage*: three cards, **Options de démarrage** (startup options), **Mise à jour** (update) and **Configuration rapide** (quick setup).
+
+<p align="center"><img src="images/pc-demarrage-options.webp" width="100%" alt="Réglages › Démarrage: the Options de démarrage card (Accès depuis le réseau, Port, Dossier des données, with En ce moment, where the value comes from, and Au prochain démarrage), the choice to copy the data or start with an empty folder, the network warning; below, the Mise à jour and Configuration rapide cards"></p>
+
+### Startup options
+
+The command line options, set from the page: **Accès depuis le réseau** (access from the network, `--reseau`), **Port** (`--port`), **Dossier des données** (data folder, `--dossier`). A table in three columns: the option, **En ce moment** (now: its value and where it comes from — *ligne de commande*, *fichier de démarrage* or *par défaut*: command line, startup file, default), **Au prochain démarrage** (at the next start: the choice to save — *par défaut (non)*, *oui*, *non* for the network; a port from 1024 to 65534; a folder). **Enregistrer** (save).
+
+- **The order**: the command line wins over the startup file, the file over the defaults (this PC only, port 8090, `~/.satme` or `%APPDATA%\SatMe`). An option given in the launcher therefore wins over this setting: the page says so, and it has to be removed from the launcher for the setting to count. `--local` forces "this PC only" whatever the file says.
+- **The startup file**: `~/.config/satme/satme-pc.properties` on Linux and macOS (`$XDG_CONFIG_HOME/satme/` when set), `%APPDATA%\SatMe\satme-pc.properties` on Windows; its path is written under the card (*Fichier de démarrage : …*, « pas encore écrit », not written yet, until something is saved). Outside the data folder, since it says where that folder is. Lines `port=8090`, `reseau=true`, `dossier=/path`, editable by hand while SatMe-PC is stopped. See also [Install SatMe-PC](Install-SatMe-PC#the-startup-options-command-line-file-settings).
+- **Taken into account at the next start** (« Enregistré : pris en compte au prochain démarrage de SatMe-PC »). The **⟳ Redémarrer SatMe-PC** button (restart) only appears where SatMe-PC can start itself again safely: started by the icon on Windows or by `lance-satme.sh` on Linux. Otherwise the page says what to do: under systemd, `systemctl --user restart satme-pc`; in a terminal, Ctrl+C and start it again. Refused while transmitting; before it, a confirmation recalls that the transmission, the rig, the rotator and the receptions stop as when closing. The page comes back by itself (at the new port if it changed).
+- **Accès depuis le réseau** on *oui*: a warning recalls the password the other machines must give (with none yet, one is drawn at the start) and that without HTTPS everything travels in clear — home network only, never open to the Internet; see [Remote access](#remote-access-https-remote-mode). A confirmation before saving.
+- **Dossier des données**: a full path SatMe-PC can write to, outside the current folder. Two choices appear: *copier mes données dans le nouveau dossier au prochain démarrage* (copy my data into the new folder at the next start; it must be empty or new) or *commencer avec un dossier vide* (start with an empty folder). **The old folder is never deleted.**
+- **From this PC only** (127.0.0.1, ::1) or a session opened with the remote access password; elsewhere the fields are greyed out (« Seulement depuis le PC de la station, ou une session ouverte avec le mot de passe »). A request coming from another site is refused.
+
+### Update
+
+**Mise à jour** card: **Vérifier les mises à jour** (check for updates, ticked by default) — one question to GitHub's public API, without an account, at start and then once a day; the answer is kept (`mise-a-jour.json`). The status line gives the version here, the latest published (*plus récente*, newer, or *à jour*, up to date) and when it was last checked. **Vérifier maintenant** (check now) asks again at once; **La page de la version** opens the GitHub release page. A newer version brings the **⬆ 2026.10.NN** badge into the header (see [Getting around](SatMe-PC-Getting-around#a-new-version)). **Nothing is downloaded or installed by itself.** A build made by hand (development) asks nothing.
+
+### Quick setup
+
+**Configuration rapide** card: **Configuration rapide…** opens the four steps of the first start again (see [Getting around](SatMe-PC-Getting-around#quick-setup)), **Quoi de neuf…** the notes of every version; this SatMe-PC's version beside them.
+
 ## Remote access, HTTPS, remote mode
 
-*Réglages › Accès à distance*, **Accès à distance** card: the password drawn at the first start, *Nouveau mot de passe (8 caractères au moins)* (new password, 8 characters at least) then **Enregistrer**, **Fermer les autres sessions** (close the other sessions), **Supprimer le mot de passe** (delete the password), **Se déconnecter** (log out). Started with `--reseau`, SatMe-PC asks every other machine for a **password** (a login page); this PC itself gets in without one.
+*Réglages › Accès à distance*, **Accès à distance** card: the password drawn at the first start, *Nouveau mot de passe (8 caractères au moins)* (new password, 8 characters at least) then **Enregistrer**, **Fermer les autres sessions** (close the other sessions), **Supprimer le mot de passe** (delete the password), **Se déconnecter** (log out). Started with `--reseau` (or *Accès depuis le réseau* on *oui* in [Réglages › Démarrage](#startup-options)), SatMe-PC asks every other machine for a **password** (a login page); this PC itself gets in without one.
 
 - **At the first start** with `--reseau`, a four-word password is drawn, written in SatMe-PC's log and shown here until replaced (8 characters at least). With no password, other machines get nothing.
 - A session lasts **30 days** (a cookie). **Five wrong tries** from one address: a minute's wait, then twice as long after each series (an hour at most).
@@ -222,6 +248,28 @@ For the page opened from afar (a VPN, another house): the **Distant** (remote) b
 
 *Réglages › Sauvegarde*, **Sauvegarde générale** card (general backup): **⤓ Télécharger la sauvegarde** (download the backup) — the whole station in one file (rig, rotator, QRZ, online log… settings, the log, pass journal, APRS and its trophies, SSTV sheets), *avec les enregistrements, images SSTV, METEOR et radiosondes* (with the recordings, SSTV, METEOR and radiosonde pictures; heavier); the size is shown beside it (« environ 12,3 Mo », about 12.3 MB: SatMe-PC's French page writes sizes with a decimal comma, here as in the recording lists). **It holds your passwords and keys: keep it to yourself.** **Restaurer** (restore): choose a backup; it is taken up at SatMe-PC's **next start** (nothing is lost: the settings replaced are kept apart in `avant-restauration-…`, the log is merged, files already there stay; **Annuler** (cancel) as long as it is not done).
 
+### Deployment
+
+**Déploiement** card: the station's settings and the startup options in a small JSON file, to set up another PC the same way (a club's PCs, a portable station). Not the log nor the pictures: the general backup keeps them.
+
+- **⤓ Fichier de déploiement** (deployment file): `deploiement.json`. **Without the secrets** by default (passwords, API keys, QRZ.com login, SatMe-Node codes); the box *avec les secrets (mots de passe, clés, identifiants)* adds them — then keep the file to yourself. The remote access password and the HTTPS certificate are never in it.
+- **Importer sur ce PC** (import on this PC): choose the file; a **preview** first shows what would change, setting by setting (*Réglage*, *Ici*, *Dans le fichier*: setting, here, in the file; secrets masked « •••• » and marked 🔒), and how many are already the same. Two boxes: *les réglages de la station* (the station's settings, put in at the next start; those replaced kept in `avant-deploiement-…`) and *les options de démarrage (réseau, port, dossier)*, written at once into the startup file. **Importer** (after a confirmation) or **Annuler**. Until SatMe-PC has restarted, the card says so, with **Annuler**.
+- Like the startup options: from this PC only, or a session opened with the password.
+
+<p align="center"><img src="images/pc-demarrage-deploiement.webp" width="100%" alt="Réglages › Sauvegarde: the Déploiement card, the deployment file without secrets, the preview of an imported file setting by setting (port and network access for the start-up, the callsign, the minimum elevation, a masked password), then Lancer SatMe-PC avec la session"></p>
+
+### Starting SatMe-PC with the session
+
+Same card, **Lancer SatMe-PC avec la session**: a file to install yourself — **SatMe-PC installs nothing**. **⤓ satme-pc.service (Linux)**, a systemd `--user` unit; **⤓ SatMe-PC-demarrage.cmd (Windows)**, a small launcher for the Startup folder; **Voir** (show) displays them in the page. The options given on the command line right now are copied into them; the others are read from the startup file, as usual.
+
+- **Linux**: in the folder of the downloaded file,
+  ```
+  mkdir -p ~/.config/systemd/user && cp satme-pc.service ~/.config/systemd/user/
+  systemctl --user daemon-reload && systemctl --user enable --now satme-pc
+  ```
+  Optional: `loginctl enable-linger $USER` so that it starts at power-on, without opening a session. Afterwards, to restart it: `systemctl --user restart satme-pc` (the *Redémarrer* button is not offered under systemd).
+- **Windows**: **Windows + R**, type `shell:startup`, **Enter**: the Startup folder opens; put `SatMe-PC-demarrage.cmd` there (or a shortcut to `SatMe-PC.exe`: right click › New › Shortcut).
+
 ## Hardware safety
 
 - **Nothing opens by itself.** A serial port opens only when it is chosen and « Connecter » is clicked. No automatic search.
@@ -231,7 +279,7 @@ For the page opened from afar (a VPN, another house): the **Distant** (remote) b
 - **The MiniTiouner's LNB supply is off** unless chosen.
 - **The ADALM-PLUTO and the bladeRF 2.0 transmit only from the DATV and SSTV tabs**, on a confirmed click, within the rules above; their receivers never write the transmit side. DATV and SSTV never transmit at the same time.
 - **The IC-9700 over the network only receives**, unless *Émission par le réseau autorisée* is ticked on this PC: then PTT alone passes and the TX audio path is requested; tuner, CW and voice memories stay refused before they reach the rig.
-- **Nothing goes to the Internet without a ticked box**: space weather, SatNOGS sharing, PSK Reporter, OpenStreetMap background, wide band chat, the online log upload — all off by default.
+- **Nothing goes to the Internet without a ticked box**: space weather, SatNOGS sharing, PSK Reporter, OpenStreetMap background, wide band chat, the online log upload — all off by default. Only the look for a new version is ticked by default: one question to GitHub a day, sending nothing about the station; untick it in *Réglages › Démarrage › Mise à jour*. Nothing is ever downloaded or installed by itself.
 - **The interfaces never transmit**: rigctld refuses PTT, the USB knob tunes without ever transmitting, ADS-B, AIS, scanning, the measurements and the generator only receive, the Montage profiles are not applied during a transmission; the Sun scan moves the rotator only after confirmation.
 - **The HackRF One transmits only from the DATV tab**, on a confirmed click, for the indoor test or into a load, its RF amplifier always off and its gain 20 dB at most; never to QO-100.
 - **Esc**, or the header's **TX** light, stops every transmission (DATV, SSTV, IC-9700 PTT, I/Q calibration, test card); it only stops, it never starts anything.

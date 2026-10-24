@@ -4,7 +4,7 @@
 
 ← [Guide SatMe-PC](SatMe-PC-fr) · *Octobre 2026*
 
-Lancer SatMe-PC, s'y retrouver dans la page (rail, bandeau, barre d'état), le son des décodeurs, les raccourcis, la palette de commandes et le manuel intégré.
+Lancer SatMe-PC, le premier lancement (configuration rapide, « Quoi de neuf », nouvelle version), s'y retrouver dans la page (rail, bandeau, barre d'état), le son des décodeurs, les raccourcis, la palette de commandes et le manuel intégré.
 
 ## Lancer SatMe-PC
 
@@ -19,7 +19,10 @@ Lancer SatMe-PC, s'y retrouver dans la page (rail, bandeau, barre d'état), le s
 | `--dossier DIR` | où sont gardés réglages, carnet, journal, images et enregistrements (`~/.satme` ; `%APPDATA%\SatMe` sous Windows) |
 | `--noeud` | SatMe-Node : seulement les récepteurs et l'émetteur pilotés par le réseau (sur le Raspberry Pi) |
 | `--bureau` · `--console` | ouvrir la page dans le navigateur et une icône près de l'horloge (d'origine sous Windows) ; ou rien de tout cela |
+| `--local` | ce PC seulement, même si le fichier de démarrage dit le contraire |
 | `-v` · `-h` | la version ; l'aide |
+
+`--reseau`, `--port` et `--dossier` se règlent aussi dans la page, **Réglages › Démarrage** (gardés dans un fichier de démarrage, lu au lancement) ; la ligne de commande passe avant le fichier, le fichier avant les valeurs par défaut. Voir [Options de démarrage](SatMe-PC-Reglages#options-de-démarrage).
 
 `SATME_SANS_SERIE=1` (ou `-Dsatme.sansSerie=true`) : cette copie de SatMe-PC n'ouvre **aucun port série** — pour essayer une deuxième copie à côté de la station sans risquer de lever RTS/DTR sur le poste.
 
@@ -34,7 +37,36 @@ Lancer SatMe-PC, s'y retrouver dans la page (rail, bandeau, barre d'état), le s
 | `python3-venv` | phonie → texte (le moteur s'installe depuis Réglages) |
 | `rtl-sdr` | `rtl_tcp` pour une clé RTL-SDR |
 
-**Premier réglage** : *Station* (touche **6**) › **Réglages** › **Ma station** : l'indicatif, le locator (par exemple `JN18FS`) et l'élévation minimale des passages, puis **Enregistrer**. Sans indicatif, aucune émission n'est possible et la planche SSTV n'a pas de texte.
+**Premier réglage** : la [configuration rapide](#la-configuration-rapide) s'ouvre d'elle-même ; sinon *Station* (touche **6**) › **Réglages** › **Ma station** : l'indicatif, le locator (par exemple `JN18FS`) et l'élévation minimale des passages, puis **Enregistrer**. Sans indicatif, aucune émission n'est possible et la planche SSTV n'a pas de texte.
+
+## Le premier lancement
+
+### La configuration rapide
+
+À la **première installation** (aucun réglage encore), la fenêtre **Configuration rapide** s'ouvre d'elle-même. Quatre étapes, **Suivant ›** / **‹ Précédent**, **Terminer** à la dernière :
+
+1. **Ta station** : l'*Indicatif* (vérifié : lettres, chiffres, « / ») et le *Nom* (écrit sous l'indicatif sur les planches SSTV, facultatif).
+2. **Où est la station** : le *Locator (carré Maidenhead)*, vérifié (« ✓ carré reconnu ») ; ou, dans *ou le calculer depuis la latitude et la longitude (plus précis)*, la latitude et la longitude en degrés décimaux — le carré de six caractères en est tiré sur place, sans Internet, et les passages partent de ce point exact. Puis *Passages au-dessus de (° d'élévation)*.
+3. **Affichage** : les *Heures* (*heure locale de ce PC* ou *UTC*, comme le carnet) et la *Langue des rapports PDF, des messages et des notes de version* (*celle du système*, *français*, *anglais* ; la page elle-même est en français). **Le poste et le rotor** ne se règlent pas ici : un lien, *Terminer et y aller*, mène à *Réglages › Poste et rotor*.
+4. **Démarrage** : **Accès depuis le réseau** (la page ouverte aux autres machines, avec le même avertissement que dans les Réglages) et le *Port de la page* — pris en compte au prochain démarrage ; seulement depuis ce PC ou une session ouverte avec le mot de passe. Et *Me prévenir quand une nouvelle version de SatMe-PC est publiée* (cochée).
+
+**Passer**, à tout moment, ferme la fenêtre sans rien bloquer. Elle écrit les mêmes réglages que *Réglages › Ma station* (et *Réglages › Démarrage* pour le réseau et le port), et se rouvre depuis **Réglages › Démarrage › Configuration rapide…**, la fenêtre d'aide (**?**) ou la palette (**Ctrl K**).
+
+<p align="center"><img src="images/pc-demarrage-configuration-rapide.webp" width="100%" alt="La fenêtre Configuration rapide, étape Ta station : l'indicatif et le nom, Précédent, Suivant, Passer"></p>
+
+### Quoi de neuf
+
+Au premier démarrage **après une mise à jour**, une fenêtre **Quoi de neuf** dit ce qui a changé depuis la dernière version lancée ici, version par version ; **Fermer**, et elle ne revient plus pour cette version. Jamais sur une installation neuve (c'est alors la configuration rapide), ni sur une version compilée à la main. Toujours là ensuite, avec les notes de toutes les versions : dans la fenêtre d'aide (**?** › *Quoi de neuf*), la palette (**Ctrl K**, « Quoi de neuf ») et *Réglages › Démarrage* (**Quoi de neuf…**).
+
+<p align="center"><img src="images/pc-demarrage-quoi-de-neuf.webp" width="100%" alt="La fenêtre Quoi de neuf après une mise à jour : les nouveautés des versions 2026.10.27, 2026.10.26 et 2026.10.25"></p>
+
+### Une nouvelle version
+
+SatMe-PC demande à GitHub, au démarrage puis une fois par jour, la dernière version publiée. Plus récente : un badge discret **⬆ 2026.10.NN** apparaît dans le bandeau, avant le **?**. Un clic ouvre **Nouvelle version … disponible** : ses nouveautés, **La page de la version** (sur GitHub) et le bon fichier — `satme-pc-windows.msi` sous Windows (fermer SatMe-PC, lancer l'installateur), `satme-pc.tar` sous Linux (relancer `bash installe-satme.sh`, ou décompresser le tar à la place de l'ancien) ; les réglages restent. **Masquer** cache le badge pour cette version, dans ce navigateur.
+
+**Rien n'est téléchargé ni installé tout seul.** Pour ne plus rien demander à GitHub : décocher *Réglages › Démarrage › Mise à jour › Vérifier les mises à jour* ; **Vérifier maintenant** redemande tout de suite.
+
+<p align="center"><img src="images/pc-demarrage-nouvelle-version.webp" width="100%" alt="Le badge 2026.10.28 dans le bandeau et sa fenêtre Nouvelle version 2026.10.28 disponible : les nouveautés, satme-pc.tar, La page de la version, Masquer"></p>
 
 ## La page en un coup d'œil
 
@@ -70,6 +102,7 @@ De gauche à droite :
 - **🤖 Auto-pilote** : l'interrupteur général des [campagnes SSTV](SatMe-PC-Passages-et-Agenda#campagnes-sstv--lauto-pilote) (« Auto-pilote coupé » d'origine).
 - Le **prochain passage** et son décompte (« ISS AOS 8 h 44 »), ou le LOS du passage en cours.
 - **TX** rouge-orange pendant une émission (DATV, SSTV, PTT de l'IC-9700, calibration I/Q, mire) : **un clic arrête tout**.
+- Quand une version plus récente est publiée : le badge **⬆ 2026.10.NN** (voir [Une nouvelle version](#une-nouvelle-version)).
 - 🔍 **Commandes** (Ctrl K), **Distant** (le [mode distant](SatMe-PC-Reglages#mode-distant)), **🔈 Écouter ici** (le son de SatMe-PC joué dans ce navigateur), **?** (les raccourcis), l'heure locale et l'heure UTC.
 - Quand elles sont en service : la puce de la **molette USB** (cible et pas), le haut-parleur 🔊 des **annonces vocales** (un clic coupe tout de suite).
 
@@ -106,7 +139,7 @@ On y trouve :
 - **une fréquence** tapée (« 145,8 », « 10489.750 M », « 437,5 ») : le récepteur SDR l'écoute (réception seulement) ;
 - **un satellite** : le suivre ;
 - **un indicatif** : l'ouvrir dans le carnet ;
-- **des actions** : « Arrêter toute émission », enregistrer, préparer le passage, la campagne SSTV en cours…
+- **des actions** : « Arrêter toute émission », enregistrer, préparer le passage, la campagne SSTV en cours, « Quoi de neuf », « Configuration rapide »…
 
 ## Le manuel intégré (F1) et les « ? »
 
@@ -134,7 +167,7 @@ On y trouve :
 
 ## La page depuis une autre machine
 
-Lancer `satme --reseau`, puis ouvrir `http://<adresse du PC>:8090/` (`hostname -I` la donne) depuis une tablette ou le PC du salon. Sous Linux avec ufw, ouvrir le port au réseau local une fois : `sudo ufw allow from 192.168.1.0/24 to any port 8090 proto tcp` (adapter la plage). Les autres machines passent par une **page de connexion** (mot de passe, voir [Accès à distance](SatMe-PC-Reglages#accès-à-distance-https-mode-distant)) ; ce PC entre sans. Sans HTTPS, tout passe en clair : réseau de la maison seulement, jamais ouvert sur Internet ; de l'extérieur, un VPN.
+Lancer `satme --reseau` (ou régler *Accès depuis le réseau* sur *oui* dans [Réglages › Démarrage](SatMe-PC-Reglages#options-de-démarrage), puis redémarrer SatMe-PC), puis ouvrir `http://<adresse du PC>:8090/` (`hostname -I` la donne) depuis une tablette ou le PC du salon. Sous Linux avec ufw, ouvrir le port au réseau local une fois : `sudo ufw allow from 192.168.1.0/24 to any port 8090 proto tcp` (adapter la plage). Les autres machines passent par une **page de connexion** (mot de passe, voir [Accès à distance](SatMe-PC-Reglages#accès-à-distance-https-mode-distant)) ; ce PC entre sans. Sans HTTPS, tout passe en clair : réseau de la maison seulement, jamais ouvert sur Internet ; de l'extérieur, un VPN.
 
 ## Avant le premier essai
 

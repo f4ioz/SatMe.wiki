@@ -4,7 +4,7 @@
 
 ← [SatMe-PC guide](SatMe-PC) · *October 2026*
 
-Starting SatMe-PC, finding your way around the page (rail, header, status bar), the decoders' sound, the shortcuts, the command palette and the built-in manual.
+Starting SatMe-PC, the first start (quick setup, « Quoi de neuf », a new version), finding your way around the page (rail, header, status bar), the decoders' sound, the shortcuts, the command palette and the built-in manual.
 
 ## Starting SatMe-PC
 
@@ -19,7 +19,10 @@ Starting SatMe-PC, finding your way around the page (rail, header, status bar), 
 | `--dossier DIR` | where settings, log, journal, pictures and recordings are kept (`~/.satme`; `%APPDATA%\SatMe` on Windows) |
 | `--noeud` | SatMe-Node: only the receivers and the transmitter, driven over the network (on the Raspberry Pi) |
 | `--bureau` · `--console` | open the page in the browser and an icon by the clock (the default on Windows); or none of that |
+| `--local` | this PC only, even when the startup file says otherwise |
 | `-v` · `-h` | the version; the help |
+
+`--reseau`, `--port` and `--dossier` can also be set from the page, **Réglages › Démarrage** (kept in a startup file read at launch); the command line wins over the file, the file over the defaults. See [Startup options](SatMe-PC-Settings#startup-options).
 
 `SATME_SANS_SERIE=1` (or `-Dsatme.sansSerie=true`): this copy of SatMe-PC opens **no serial port** — to try a second copy beside the station without risking raising RTS/DTR on the rig.
 
@@ -34,7 +37,36 @@ Starting SatMe-PC, finding your way around the page (rail, header, status bar), 
 | `python3-venv` | voice to text (the engine is installed from Réglages) |
 | `rtl-sdr` | `rtl_tcp` for an RTL-SDR dongle |
 
-**First setting**: *Station* (key **6**) › **Réglages** › **Ma station**: the callsign, the locator (for example `JN18FS`) and the passes' minimum elevation, then **Enregistrer** (save). Without a callsign, no transmission is possible and the SSTV sheet has no text.
+**First setting**: the [quick setup](#quick-setup) opens by itself; otherwise *Station* (key **6**) › **Réglages** › **Ma station**: the callsign, the locator (for example `JN18FS`) and the passes' minimum elevation, then **Enregistrer** (save). Without a callsign, no transmission is possible and the SSTV sheet has no text.
+
+## The first start
+
+### Quick setup
+
+At the **first install** (no settings yet), the **Configuration rapide** window (quick setup) opens by itself. Four steps, **Suivant ›** / **‹ Précédent** (next, previous), **Terminer** (finish) at the last:
+
+1. **Ta station** (your station): the *Indicatif* (callsign, checked: letters, digits, « / ») and the *Nom* (name, written under the callsign on SSTV sheets, optional).
+2. **Où est la station** (where the station is): the *Locator (carré Maidenhead)*, checked (« ✓ carré reconnu », square recognised); or, under *ou le calculer depuis la latitude et la longitude (plus précis)* (or compute it from latitude and longitude, more precise), the latitude and longitude in decimal degrees — the six-character square is computed on the spot, without the Internet, and the passes start from that exact point. Then *Passages au-dessus de (° d'élévation)* (passes above, degrees of elevation).
+3. **Affichage** (display): the *Heures* (times: *heure locale de ce PC*, this PC's local time, or *UTC*, like the log) and the *Langue des rapports PDF, des messages et des notes de version* (language of PDF reports, messages and release notes: *celle du système*, the system's, *français*, *anglais*; the page itself is in French). **Le poste et le rotor** (rig and rotator) are not set here: a link, *Terminer et y aller* (finish and go there), leads to *Réglages › Poste et rotor*.
+4. **Démarrage** (start-up): **Accès depuis le réseau** (the page open to the other machines, with the same warning as in the settings) and the *Port de la page* (the page's port) — taken into account at the next start; from this PC only, or a session opened with the password. And *Me prévenir quand une nouvelle version de SatMe-PC est publiée* (tell me when a new version is published, ticked).
+
+**Passer** (skip), at any time, closes the window without blocking anything. It writes the same settings as *Réglages › Ma station* (and *Réglages › Démarrage* for the network and the port), and opens again from **Réglages › Démarrage › Configuration rapide…**, the help window (**?**) or the palette (**Ctrl K**).
+
+<p align="center"><img src="images/pc-demarrage-configuration-rapide.webp" width="100%" alt="The Configuration rapide window, step Ta station: the callsign and the name, Précédent, Suivant, Passer"></p>
+
+### What's new
+
+At the first start **after an update**, a **Quoi de neuf** window (what's new) says what changed since the last version started here, version by version; **Fermer** (close), and it does not come back for that version. Never on a new install (the quick setup comes instead), nor on a version built by hand. Always there afterwards, with the notes of every version: in the help window (**?** › *Quoi de neuf*), the palette (**Ctrl K**, « Quoi de neuf ») and *Réglages › Démarrage* (**Quoi de neuf…**).
+
+<p align="center"><img src="images/pc-demarrage-quoi-de-neuf.webp" width="100%" alt="The Quoi de neuf window after an update: what is new in versions 2026.10.27, 2026.10.26 and 2026.10.25"></p>
+
+### A new version
+
+SatMe-PC asks GitHub, at start and then once a day, for the latest published version. Newer: a discreet **⬆ 2026.10.NN** badge appears in the header, before the **?**. A click opens **Nouvelle version … disponible** (new version available): its notes, **La page de la version** (the release page on GitHub) and the right file — `satme-pc-windows.msi` on Windows (close SatMe-PC, run the installer), `satme-pc.tar` on Linux (run `bash installe-satme.sh` again, or unpack the tar over the old one); the settings stay. **Masquer** (hide) hides the badge for that version, in this browser.
+
+**Nothing is downloaded or installed by itself.** To ask GitHub nothing more: untick *Réglages › Démarrage › Mise à jour › Vérifier les mises à jour*; **Vérifier maintenant** (check now) asks again at once.
+
+<p align="center"><img src="images/pc-demarrage-nouvelle-version.webp" width="100%" alt="The 2026.10.28 badge in the header and its window Nouvelle version 2026.10.28 disponible: the notes, satme-pc.tar, La page de la version, Masquer"></p>
 
 ## The page at a glance
 
@@ -70,6 +102,7 @@ From left to right:
 - **🤖 Auto-pilote**: the master switch of the [SSTV campaigns](SatMe-PC-Passes-and-Agenda#sstv-campaigns-the-auto-pilot) (« Auto-pilote coupé », auto-pilot off, by default).
 - The **next pass** and its countdown (« ISS AOS 8 h 44 »), or the LOS of the pass under way.
 - Red-orange **TX** during a transmission (DATV, SSTV, the IC-9700's PTT, I/Q calibration, test card): **one click stops everything**.
+- When a newer version is published: the **⬆ 2026.10.NN** badge (see [A new version](#a-new-version)).
 - 🔍 **Commandes** (Ctrl K), **Distant** (the [remote mode](SatMe-PC-Settings#remote-mode)), **🔈 Écouter ici** (listen here: SatMe-PC's sound played in this browser), **?** (the shortcuts), local time and UTC.
 - When they are in use: the **USB knob**'s chip (target and step), the 🔊 loudspeaker of the **spoken announcements** (one click silences them at once).
 
@@ -106,7 +139,7 @@ In it you will find:
 - **a typed frequency** (« 145,8 », « 10489.750 M », « 437,5 »): the SDR receiver listens to it (receive only);
 - **a satellite**: follow it;
 - **a callsign**: open it in the log;
-- **actions**: « Arrêter toute émission » (stop all transmission), record, prepare the pass, the SSTV campaign under way…
+- **actions**: « Arrêter toute émission » (stop all transmission), record, prepare the pass, the SSTV campaign under way, « Quoi de neuf », « Configuration rapide »…
 
 ## The built-in manual (F1) and the « ? »
 
@@ -134,7 +167,7 @@ In it you will find:
 
 ## The page from another machine
 
-Start `satme --reseau`, then open `http://<the PC's address>:8090/` (`hostname -I` gives it) from a tablet or the living-room PC. On Linux with ufw, open the port to the local network once: `sudo ufw allow from 192.168.1.0/24 to any port 8090 proto tcp` (adapt the range). The other machines go through a **login page** (password, see [Remote access](SatMe-PC-Settings#remote-access-https-remote-mode)); this PC gets in without one. Without HTTPS, everything goes in clear: home network only, never opened to the internet; from outside, a VPN.
+Start `satme --reseau` (or set *Accès depuis le réseau* to *oui* in [Réglages › Démarrage](SatMe-PC-Settings#startup-options), then restart SatMe-PC), then open `http://<the PC's address>:8090/` (`hostname -I` gives it) from a tablet or the living-room PC. On Linux with ufw, open the port to the local network once: `sudo ufw allow from 192.168.1.0/24 to any port 8090 proto tcp` (adapt the range). The other machines go through a **login page** (password, see [Remote access](SatMe-PC-Settings#remote-access-https-remote-mode)); this PC gets in without one. Without HTTPS, everything goes in clear: home network only, never opened to the internet; from outside, a VPN.
 
 ## Before the first try
 

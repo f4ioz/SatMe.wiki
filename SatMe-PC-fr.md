@@ -14,7 +14,7 @@ SatMe tourne sur un PC (Linux, Windows, Raspberry Pi) et se pilote depuis un nav
 
 | | Chapitre | Ce qu'on y trouve |
 |---|---|---|
-| 1 | [Prise en main](SatMe-PC-Prise-en-main) | lancer SatMe-PC et ses options, la page (rail, bandeau, barre d'état), le son des décodeurs, Ctrl+K, le manuel F1, les raccourcis, la page sur une autre machine |
+| 1 | [Prise en main](SatMe-PC-Prise-en-main) | lancer SatMe-PC et ses options, **la configuration rapide, « Quoi de neuf », le badge de nouvelle version**, la page (rail, bandeau, barre d'état), le son des décodeurs, Ctrl+K, le manuel F1, les raccourcis, la page sur une autre machine |
 | 2 | [Passages, suivi et agenda](SatMe-PC-Passages-et-Agenda) | Suivi, Doppler, plan du rotor, horizon, enregistrement, mode automatique, **campagnes SSTV en auto-pilote**, **activités à venir et leurs alertes**, frise, skeds, carrés |
 | 3 | [Carnet, journal, téléphone](SatMe-PC-Carnet-et-Journal) | le carnet et la station en direct, Wavelog, le téléphone par QR code, le journal des passages, vidéo et **image SSTV de la vidéo**, rapport de passage |
 | 4 | [Le cockpit QO-100](SatMe-PC-QO-100-fr) | la bande étroite en quatre gestes, décodeurs multiples, PSK31 / RTTY, balise, LNB qui dérive |
@@ -25,7 +25,7 @@ SatMe tourne sur un PC (Linux, Windows, Raspberry Pi) et se pilote depuis un nav
 | 9 | [Le récepteur SDR](SatMe-PC-SDR-fr) | RTL-SDR, ADALM-PLUTO, bladeRF, FI de l'IC-9700 ; mémoires, balayage, nettoyage du son, I/Q, générateur d'essai, mesures |
 | 10 | [Carte, avions, navires, météo spatiale](SatMe-PC-Carte-et-meteo) | la carte sans Internet, ADS-B et diffusion par avions, AIS, Kp et aurore |
 | 11 | [Le Montage](SatMe-PC-Montage-fr) | la station dessinée et allumée en direct, **plusieurs plans**, **le plan de ce qui tourne**, la chaîne détectée, les profils |
-| 12 | [Réglages](SatMe-PC-Reglages) | poste (CAT, **IC-9700 par le réseau et en émission**), **rotor et son assistant de calibration**, éléments orbitaux, interfaces, annonces, services en ligne, accès à distance et HTTPS, sauvegarde, sécurité du matériel |
+| 12 | [Réglages](SatMe-PC-Reglages) | poste (CAT, **IC-9700 par le réseau et en émission**), **rotor et son assistant de calibration**, éléments orbitaux, interfaces, annonces, services en ligne, **démarrage (réseau, port, dossier des données, mises à jour)**, accès à distance et HTTPS, sauvegarde et **déploiement sur un autre PC**, sécurité du matériel |
 
 Installer : [sous Linux](Installer-SatMe-PC) · [sous Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.fr.md) · [SatMe-Node sur un Raspberry Pi](Installer-SatMe-Node). Les nouveautés : [Nouveautés](Nouveautes).
 
@@ -52,14 +52,14 @@ Installer : [sous Linux](Installer-SatMe-PC) · [sous Windows](https://github.co
 ## Premiers pas en cinq minutes
 
 1. Lancer SatMe-PC et ouvrir **http://localhost:8090/** ([Prise en main](SatMe-PC-Prise-en-main#lancer-satme-pc)).
-2. **Réglages › Ma station** : indicatif, locator, élévation minimale, **Enregistrer** ; **Réglages › Satellites** : vérifier que les éléments orbitaux sont à jour.
+2. La **configuration rapide** s'ouvre au premier lancement : indicatif, locator, élévation minimale, heure, langue, réseau (sinon **Réglages › Ma station**, **Enregistrer**) ; **Réglages › Satellites** : vérifier que les éléments orbitaux sont à jour.
 3. **Suivi** : cliquer un passage dans la liste — le satellite est suivi, son Doppler calculé.
 4. **Réglages › Poste et rotor** : choisir le poste et son port (ou *IC-9700 simulé* pour commencer), **Connecter** ; le rotor de même (*Rotor simulé*), **Suivre le satellite**.
 5. La puce **Son** du bandeau : choisir la carte son du poste ; cocher les décodeurs (SSTV, APRS…). **⚡ Préparer le passage** (touche **P**) avant l'AOS.
 
 ## Sécurité, en deux lignes
 
-**Rien n'émet sans un clic confirmé** (DATV, SSTV, PTT de l'IC-9700), dans des règles écrites dans le code ; **Échap** ou le voyant **TX** arrête tout. **Rien ne part sur Internet sans une case cochée.** Le détail : [Sécurité du matériel](SatMe-PC-Reglages#sécurité-du-matériel).
+**Rien n'émet sans un clic confirmé** (DATV, SSTV, PTT de l'IC-9700), dans des règles écrites dans le code ; **Échap** ou le voyant **TX** arrête tout. **Rien ne part sur Internet sans une case cochée** (seule la recherche d'une nouvelle version, une question à GitHub par jour, est cochée d'origine ; rien n'est installé tout seul). Le détail : [Sécurité du matériel](SatMe-PC-Reglages#sécurité-du-matériel).
 
 ## Le manuel en PDF
 

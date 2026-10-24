@@ -14,7 +14,7 @@ SatMe runs on a PC (Linux, Windows, Raspberry Pi) and is driven from a browser. 
 
 | | Chapter | What you will find there |
 |---|---|---|
-| 1 | [Getting around](SatMe-PC-Getting-around) | starting SatMe-PC and its options, the page (rail, header, status bar), the decoders' sound, Ctrl+K, the F1 manual, the shortcuts, the page on another machine |
+| 1 | [Getting around](SatMe-PC-Getting-around) | starting SatMe-PC and its options, **the quick setup, « Quoi de neuf », the new version badge**, the page (rail, header, status bar), the decoders' sound, Ctrl+K, the F1 manual, the shortcuts, the page on another machine |
 | 2 | [Passes, tracking and agenda](SatMe-PC-Passes-and-Agenda) | Suivi, Doppler, the rotator's plan, horizon, recording, automatic mode, **SSTV campaigns on auto-pilot**, **upcoming activities and their alerts**, timeline, skeds, squares |
 | 3 | [Logbook, journal, phone](SatMe-PC-Logbook-and-Journal) | the logbook and the station live, Wavelog, the phone by QR code, the pass journal, video and **the video's SSTV picture**, pass report |
 | 4 | [The QO-100 cockpit](SatMe-PC-QO-100) | the narrow band in four gestures, multiple decoders, PSK31 / RTTY, beacon, a drifting LNB |
@@ -25,7 +25,7 @@ SatMe runs on a PC (Linux, Windows, Raspberry Pi) and is driven from a browser. 
 | 9 | [The SDR receiver](SatMe-PC-SDR) | RTL-SDR, ADALM-PLUTO, bladeRF, the IC-9700's IF; memories, scanning, sound cleaning, I/Q, test generator, measurements |
 | 10 | [Map, aircraft, ships, space weather](SatMe-PC-Map-and-space-weather) | the map without the internet, ADS-B and aircraft scatter, AIS, Kp and aurora |
 | 11 | [The Montage](SatMe-PC-Montage) | the station drawn and lit up live, **several plans**, **the plan of what is running**, the detected chain, the profiles |
-| 12 | [Réglages](SatMe-PC-Settings) | rig (CAT, **IC-9700 over the network and transmitting**), **rotator and its calibration assistant**, orbital elements, interfaces, announcements, online services, remote access and HTTPS, backup, hardware safety |
+| 12 | [Réglages](SatMe-PC-Settings) | rig (CAT, **IC-9700 over the network and transmitting**), **rotator and its calibration assistant**, orbital elements, interfaces, announcements, online services, **start-up (network, port, data folder, updates)**, remote access and HTTPS, backup and **deployment to another PC**, hardware safety |
 
 Install: [on Linux](Install-SatMe-PC) · [on Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.md) · [SatMe-Node on a Raspberry Pi](Install-SatMe-Node). What's new: [Release notes](Release-notes).
 
@@ -52,14 +52,14 @@ Install: [on Linux](Install-SatMe-PC) · [on Windows](https://github.com/f4ioz/S
 ## First steps in five minutes
 
 1. Start SatMe-PC and open **http://localhost:8090/** ([Getting around](SatMe-PC-Getting-around#starting-satme-pc)).
-2. **Réglages › Ma station**: callsign, locator, minimum elevation, **Enregistrer** (save); **Réglages › Satellites**: check that the orbital elements are up to date.
+2. The **quick setup** opens at the first start: callsign, locator, minimum elevation, time, language, network (otherwise **Réglages › Ma station**, **Enregistrer**, save); **Réglages › Satellites**: check that the orbital elements are up to date.
 3. **Suivi**: click a pass in the list — the satellite is followed, its Doppler computed.
 4. **Réglages › Poste et rotor**: choose the rig and its port (or *IC-9700 simulé* to begin with), **Connecter**; the rotator likewise (*Rotor simulé*), **Suivre le satellite** (follow the satellite).
 5. The header's **Son** chip: choose the rig's sound card; tick the decoders (SSTV, APRS…). **⚡ Préparer le passage** (prepare the pass; key **P**) before AOS.
 
 ## Safety, in two lines
 
-**Nothing transmits without a confirmed click** (DATV, SSTV, the IC-9700's PTT), under rules written in the code; **Esc** or the **TX** light stops everything. **Nothing goes out to the internet without a ticked box.** The details: [Hardware safety](SatMe-PC-Settings#hardware-safety).
+**Nothing transmits without a confirmed click** (DATV, SSTV, the IC-9700's PTT), under rules written in the code; **Esc** or the **TX** light stops everything. **Nothing goes out to the internet without a ticked box** (only the look for a new version, one question to GitHub a day, is ticked by default; nothing is installed by itself). The details: [Hardware safety](SatMe-PC-Settings#hardware-safety).
 
 ## The PDF manual
 

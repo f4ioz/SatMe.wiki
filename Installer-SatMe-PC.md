@@ -13,6 +13,10 @@ bash installe-satme.sh
 
 Il regarde ce qui est branché (adaptateurs du poste ou du rotor, clé RTL-SDR, MiniTiouner) et coche ce qui va avec ; vous choisissez, il installe, puis lance SatMe-PC et ouvre la page. Le relancer pour mettre à jour. `bash installe-satme.sh --oui` prend ce qu'il a détecté sans rien demander.
 
+- La case **Page ouverte aux autres machines du réseau** écrit `reseau=true` dans le [fichier de démarrage](#les-options-de-démarrage--ligne-de-commande-fichier-réglages) de SatMe-PC, plus sur sa ligne de commande : *Réglages › Démarrage* peut ainsi la changer ensuite. Décochée, le fichier est laissé tel quel.
+- Le lanceur `~/satme/lance-satme.sh` (celui du raccourci) lit le port de la page dans ce même fichier (8090 sinon) : un port changé dans *Réglages › Démarrage* est ouvert au bon endroit.
+- Un lanceur fait par une version plus ancienne du script mettait `--reseau` sur la ligne de commande, qui passe avant les réglages de la page : **relancer `bash installe-satme.sh`** refait les lanceurs (`lance-satme.sh`, et `satme-pc.service` si *Lancer SatMe-PC avec la session* est cochée).
+
 Les étapes ci-dessous font la même chose à la main.
 
 ## 1. Java
@@ -44,7 +48,19 @@ Puis ouvrir **http://localhost:8090/** dans le navigateur. Le premier lancement 
 | `--port 8090` | le port de la page |
 | `--reseau` | la page ouverte aux autres machines du réseau ; sans elle, ce PC seulement |
 | `--dossier DIR` | où sont gardés réglages, carnet, journal et enregistrements (`~/.satme` d'origine) |
+| `--local` | ce PC seulement, même si le fichier de démarrage dit `reseau=true` |
 | `--version` | la version installée |
+
+Au premier lancement, la **configuration rapide** s'ouvre dans la page (indicatif, locator, heure, langue, réseau et port) ; voir [Prise en main](SatMe-PC-Prise-en-main#la-configuration-rapide).
+
+### Les options de démarrage : ligne de commande, fichier, Réglages
+
+`--reseau`, `--port` et `--dossier` se règlent aussi dans la page, **Réglages › Démarrage**, qui les écrit dans un **fichier de démarrage** lu au lancement :
+
+- `~/.config/satme/satme-pc.properties` (ou `$XDG_CONFIG_HOME/satme/satme-pc.properties` si `XDG_CONFIG_HOME` est défini) sous Linux et macOS ;
+- `%APPDATA%\SatMe\satme-pc.properties` sous Windows.
+
+Des lignes `port=8090`, `reseau=true`, `dossier=/chemin`, modifiables à la main SatMe-PC arrêté. **L'ordre** : la ligne de commande passe avant le fichier, le fichier avant les valeurs par défaut (ce PC seulement, port 8090, `~/.satme`). Une option laissée dans un lanceur l'emporte donc sur la page : l'enlever pour que *Réglages › Démarrage* compte. Le détail : [Options de démarrage](SatMe-PC-Reglages#options-de-démarrage).
 
 ## 3. Ce que demande chaque fonction
 
@@ -74,6 +90,8 @@ Débrancher puis rebrancher le MiniTiouner. SatMe-PC trouve LongMynd dans `~/lon
 
 ## 4. Le lancer avec la session (facultatif)
 
+Le plus simple : *Réglages › Sauvegarde › Déploiement* › **⤓ satme-pc.service (Linux)** donne l'unité toute faite, les commandes pour l'installer en tête du fichier (voir [Lancer SatMe-PC avec la session](SatMe-PC-Reglages#lancer-satme-pc-avec-la-session)). Ou à la main :
+
 ```
 mkdir -p ~/.config/systemd/user
 cat > ~/.config/systemd/user/satme-pc.service <<'EOF'
@@ -91,9 +109,11 @@ systemctl --user daemon-reload
 systemctl --user enable --now satme-pc
 ```
 
+Les options viennent du fichier de démarrage (*Réglages › Démarrage*) : pas besoin de `--reseau` sur la ligne `ExecStart`. Facultatif, `loginctl enable-linger $USER` : lancé dès l'allumage, sans ouvrir de session. Après un changement dans *Réglages › Démarrage* : `systemctl --user restart satme-pc` (le bouton *Redémarrer SatMe-PC* n'est pas proposé sous systemd).
+
 ## 5. Mettre à jour, désinstaller
 
-- **Mettre à jour** : les mêmes commandes qu'à l'étape 2 (arrêter SatMe-PC d'abord). Réglages, carnet, journal et enregistrements restent dans `~/.satme`.
+- **Mettre à jour** : relancer `bash installe-satme.sh`, ou les mêmes commandes qu'à l'étape 2 (arrêter SatMe-PC d'abord). Réglages, carnet, journal et enregistrements restent dans `~/.satme`. SatMe-PC dit lui-même qu'une version plus récente est publiée : un badge **⬆ 2026.10.NN** dans le bandeau (voir [Une nouvelle version](SatMe-PC-Prise-en-main#une-nouvelle-version)) ; il ne télécharge ni n'installe rien tout seul.
 - **Désinstaller** : `rm -rf ~/satme` (et `~/.satme` pour effacer aussi vos données).
 
 ## Le compiler soi-même
@@ -105,3 +125,16 @@ pc/build/install/satme/bin/satme
 ```
 
 Il faut un JDK 17 ou plus récent et le SDK Android (le projet contient aussi l'application du téléphone).
+
+## Pour les mainteneurs : publier une version
+
+Les notes de version sont dans `pc/NOUVEAUTES.md` du dépôt : SatMe-PC les met dans sa fenêtre **Quoi de neuf** à la compilation, et la publication GitHub reprend la section de sa version.
+
+1. Au fil des changements, écrire sous **`## Prochaine version`**, en deux parties **`### fr`** et **`### en`** : des listes courtes, ce que l'utilisateur voit et où cliquer (Markdown simple).
+2. Avant de poser l'étiquette, renommer `## Prochaine version` en **`## AAAA.MM.NN`** (le numéro de la version, par exemple `## 2026.10.28`), remettre une section `## Prochaine version` vide au-dessus, et faire le commit.
+3. Pousser l'étiquette annotée **`satme-pc-AAAA.MM.NN`** :
+   ```
+   git tag -a satme-pc-2026.10.28 -m "SatMe-PC 2026.10.28"
+   git push origin satme-pc-2026.10.28
+   ```
+   Le workflow `satme-pc-release.yml` fabrique `satme-pc.tar`, `satme-pc-windows.msi` et `SHA256SUMS`, et met la section `## AAAA.MM.NN` de `pc/NOUVEAUTES.md` (ses parties fr et en) dans le texte de la publication GitHub, après les téléchargements — le texte que montre la fenêtre *Nouvelle version* de SatMe-PC. Sans cette section, un avertissement dans le workflow et pas de notes. La fenêtre *Quoi de neuf* saute la section `## Prochaine version` tant qu'elle est vide.
