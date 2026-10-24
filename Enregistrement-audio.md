@@ -56,7 +56,7 @@ Toujours partir bas et monter. Les décodeurs se moquent du volume tant qu'il ne
 
 ## Mode automatique : ne manquer aucun passage (à partir de la 20.83)
 
-**Réglages › Enregistrement / SSTV & NOAA › Mode automatique** (désactivé par défaut), comme sur [SatMe-PC](SatMe-PC-fr#mode-automatique--ne-manquer-aucun-passage) :
+**Réglages › Enregistrement / SSTV & NOAA › Mode automatique** (désactivé par défaut), comme sur [SatMe-PC](SatMe-PC-Passages-et-Agenda#lagenda-et-le-mode-automatique) :
 
 - Les satellites choisis (« Ajouter un satellite », ou « ★ favoris » pour tous les favoris), une élévation maximale minimale, et la liste de leurs passages des 24 h, chacun à **garder** ou non.
 - 5 min avant l'AOS, le satellite du passage est choisi tout seul : le poste en CAT et le rotor le suivent.

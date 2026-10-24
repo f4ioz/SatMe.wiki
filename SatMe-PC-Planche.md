@@ -1,0 +1,109 @@
+🇬🇧 [English version](SatMe-PC-SSTV-sheet)
+
+# SatMe-PC — la planche SSTV
+
+← [Guide SatMe-PC](SatMe-PC-fr) · *Octobre 2026*
+
+Les images SSTV d'un événement (une série ARISS, un satellite qui envoie ses images quelques jours) mises sur un modèle — la grille de SatMe, un modèle « autour du titre », ou l'image vide d'une série ARISS —, avec un fond, des écussons, l'indicatif et le locator ; téléchargée en pleine taille, envoyée en SSTV, ou mise dans le **rapport de l'événement** (page web ou PDF). C'est la même planche que sur le téléphone.
+
+**Où** : espace **Carnet** (touche **5**) › **Planche** (une page à part, `http://localhost:8090/planche` ; aussi **Planche SSTV ›** dans SSTV › Images). Les images viennent de la [galerie SSTV](SatMe-PC-SSTV-fr#les-images) de ce PC.
+
+<p align="center"><img src="images/pc-planche-evenement.webp" width="100%" alt="La planche de SatMe-PC remplie par diapo : la série ARISS 34, les diapos 1 à 12 à leur place, les cases 5 et 6 vides (pas reçues) ; à droite l'onglet Images, l'événement choisi d'après les images, Remplir par diapo, et le panneau de la case 7 : sa version (Auto, Reçue, Fusion) et la copie reçue"></p>
+
+## La page
+
+- **En haut** : **Modèle** (la liste des planches : « nom · événement (nombre d'images) »), **Renommer**, **+ Grille**, **+ Autour du titre**, **Importer un modèle…**, **Exporter le modèle…**, **Rapport**, **Télécharger la planche (PNG)**.
+- **À gauche** : la planche elle-même ; dessous, ce qui manque (« 10/12 images · manquent : 5, 6 », ou « Série complète »).
+- **À droite** : quatre onglets, **Images**, **Disposition**, **Textes**, **Décor**.
+
+Tout est enregistré tout seul (une demi-seconde après chaque changement) dans le dossier `planches/` de SatMe-PC. La page s'ouvre sur la dernière planche modifiée.
+
+**Les gestes sur la planche** : un clic choisit une case (l'onglet Images s'ouvre), un texte ou un écusson (l'onglet Décor s'ouvre) ; **glisser** déplace ; la **poignée** carrée en bas à droite de l'élément choisi le redimensionne ; la **molette** sur un écusson change sa taille ; les **flèches** du clavier déplacent par petits pas (**Maj** : grands pas). Un clic dans le vide désélectionne. On peut aussi **glisser une vignette** de la galerie sur une case.
+
+## Commencer une planche
+
+- **+ Grille** : une nouvelle planche « Modèle N » de 12 cases 4:3 dans les deux tiers droits, le titre, les dates, l'indicatif et « nom @ locator » à gauche, sur un ciel étoilé.
+- **+ Autour du titre** : 12 cases autour du centre, laissé au titre.
+- **Importer un modèle…** : l'**image vide d'une série ARISS** (JPEG, PNG, 25 Mo au plus) — ses cases « NO IMAGE » sont trouvées toutes seules (« Modèle importé : 12 case(s) trouvée(s). ») — ou un **modèle SatMe** (`.satme-planche`, voir plus bas). Un `.satme-planche` peut aussi être **déposé** n'importe où sur la page.
+- **Renommer** : le nom de la planche (60 caractères au plus).
+
+Il n'y a pas de bouton pour supprimer une planche : retirer à la main son fichier `planches/<id>.planche`.
+
+## L'événement de la planche
+
+En tête de l'onglet **Images**, l'encadré **Événement** : une campagne de l'auto-pilote (*Agenda › SSTV*), une activité SSTV annoncée (*Agenda › Activités à venir*), ou à défaut une **série vue dans la galerie** (les images d'un satellite à moins de deux jours d'écart). Choisi tout seul — *D'après les images* : celui qui tient le plus d'images de la planche, le pilote auto d'abord — ou à la main dans la liste ; *Aucun événement* possible. Ses dates et son satellite sont rappelés dessous. Il est gardé dans le fichier de la planche, même si la campagne est supprimée ensuite.
+
+## Remplir la planche
+
+Onglet **Images** :
+
+- La liste des images montrées : **Images de l'événement** (d'origine), **Tous les satellites**, ou un satellite.
+- **Une par diapo (copies groupées)** (cochée) : la galerie ne montre qu'une tuile par diapo, la mieux notée, avec son badge (« 2/12 », « 2/12✎ », « ≈2/12 ») et sa note ; « ▸ +3 copie(s) » déplie les autres.
+- **Remplir par diapo (1/12, 2/12…)** : la diapo *n* dans la case *n*, sa copie la mieux notée. **Strictement par place** : une diapo manquante laisse sa case vide (pas de diapo 5 : case 5 vide), rien ne remonte ; les groupes sans numéro ne sont pas placés (« 1 groupe(s) sans numéro mis après ») ; un numéro estimé ne prend qu'une diapo qu'aucun numéro lu ou donné à la main n'a ; un modèle de *k* cases prend les diapos 1 à *k*. Les versions et copies choisies à la main sont gardées, sauf avec **Tout réinitialiser** coché. Le message dit ce qui manque (« Rempli par diapo ; manquent : 5, 6. »).
+- **Remplir par ordre de réception** : les images montrées dans l'ordre où elles sont arrivées, une copie par diapo.
+- **À la main** : choisir une case, puis cliquer une image (la sélection passe à la case suivante) ; ou glisser la vignette sur la case. **◀ Avant** / **Après ▶** échangent la case choisie avec sa voisine, **Vider la case**, **Tout vider**.
+- **Images sur la planche** : **Modèle (12)**, ou 1, 2, 3, 4, 6, 8, 9… images : la planche est **ajustée** pour que ces images soient les plus grandes possible (sur une image ARISS importée, les cases en trop sont cachées). Sur une planche ajustée, un clic sur une image l'ajoute ou la retire.
+- **Relancer l'analyse** : mesure à nouveau les images, relit les numéros, refait les groupes (avec *Oublier aussi les numéros et groupes donnés à la main*, après confirmation).
+
+Chaque case porte dans l'éditeur le numéro de la diapo qu'elle a reçue (« 7/12 », « ≈5/12 »), qui suit l'image si on la déplace.
+
+### La version de chaque case
+
+Un clic sur une case pleine ouvre, sous les boutons de remplissage, le panneau **Case n : version montrée** :
+
+<p align="center"><img src="images/pc-planche-case.webp" width="45%" alt="Le panneau de la case 7 : Auto (la mieux notée), Reçue note 88, Fusion ×3 note 96 ; « Meilleures versions traitées est éteinte : Auto montre la reçue » ; dessous, les quatre copies reçues de la diapo 7 avec leur note"></p>
+
+- **Auto (la mieux notée)**, **Reçue**, **Corrigée**, **Fusion ×N** — celles qui existent, avec leur vignette et leur note. Une version corrigée se fait dans la [visionneuse SSTV](SatMe-PC-SSTV-fr#image-corrigée--re-décodée-nettoyée-fusionnée) ; une fusion peut se faire ici : **＋ Créer la fusion** (la diapo a au moins deux copies), puis elle est choisie.
+- **Copie reçue dans la case** : les copies de cette diapo (heure, note, ✨ si une version corrigée existe) ; un clic en met une autre.
+- Une case réglée à la main porte une petite marque dans l'éditeur seulement (« Reçue », « Fusion », « ✋ ») ; une version choisie puis supprimée montre Auto, avec « ⚠ ».
+- *Auto* suit l'option **Meilleures versions traitées** (onglet Disposition) : décochée (d'origine), Auto montre la reçue.
+
+Le choix de chaque case est gardé avec sa diapo par *Remplir par diapo* ; *Tout réinitialiser* remet tout en Auto.
+
+## Disposition, textes, décor
+
+**Disposition** :
+
+- **Nom du modèle**.
+- **Une ligne sous chaque image (mode, heure, indicatif)** : « PD 120 | 2025/05/31 20:00 UTC | F4IOZ ».
+- **Numéro sur chaque case** : « n/12 » ou le numéro de la diapo, en haut à gauche de chaque image.
+- **Meilleures versions traitées (reçue, corrigée ou fusion : la mieux notée)** (décochée : la planche reste propre, telle que reçue) et **Marquer « corrigée » / « fusion » sur la planche** (dans la légende, sinon une pastille dans un coin).
+- **+ Case**, **Retirer la case choisie**, et la **position et taille** (en % de la planche) de l'élément choisi.
+
+**Textes** : **Indicatif**, **Nom**, **Locator**, **Dates** (vides : les valeurs par défaut — Réglages, locator des images, dates des images — sont montrées en gris), **Titre** ; **+ Texte libre** ; pour le texte choisi : son champ, sa **couleur** (six pastilles), son **fond** (aucun, voile blanc, voile noir), sa position, **Retirer le texte choisi**. Le logo SatMe se place tout seul à côté de l'indicatif. *Indicatif, Nom, Locator et Dates tapés ici servent à l'aperçu et au PNG téléchargé, mais ne sont pas gardés dans la planche.*
+
+**Décor** :
+
+- **Fond de la planche** : Ciel étoilé (d'origine), Crépuscule, Abysse, Ardoise, quatre images NASA (Aurore australe, Lueur de la Terre, Lever de soleil orbital, Nébuleuse de la Lagune) ou **Ton image** (**Choisir une image…** : elle remplit la planche sans être déformée, ce qui dépasse est coupé). Un modèle fait d'une image ARISS importée garde son propre fond.
+- **Écussons** (trois au plus) : **+ Écusson…** (PNG, JPEG), puis glisser, la molette ou le coin pour la taille ; **Enlever le contour** rend transparent le fond uni autour (un écusson rond est découpé en cercle) ; **Retirer l'écusson choisi**.
+
+<p align="center"><img src="images/pc-planche-decor.webp" width="100%" alt="La planche, onglet Décor : six images de l'ISS ajustées en grand sur un modèle de douze cases, le fond NASA « Lueur de la Terre », l'écusson de l'Expédition 75, contour enlevé"></p>
+
+## Télécharger, envoyer en SSTV
+
+- **Télécharger la planche (PNG)** : en pleine résolution (la largeur de l'image ARISS importée, sinon 2400 px), nommée `SatMe_Planche_<satellite>_<date>.png`.
+- **L'émettre en SSTV** : SSTV › Émission › *Image* : *Planche SSTV* (voir [Émettre une image](SatMe-PC-SSTV-fr#émettre-une-image)).
+
+## Partager un modèle (.satme-planche)
+
+**Exporter le modèle…** : un fichier `SatMe_Modele_<nom>.satme-planche` à donner à un autre opérateur — la disposition, les cases, les textes et leurs styles, le nombre d'images, le fond, les écussons (détourés quand *Enlever le contour* est coché) et la version choisie de chaque case. **Sans les images SSTV** : l'indicatif et le « nom @ locator » restent des champs que remplit la station qui l'importe — sauf **Garder mon indicatif écrit en dur** coché. **Télécharger le fichier**.
+
+**Importer un modèle…** (ou le fichier déposé sur la page) en fait toujours un **nouveau** modèle, jamais par-dessus un autre (« Modèle « … » importé : remplissez-le avec vos images. »). Un fichier fait par une version plus récente de SatMe est refusé avec un message.
+
+## Le rapport de l'événement
+
+**Rapport** (en haut) ouvre la fenêtre **Rapport de l'événement** : l'événement de la planche, **Ajouter la chaîne de réception** (avec le **Plan de la station** à choisir parmi ceux de [Station › Montage](SatMe-PC-Montage-fr)), le **Format** — **Page web** ou **Rapport PDF** — puis **Ouvrir** (un nouvel onglet) ou **Télécharger**.
+
+<p align="center"><img src="images/pc-planche-rapport.webp" width="70%" alt="La fenêtre Rapport de l'événement : ARISS SSTV Series 34 · Pilote auto, Ajouter la chaîne de réception, Format Page web ou Rapport PDF, Ouvrir, Télécharger, Annuler"></p>
+
+Le rapport, sans rien chercher sur Internet :
+
+- l'**en-tête** : l'événement (série, dates, satellite), l'indicatif, le locator, et quatre chiffres : diapos reçues, images reçues, passages reçus, meilleure note ;
+- **la planche** ;
+- **les diapos** 1 à *n* : reçue ou non, la meilleure note, le nombre de copies ; pour une diapo manquante, les passages passés qui devaient l'envoyer ;
+- **la frise des passages** et le **tableau des passages** : heure UTC, élévation max, azimuts AOS → LOS, diapos prévues et reçues, bilan (*reçu*, *reçu sous l'élévation minimale*, *prévu, rien reçu*, *trop bas*, *à venir*) et ce qu'en dit le pilote auto ;
+- **le ciel de chaque passage** : la trace, chaque image en orange à l'endroit où elle est arrivée, le profil d'élévation et les créneaux des diapos ;
+- **l'horaire des diapos** (période ajustée, repères, relances) ;
+- avec *Ajouter la chaîne de réception* : les pièces du plan choisi (antennes → poste → interface → SatMe) et, pour une campagne, ce que le pilote mettait en place à chaque passage ; <!-- TODO montage-rapport : vérifier après la fusion de la branche --> **le dessin du montage dans le rapport** (le plan de la station dessiné) et le logo SatMe en tête.
+
+La géométrie des passages passés est **recalculée** avec les éléments orbitaux chargés (SatMe ne garde pas ceux de l'époque) : le rapport le dit, avec leur date. La **page web** est un seul fichier HTML (images dedans, graphiques en SVG), à imprimer en PDF par le navigateur si l'on veut ; le **Rapport PDF** est fait par SatMe-PC lui-même (A4, le nom de l'événement et « page n/N » en tête de chaque page ; une carte trop longue continue sur la page suivante, « (suite) »), `SatMe_Rapport_<événement>_<jour>.pdf`. Le rapport ne contient aucune adresse de la station ; rien n'est envoyé.

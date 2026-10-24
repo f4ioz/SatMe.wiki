@@ -48,9 +48,9 @@ L'oscillateur d'un downconverter dérive, surtout à froid. Avec la clé SDR, Sa
 
 ## Un LNB qui dérive
 
-Un LNB sans référence extérieure bouge avec la température, parfois de quelques hertz par seconde, parfois par sauts de ±25 Hz en une seconde ; les tons de FT8 sont à 6,25 Hz les uns des autres. Le calage sur la balise suit maintenant une dérive réelle de plus près, et le décodeur FT8 cherche et ôte la dérive commune d'un créneau. SatMe-PC ajoute un **verrouillage sur la balise** qui ôte les sautillements de tout le transpondeur (voir [SatMe-PC › Un LNB qui dérive](SatMe-PC-fr#un-lnb-qui-dérive)).
+Un LNB sans référence extérieure bouge avec la température, parfois de quelques hertz par seconde, parfois par sauts de ±25 Hz en une seconde ; les tons de FT8 sont à 6,25 Hz les uns des autres. Le calage sur la balise suit maintenant une dérive réelle de plus près, et le décodeur FT8 cherche et ôte la dérive commune d'un créneau. SatMe-PC ajoute un **verrouillage sur la balise** qui ôte les sautillements de tout le transpondeur (voir [SatMe-PC › Un LNB qui dérive](SatMe-PC-QO-100-fr#un-lnb-qui-dérive)).
 
-Cela atténue, sans régler : **la vraie réponse est un LNB tenu par une référence** — par exemple un LNB Twin dont la PLL prend le 25 MHz d'un GPSDO (voir [LNB et référence GPSDO](SatMe-PC-fr#lnb-et-référence-gpsdo)). Le calage reste alors utile pour l'écart fixe.
+Cela atténue, sans régler : **la vraie réponse est un LNB tenu par une référence** — par exemple un LNB Twin dont la PLL prend le 25 MHz d'un GPSDO (voir [LNB et référence GPSDO](SatMe-PC-QO-100-fr#un-lnb-qui-dérive)). Le calage reste alors utile pour l'écart fixe.
 
 ## La DATV par un SatMe-Node
 
@@ -60,7 +60,7 @@ Cela atténue, sans régler : **la vraie réponse est un LNB tenu par une réfé
 - Le téléphone reprend du node l'oscillateur calé, l'entrée et l'**alimentation LNB** en cours : changer de station ne coupe plus le LNB que le node alimente (de même depuis SatMe-PC, qui retrouve seul un node en réception).
 - L'image en **plein écran**, en paysage, d'un toucher.
 
-Le même node vu de SatMe-PC (santé, rôles des cartes, redémarrer ou éteindre le Pi) : [SatMe-PC › SatMe-Node](SatMe-PC-fr#satme-node--le-récepteur-à-côté-de-lantenne).
+Le même node vu de SatMe-PC (santé, rôles des cartes, redémarrer ou éteindre le Pi) : [SatMe-PC › SatMe-Node](SatMe-PC-DATV-fr#satme-node--le-récepteur-à-côté-de-lantenne).
 
 ## Astuces
 
