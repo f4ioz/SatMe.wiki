@@ -76,15 +76,16 @@ Three views on the right: **Station en direct** (station live), **Contacts**, **
 - **▶ Lecture** / **⏸ Pause** (play / pause), **−10 s**, **+10 s**, **Vitesse** (speed) ×1 / ×2 / ×4, *Lecture accélérée* (fast playback: quick and silent where nothing is logged or heard). Without a recording, the replay goes ten times faster.
 - **The timeline** under the replay: click = go to that moment, **drag** = choose a section, wheel = zoom, double-click = the whole pass; **Space** play / pause, **← →** ±5 s (**Shift**: ±30 s).
 - **Rapport du passage** (pass report; a link in the pass's header): see below.
+- **Supprimer** (delete; in pink, in the pass's header): after confirmation (« Supprimer du journal le passage ISS · … ? Ses enregistrements, ses images SSTV et ses contacts du carnet restent. », delete the pass from the journal? Its recordings, SSTV pictures and log contacts stay), **only the journal entry** is removed; the recordings, the SSTV pictures and the log contacts stay where they are.
 
 Four tabs on the right:
 
 - **Moments**: each contact, APRS frame, SSTV picture, at its time (a click goes there); **Choisir ce morceau** (choose this section) takes the whole moment; then the **Enregistrements** (recordings, ⤓) and the pass's **Journal Doppler / CAT (CSV)**.
-- **Rejeu** (replay): fast playback and its speed (×5 to ×50), start N s before a contact, carry on N s after, slow down on the activity heard; **Afficher** (show): the SSTV picture coming in, the station's record, the S-meter, the RX frequency, my callsign and my locator on the map. Kept in this browser.
+- **Rejeu** (replay): fast playback and its speed (×5 to ×50), start N s before a contact, carry on N s after, slow down on the activity heard; **Afficher** (show): the SSTV picture coming in, the station's record, the S-meter, the RX frequency, my callsign and my locator on the map. **What you change here is kept in this browser**; the rest follows the station's journal settings (which do not change): an option never touched takes the station's value, even if that changes later.
 - **Fabriquer** (make; see below).
-- **Ajouter** (add): **a contact, at its time** (callsign predicted and QRZ, square, mode — *auto (selon le passage)* (according to the pass) —, RS, comment, the time of the paused replay; **Ajouter** or Enter: it goes to the log); **a sound** (WAV or MP3, its start; 400 MB at most); **pictures** (PNG or JPEG, received at…, their mode).
+- **Ajouter** (add): **a contact, at its time** (callsign predicted and QRZ, square, mode — *auto (selon le passage)* (according to the pass) —, RS, comment, the time of the paused replay; **Ajouter** or Enter: it goes to the log; if it is refused, the real reason is given — « Pas ajouté (il faut un indicatif). » (not added: a callsign is needed), « (satellite absent du catalogue actuel…) » (satellite not in the current catalogue), « (le carnet n'a pas pris ce contact) » (the log did not take this contact)); **a sound** (WAV or MP3, its start; 400 MB at most); **pictures** (PNG or JPEG, received at…, their mode).
 
-**+ Passage** (at the top): a pass made from nothing — the **Satellite**, the **Passage** (those of the last 7 days, or *autres heures…*, other times: start and end by hand), **Créer le passage** (create the pass); then its recording, its pictures and its contacts in *Ajouter*. Passes can only be deleted on the phone.
+**+ Passage** (at the top): a pass made from nothing — the **Satellite**, the **Passage** (those of the last 7 days, or *autres heures…*, other times: start and end by hand), **Créer le passage** (create the pass); then its recording, its pictures and its contacts in *Ajouter*. A pass is deleted from the journal with **Supprimer** in its header (see above).
 
 ### Fabriquer: sound, picture, video, GIF, pass file
 
@@ -95,8 +96,8 @@ Four tabs on the right:
 
 1. **Le morceau choisi** (the chosen section: dragged on the timeline, or *Choisir ce morceau*; with a **title**: « QSO EA4XYZ ») or **Le passage entier** (the whole pass).
 2. **Taille de la vidéo** (video size: 480, 720 or 1080 px), **Vue** (view) *Ciel* or *Carte*, **Format** *écran (16:9)* (screen) or *téléphone (3:4)* (phone). **The file's frame is drawn on the replay**: what is inside the frame is what the file shows, the caption at the bottom.
-3. Options: *Ouvrir sur un titre* (open on a title), *Finir sur un bilan (passage entier)* (end on a summary, whole pass), *Avec le son de l'enregistrement* (with the recording's sound), *Accélérée comme le rejeu* (sped up like the replay), *Fichier du passage avec ses contacts* (pass file with its contacts).
-4. **Son (WAV)**, **Image de ce moment** (picture of this moment), **Vidéo**, **GIF animé** or **Fichier du passage (.zip)**; then **⤓ Télécharger** (download; files `SatMe_<SAT>_<date>Z_<titre>.mp4`… in `exports/`). The video needs **ffmpeg**.
+3. Options: *Ouvrir sur un titre* (open on a title), *Finir sur un bilan (passage entier)* (end on a summary, whole pass), *Avec le son de l'enregistrement* (with the recording's sound), *Accélérée comme le rejeu* (sped up like the replay), *Fichier du passage avec ses contacts* (pass file with its contacts; ticked or not from the station's journal setting; **unticked, the pass file goes without the contacts**).
+4. **Son (WAV)**, **Image de ce moment** (picture of this moment), **Vidéo**, **GIF animé** or **Fichier du passage (.zip)**; then **⤓ Télécharger** (download; files `SatMe_<SAT>_<date>Z_<titre>.mp4`… in `exports/`; the **Image de ce moment** carries the time of the moment shown and, without a title, ends in `…_moment.png`). The video needs **ffmpeg**.
 
 **The video's SSTV picture, with the mouse**: when *l'image SSTV qui arrive* (the SSTV picture coming in) is ticked, a dashed orange frame (« Image SSTV de la vidéo ») appears when hovering over the replay: **drag** it to move it, pull its **corner** (or use the **wheel**) for its size (4:3, from 15 to 90 % of the width). It is kept by the station and used as it is by the picture, the GIF and the video, in 16:9 as in 3:4. **Auto** puts it back in its original place: at the top, in the corner opposite the satellite.
 

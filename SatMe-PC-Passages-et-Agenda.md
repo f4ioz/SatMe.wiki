@@ -42,7 +42,7 @@ Avant l'AOS, SatMe prévoit tout le passage : de quel côté de la butée, droit
 
 ### L'horizon
 
-*Réglages › Ma station › Horizon* : la hauteur des obstacles (toits, arbres, relief) par secteur d'azimut — **Secteurs** 8 × 45° ou 12 × 30°, un nombre par secteur, dessinés vue de dessus —, puis **Enregistrer** (**Tout à 0** vide les champs). Les passages commencent et finissent alors quand le satellite dépasse les obstacles (l'heure sans obstacle reste en infobulle ✱) ; ceux cachés de bout en bout sont écartés. Même réglage sur le téléphone.
+*Réglages › Ma station › Horizon* : la hauteur des obstacles (toits, arbres, relief) par secteur d'azimut — **Secteurs** 8 × 45° ou 12 × 30°, un nombre par secteur, dessinés vue de dessus —, puis **Enregistrer** (**Tout à 0** vide les champs). Changer le nombre de **Secteurs** ne remet rien à zéro : les obstacles déjà tapés sont **redécoupés** (« redécoupé en 12 secteurs : chacun prend l'obstacle le plus haut de ceux qu'il recouvre ; à vérifier puis enregistrer ») — vérifier les nombres, puis **Enregistrer**. Les passages commencent et finissent alors quand le satellite dépasse les obstacles (l'heure sans obstacle reste en infobulle ✱) ; ceux cachés de bout en bout sont écartés. Même réglage sur le téléphone.
 
 ## Enregistrer le son
 
@@ -92,7 +92,7 @@ Un événement SSTV — une série ARISS, un satellite qui envoie ses images que
 
 **Importer une affiche** : **🖼 Choisir une image…** (JPEG, PNG, 10 Mo au plus) ou son adresse `https://…` puis **Lire** : l'affiche est lue sur ce PC par **tesseract** (`sudo apt install tesseract-ocr`) ; fréquence, mode, dates, satellite, rythme et lien remplissent le formulaire, **à vérifier** avant d'enregistrer (*Texte lu sur l'affiche* montre ce qui a été lu).
 
-**L'auto-pilote** (case **Actif**, ou la puce du bandeau qui demande confirmation) : quelques minutes avant l'AOS de chaque passage assez haut, il prépare la chaîne ; il enregistre de l'AOS à après le LOS, rattache les images reçues à la campagne, puis **remet la réception comme avant**. Pendant le passage, un **bandeau** sous l'en-tête (« 🤖 Auto-pilote : … en cours, LOS … ») avec **Voir** et **■ STOP** (après confirmation).
+**L'auto-pilote** (case **Actif**, ou la puce du bandeau ; les deux, comme la palette, demandent confirmation avant de l'allumer : « Activer l'auto-pilote SSTV ? … Réception seulement. ») : quelques minutes avant l'AOS de chaque passage assez haut, il prépare la chaîne ; il enregistre de l'AOS à après le LOS, rattache les images reçues à la campagne, puis **remet la réception comme avant**. Pendant le passage, un **bandeau** sous l'en-tête (« 🤖 Auto-pilote : … en cours, LOS … ») avec **Voir** et **■ STOP** (après confirmation).
 
 - **Réception seulement** : il n'émet jamais et ne touche à aucun réglage d'émission. Une émission en cours, la DATV qui tient le récepteur, ou une autre campagne au même moment : le passage est écarté et la raison notée.
 - **Campagnes** : chaque ligne avec *active*, **✎** (modifier : le formulaire se remplit) et **✕** (retirer ; son historique reste). **Prochains passages 🤖** et **Historique** (ce qui a été fait à chaque passage, l'enregistrement, les images, ou la raison d'un passage écarté).
@@ -100,7 +100,7 @@ Un événement SSTV — une série ARISS, un satellite qui envoie ses images que
 
 ## Activités à venir : les sources en ligne
 
-**Où** : Ciel › **Agenda** › sous-onglet **Activités à venir** (un compteur ambre sur le sous-onglet quand de nouvelles alertes sont arrivées).
+**Où** : Ciel › **Agenda** › sous-onglet **Activités à venir** (un compteur ambre sur le sous-onglet quand de nouvelles alertes sont arrivées ; il s'efface à l'ouverture du sous-onglet).
 
 <p align="center"><img src="images/pc-agenda-activites.webp" width="100%" alt="Agenda › Activités à venir : les sources lues (ARISS, AMSAT-UK, AMSAT-F, SatNOGS, écoutes AMSAT), les réglages Prévenir, les dernières alertes ; METEOR-M2-3 et M2-4 vus récemment sur 137,900 MHz ; la série ARISS SSTV 34 de l'ISS sur 437,550 MHz en Robot 36, confirmée par 65 écoutes, en cours, avec les passages de la station et le bouton Préparer la campagne SSTV"></p>
 

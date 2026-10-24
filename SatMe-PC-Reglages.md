@@ -220,7 +220,7 @@ Pour la page ouverte de loin (un VPN, une autre maison) : le bouton **Distant** 
 
 ## Sauvegarde
 
-*Réglages › Sauvegarde*, carte **Sauvegarde générale** : **⤓ Télécharger la sauvegarde** — toute la station dans un fichier (réglages du poste, du rotor, QRZ, carnet en ligne…, carnet, journal des passages, APRS et ses trophées, planches SSTV), *avec les enregistrements, images SSTV, METEOR et radiosondes* (plus lourd). **Elle contient vos mots de passe et clés : gardez-la pour vous.** **Restaurer** : choisir une sauvegarde ; elle est reprise au **prochain démarrage** de SatMe-PC (rien n'est perdu : les réglages remplacés sont gardés à part dans `avant-restauration-…`, le carnet est fusionné, les fichiers déjà là restent ; **Annuler** tant que ce n'est pas fait).
+*Réglages › Sauvegarde*, carte **Sauvegarde générale** : **⤓ Télécharger la sauvegarde** — toute la station dans un fichier (réglages du poste, du rotor, QRZ, carnet en ligne…, carnet, journal des passages, APRS et ses trophées, planches SSTV), *avec les enregistrements, images SSTV, METEOR et radiosondes* (plus lourd) ; la taille est annoncée à côté (« environ 12,3 Mo » : les tailles de SatMe-PC s'écrivent avec la virgule, ici comme dans les listes d'enregistrements). **Elle contient vos mots de passe et clés : gardez-la pour vous.** **Restaurer** : choisir une sauvegarde ; elle est reprise au **prochain démarrage** de SatMe-PC (rien n'est perdu : les réglages remplacés sont gardés à part dans `avant-restauration-…`, le carnet est fusionné, les fichiers déjà là restent ; **Annuler** tant que ce n'est pas fait).
 
 ## Sécurité du matériel
 

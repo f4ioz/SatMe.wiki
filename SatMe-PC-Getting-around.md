@@ -120,16 +120,16 @@ In it you will find:
 
 | Key | Effect |
 |---|---|
-| **Esc** | stop every transmission (DATV, SSTV, PTT, I/Q calibration, test card); only stops, never starts anything. Also the header's **TX** light, with one click |
+| **Esc** | stop every transmission (DATV, SSTV, I/Q calibration, test card) and release the IC-9700's PTT; only stops, never starts anything. Also the header's **TX** light, with one click |
 | **Ctrl+K** | the command palette |
 | **1** … **6** | the workspaces: 1 Ciel · 2 QO-100 · 3 DATV · 4 Modes · 5 Carnet · 6 Station |
 | **?** · **F1** · **[** | this help · the manual · unfold or fold the rail |
 | **S** | the decoders' sound |
-| **E** | record the sound, or stop the recording |
+| **E** | record the sound, or stop the recording (except on the Montage tab, where **E** only toggles « Modifier ») |
 | **P** | prepare the followed satellite's pass |
 | **N** | log a contact (the log, cursor on the callsign) |
 | ← → ↑ ↓ | QO-100: tune by 100 Hz / 1 kHz; SDR (spectrum selected): one step / ten steps |
-| **+** **−** **0** · **E** · **V** | Montage: zoom in, zoom out, the whole drawing · edit · full or simplified view |
+| **+** **−** **0** · **E** · **V** | Montage: zoom in, zoom out, the whole drawing · edit (only: **E** does not record there) · full or simplified view |
 | **Space** | Journal: play / pause; *Émission IC-9700* panel selected: PTT held |
 
 ## The page from another machine

@@ -122,7 +122,7 @@ On a big screen, with the mouse: the same sheets, made from the PC. Turn on the 
 
 *Captured on SatMe-PC (French page); the phone's control desk page has the same tabs.*
 
-What the page shows is drawn by the phone, with the very drawing of its own screen: the sheet downloaded is the one seen. Everything is saved on the phone as you go, ready on the phone too. Nothing can be deleted from the PC: a template is deleted on the phone only.
+What the page shows is drawn by the phone, with the very drawing of its own screen: the sheet downloaded is the one seen. Everything is saved on the phone as you go, ready on the phone too. *(upcoming, after 20.83)* **Delete** (at the top) deletes a sheet from the PC too, after confirmation; its SSTV pictures stay in the gallery (on the phone, deleting a sheet asks for confirmation too). The callsign, locator and dates typed in **Texts** are kept with the sheet.
 
 ## With the SDR dongle
 

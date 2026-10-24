@@ -220,7 +220,7 @@ For the page opened from afar (a VPN, another house): the **Distant** (remote) b
 
 ## Backup
 
-*Réglages › Sauvegarde*, **Sauvegarde générale** card (general backup): **⤓ Télécharger la sauvegarde** (download the backup) — the whole station in one file (rig, rotator, QRZ, online log… settings, the log, pass journal, APRS and its trophies, SSTV sheets), *avec les enregistrements, images SSTV, METEOR et radiosondes* (with the recordings, SSTV, METEOR and radiosonde pictures; heavier). **It holds your passwords and keys: keep it to yourself.** **Restaurer** (restore): choose a backup; it is taken up at SatMe-PC's **next start** (nothing is lost: the settings replaced are kept apart in `avant-restauration-…`, the log is merged, files already there stay; **Annuler** (cancel) as long as it is not done).
+*Réglages › Sauvegarde*, **Sauvegarde générale** card (general backup): **⤓ Télécharger la sauvegarde** (download the backup) — the whole station in one file (rig, rotator, QRZ, online log… settings, the log, pass journal, APRS and its trophies, SSTV sheets), *avec les enregistrements, images SSTV, METEOR et radiosondes* (with the recordings, SSTV, METEOR and radiosonde pictures; heavier); the size is shown beside it (« environ 12,3 Mo », about 12.3 MB: SatMe-PC's French page writes sizes with a decimal comma, here as in the recording lists). **It holds your passwords and keys: keep it to yourself.** **Restaurer** (restore): choose a backup; it is taken up at SatMe-PC's **next start** (nothing is lost: the settings replaced are kept apart in `avant-restauration-…`, the log is merged, files already there stay; **Annuler** (cancel) as long as it is not done).
 
 ## Hardware safety
 

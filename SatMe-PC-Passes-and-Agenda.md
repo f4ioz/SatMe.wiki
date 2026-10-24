@@ -42,7 +42,7 @@ Before AOS, SatMe plans the whole pass: which side of the end stop, upright or *
 
 ### The horizon
 
-*Réglages › Ma station › Horizon*: the height of the obstacles (roofs, trees, terrain) per azimuth sector — **Secteurs** (sectors) 8 × 45° or 12 × 30°, one number per sector, drawn as seen from above —, then **Enregistrer** (**Tout à 0**, all at 0, clears the fields). Passes then start and end when the satellite clears the obstacles (the time without obstacles stays in a ✱ tooltip); those hidden from end to end are left out. Same setting on the phone.
+*Réglages › Ma station › Horizon*: the height of the obstacles (roofs, trees, terrain) per azimuth sector — **Secteurs** (sectors) 8 × 45° or 12 × 30°, one number per sector, drawn as seen from above —, then **Enregistrer** (**Tout à 0**, all at 0, clears the fields). Changing the number of **Secteurs** resets nothing: the obstacles already typed are **split again** (« redécoupé en 12 secteurs : chacun prend l'obstacle le plus haut de ceux qu'il recouvre ; à vérifier puis enregistrer », each new sector takes the highest obstacle of those it overlaps) — check the numbers, then **Enregistrer**. Passes then start and end when the satellite clears the obstacles (the time without obstacles stays in a ✱ tooltip); those hidden from end to end are left out. Same setting on the phone.
 
 ## Recording the sound
 
@@ -92,7 +92,7 @@ An SSTV event — an ARISS series, a satellite sending its pictures for a few da
 
 **Importing a flyer**: **🖼 Choisir une image…** (choose a picture: JPEG, PNG, 10 MB at most) or its `https://…` address then **Lire** (read): the flyer is read on this PC by **tesseract** (`sudo apt install tesseract-ocr`); frequency, mode, dates, satellite, rhythm and link fill the form, **to be checked** before saving (*Texte lu sur l'affiche*, text read on the flyer, shows what was read).
 
-**The auto-pilot** (**Actif** box, or the header chip, which asks for confirmation): a few minutes before the AOS of each pass high enough, it prepares the chain; it records from AOS to after LOS, attaches the pictures received to the campaign, then **puts the reception back as it was**. During the pass, a **banner** under the header (« 🤖 Auto-pilote : … en cours, LOS … ») with **Voir** (view) and **■ STOP** (after confirmation).
+**The auto-pilot** (**Actif** box, or the header chip; both, like the palette, ask for confirmation before switching it on: « Activer l'auto-pilote SSTV ? … Réception seulement. », switch on the SSTV auto-pilot? … Receive only): a few minutes before the AOS of each pass high enough, it prepares the chain; it records from AOS to after LOS, attaches the pictures received to the campaign, then **puts the reception back as it was**. During the pass, a **banner** under the header (« 🤖 Auto-pilote : … en cours, LOS … ») with **Voir** (view) and **■ STOP** (after confirmation).
 
 - **Receive only**: it never transmits and touches no transmit setting. A transmission under way, DATV holding the receiver, or another campaign at the same time: the pass is set aside and the reason noted.
 - **Campagnes**: each row with *active*, **✎** (edit: the form fills in) and **✕** (remove; its history stays). **Prochains passages 🤖** (next passes) and **Historique** (history: what was done at each pass, the recording, the pictures, or the reason a pass was set aside).
@@ -100,7 +100,7 @@ An SSTV event — an ARISS series, a satellite sending its pictures for a few da
 
 ## Upcoming activities: the online sources
 
-**Where**: Ciel › **Agenda** › **Activités à venir** sub-tab (an amber counter on the sub-tab when new alerts have come in).
+**Where**: Ciel › **Agenda** › **Activités à venir** sub-tab (an amber counter on the sub-tab when new alerts have come in; it clears when the sub-tab opens).
 
 <p align="center"><img src="images/pc-agenda-activites.webp" width="100%" alt="Agenda › Activités à venir: the sources read (ARISS, AMSAT-UK, AMSAT-F, SatNOGS, AMSAT reports), the Prévenir settings, the latest alerts; METEOR-M2-3 and M2-4 seen recently on 137.900 MHz; the ISS's ARISS SSTV series 34 on 437.550 MHz in Robot 36, confirmed by 65 reports, under way, with the station's passes and the Préparer la campagne SSTV button"></p>
 

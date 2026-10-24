@@ -122,7 +122,7 @@ Sur un grand écran, à la souris : les mêmes planches, faites depuis le PC. Ac
 
 *Captures faites sur SatMe-PC ; la page du poste de commande du téléphone a les mêmes onglets.*
 
-Ce que montre la page est dessiné par le téléphone, avec le dessin même de son écran : la planche téléchargée est celle qu'on a vue. Tout est enregistré sur le téléphone au fur et à mesure, prêt aussi sur le téléphone. Rien ne peut être supprimé depuis le PC : un modèle se supprime sur le téléphone seulement.
+Ce que montre la page est dessiné par le téléphone, avec le dessin même de son écran : la planche téléchargée est celle qu'on a vue. Tout est enregistré sur le téléphone au fur et à mesure, prêt aussi sur le téléphone. *(à venir, après la 20.83)* **Supprimer** (en haut) supprime une planche depuis le PC aussi, après confirmation ; ses images SSTV restent dans la galerie (sur le téléphone, la suppression d'une planche demande aussi confirmation). L'indicatif, le locator et les dates tapés dans **Textes** sont gardés avec la planche.
 
 ## Avec la clé SDR
 

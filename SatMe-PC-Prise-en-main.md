@@ -120,16 +120,16 @@ On y trouve :
 
 | Touche | Effet |
 |---|---|
-| **Échap** | arrêt de toute émission (DATV, SSTV, PTT, calibration I/Q, mire) ; n'arrête que, ne démarre jamais rien. Aussi le voyant **TX** du bandeau, d'un clic |
+| **Échap** | arrêt de toute émission (DATV, SSTV, calibration I/Q, mire) et relâche le PTT de l'IC-9700 ; n'arrête que, ne démarre jamais rien. Aussi le voyant **TX** du bandeau, d'un clic |
 | **Ctrl+K** | la palette de commandes |
 | **1** … **6** | les espaces : 1 Ciel · 2 QO-100 · 3 DATV · 4 Modes · 5 Carnet · 6 Station |
 | **?** · **F1** · **[** | cette aide · le manuel · déplier ou replier le rail |
 | **S** | le son des décodeurs |
-| **E** | enregistrer le son, ou arrêter l'enregistrement |
+| **E** | enregistrer le son, ou arrêter l'enregistrement (sauf sur l'onglet Montage, où **E** ne fait que « Modifier ») |
 | **P** | préparer le passage du satellite suivi |
 | **N** | noter un contact (le carnet, le curseur sur l'indicatif) |
 | ← → ↑ ↓ | QO-100 : accord par 100 Hz / 1 kHz ; SDR (spectre sélectionné) : un pas / dix pas |
-| **+** **−** **0** · **E** · **V** | Montage : agrandir, réduire, tout le dessin · modifier · vue complète ou simplifiée |
+| **+** **−** **0** · **E** · **V** | Montage : agrandir, réduire, tout le dessin · modifier (seulement : **E** n'y enregistre pas) · vue complète ou simplifiée |
 | **Espace** | Journal : lecture / pause ; panneau *Émission IC-9700* sélectionné : PTT tenu |
 
 ## La page depuis une autre machine
