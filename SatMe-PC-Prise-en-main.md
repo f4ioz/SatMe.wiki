@@ -66,7 +66,7 @@ SatMe-PC demande à GitHub, au démarrage puis une fois par jour, la dernière v
 
 **Rien n'est téléchargé ni installé tout seul.** Pour ne plus rien demander à GitHub : décocher *Réglages › Démarrage › Mise à jour › Vérifier les mises à jour* ; **Vérifier maintenant** redemande tout de suite.
 
-<p align="center"><img src="images/pc-demarrage-nouvelle-version.webp" width="100%" alt="Le badge 2026.10.28 dans le bandeau et sa fenêtre Nouvelle version 2026.10.28 disponible : les nouveautés, satme-pc.tar, La page de la version, Masquer"></p>
+<p align="center"><img src="images/pc-demarrage-nouvelle-version.webp" width="100%" alt="Le badge 2026.10.29 dans le bandeau et sa fenêtre Nouvelle version 2026.10.29 disponible : les nouveautés, satme-pc.tar, La page de la version, Masquer"></p>
 
 ## La page en un coup d'œil
 

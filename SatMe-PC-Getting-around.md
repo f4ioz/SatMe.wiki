@@ -66,7 +66,7 @@ SatMe-PC asks GitHub, at start and then once a day, for the latest published ver
 
 **Nothing is downloaded or installed by itself.** To ask GitHub nothing more: untick *Réglages › Démarrage › Mise à jour › Vérifier les mises à jour*; **Vérifier maintenant** (check now) asks again at once.
 
-<p align="center"><img src="images/pc-demarrage-nouvelle-version.webp" width="100%" alt="The 2026.10.28 badge in the header and its window Nouvelle version 2026.10.28 disponible: the notes, satme-pc.tar, La page de la version, Masquer"></p>
+<p align="center"><img src="images/pc-demarrage-nouvelle-version.webp" width="100%" alt="The 2026.10.29 badge in the header and its window Nouvelle version 2026.10.29 disponible: the notes, satme-pc.tar, La page de la version, Masquer"></p>
 
 ## The page at a glance
 

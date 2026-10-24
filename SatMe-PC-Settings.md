@@ -202,7 +202,7 @@ For other programs on the PC (a logger, a dashboard, a script): **Réglages › 
 
 *Réglages › Démarrage*: three cards, **Options de démarrage** (startup options), **Mise à jour** (update) and **Configuration rapide** (quick setup).
 
-<p align="center"><img src="images/pc-demarrage-options.webp" width="100%" alt="Réglages › Démarrage: the Options de démarrage card (Accès depuis le réseau, Port, Dossier des données, with En ce moment, where the value comes from, and Au prochain démarrage), the choice to copy the data or start with an empty folder, the network warning; below, the Mise à jour and Configuration rapide cards"></p>
+<p align="center"><img src="images/pc-demarrage-options.webp" width="100%" alt="Réglages › Démarrage: the Options de démarrage card (Accès depuis le réseau, Port, Dossier des données, with En ce moment, where the value comes from, and Au prochain démarrage); below, the Mise à jour and Configuration rapide cards"></p>
 
 ### Startup options
 

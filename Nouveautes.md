@@ -19,7 +19,7 @@ Chaque version sur [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/Sa
 - **Déploiement** (*Réglages › Sauvegarde*) : les réglages et les options de démarrage dans un fichier, sans les secrets (sauf case cochée), importé sur un autre PC après un aperçu réglage par réglage ; `satme-pc.service` (systemd) ou `SatMe-PC-demarrage.cmd` (Windows) pour lancer SatMe-PC avec la session, à installer soi-même. Voir [Déploiement](SatMe-PC-Reglages#déploiement).
 - **Installation guidée** (`installe-satme.sh`) : la case *Page ouverte aux autres machines du réseau* écrit dans le fichier de démarrage, et `lance-satme.sh` y lit le port ; relancer le script pour refaire les lanceurs. Voir [Installer SatMe-PC](Installer-SatMe-PC#le-plus-simple--linstallation-guidée).
 
-<p align="center"><img src="images/pc-demarrage-configuration-rapide.webp" width="49%" alt="La fenêtre Configuration rapide, première étape"> <img src="images/pc-demarrage-nouvelle-version.webp" width="49%" alt="Le badge 2026.10.28 et sa fenêtre Nouvelle version disponible"></p>
+<p align="center"><img src="images/pc-demarrage-configuration-rapide.webp" width="49%" alt="La fenêtre Configuration rapide, première étape"> <img src="images/pc-demarrage-nouvelle-version.webp" width="49%" alt="Le badge 2026.10.29 et sa fenêtre Nouvelle version disponible"></p>
 
 ### SatMe-PC 2026.10.27
 

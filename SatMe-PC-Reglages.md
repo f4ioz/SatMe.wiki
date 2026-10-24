@@ -202,7 +202,7 @@ Carte **Correction I/Q des émetteurs** : l'**Émetteur** (*ADALM-PLUTO*, *blade
 
 *Réglages › Démarrage* : trois cartes, **Options de démarrage**, **Mise à jour** et **Configuration rapide**.
 
-<p align="center"><img src="images/pc-demarrage-options.webp" width="100%" alt="Réglages › Démarrage : la carte Options de démarrage (Accès depuis le réseau, Port, Dossier des données, avec En ce moment, d'où vient la valeur, et Au prochain démarrage), le choix copier mes données ou commencer avec un dossier vide, l'avertissement du réseau ; dessous les cartes Mise à jour et Configuration rapide"></p>
+<p align="center"><img src="images/pc-demarrage-options.webp" width="100%" alt="Réglages › Démarrage : la carte Options de démarrage (Accès depuis le réseau, Port, Dossier des données, avec En ce moment, d'où vient la valeur, et Au prochain démarrage) ; dessous les cartes Mise à jour et Configuration rapide"></p>
 
 ### Options de démarrage
 
