@@ -150,7 +150,7 @@ For other programs on the PC (a logger, a dashboard, a script): **Réglages › 
 
 ### The USB volume knob (VFO)
 
-**Réglages › Interfaces › Molette USB**, off by default, **Linux only**: the USB volume knob tunes, as on the phone. It is read from `/dev/input`; when it cannot be read, the card gives the udev rule (**plugdev** group) to copy into a terminal.
+**Réglages › Interfaces › Molette USB**, off by default, **Linux and Windows**: the USB volume knob tunes, as on the phone. On Linux it is read from `/dev/input`; when it cannot be read, the card gives the udev rule (**plugdev** group) to copy into a terminal. On Windows, see below.
 
 - **Turning**: one step (10 Hz, 100 Hz or 1 kHz). **Pressing**: change the step, next target, or offset to zero. Keys A, B, C of a small keypad choose the target (« Apprendre » (learn), then press the key).
 - **Accorde** (tunes): *Auto* (the SDR tab tunes the SDR receiver, the QO-100 cockpit the narrow band; elsewhere the rig when linked by CAT, else the running SDR), or always the *Poste* (rig: VFO, RX or TX offset), the *SDR*, *QO-100*.
@@ -163,8 +163,19 @@ For other programs on the PC (a logger, a dashboard, a script): **Réglages › 
   ```
 
   (the card gives the same line with the plugged knob's numbers). A chip in the header shows the target and the step, and changes them.
+- **On Windows**: the volume keys are read through PowerShell (shipped with Windows, nothing to install). Windows does not tell them apart: they are **all the PC's volume keys**, the knob's and a keyboard's alike. **Capturer** takes them all for SatMe: the PC's volume no longer moves while SatMe-PC runs (the card says so).
 
 <p align="center"><img src="images/pc-reglages-interfaces.png" width="80%" alt="Réglages, Interfaces: the satellite link (WebSocket, port 8095), the frequency for logging programs (rigctld, port 4532, local network, uplink, frequency change), the USB knob (target, step, press, keys A B C)"></p>
+
+#### Relay to another station
+
+The knob plugged into **this** PC tunes **another** SatMe-PC station, the one you run from afar. On this PC, start SatMe-PC, tick *Accorder avec la molette de volume USB* (tune with the USB volume knob), then in the same card, **Relais vers une autre station** (relay to another station):
+
+1. The station's **address**: `https://satme.mydomain.org` (behind nginx) or `http://192.168.0.65:8090` (at home).
+2. Its remote access **password** (the one in the station's *Réglages › Accès à distance*), **Se connecter** (log in). It is used once to open a session and **never kept**; only the session is, on this PC (readable by your account alone).
+3. « Relais en marche vers … · N crans envoyés » (relay running to …, N steps sent): each step goes to the station, which applies it **with its own knob settings** (step, target, learned keys), even when it has no knob of its own. **Arrêter le relais** (stop the relay): the knob tunes this PC again.
+
+When the session ends on the station (*Fermer les autres sessions*, log out the other sessions, or after its 30 days): « Session terminée sur … » (session ended on …), and the relay waits for the password. The station must be a recent SatMe-PC. Reception only, as always.
 
 ## Spoken announcements
 

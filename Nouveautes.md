@@ -8,6 +8,22 @@ Les versions publiées sur Google Play, de la plus récente à la plus ancienne.
 
 Chaque version sur [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases) : `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows), `SHA256SUMS`. SatMe-PC montre lui-même ces notes (fenêtre **Quoi de neuf**) et dit quand une version plus récente est publiée.
 
+### SatMe-PC 2026.10.30
+
+[La page de la version](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.30) — les orbites en 3D, les sessions du journal, la molette en relais, SatMe-PC portable.
+
+- Nouvel onglet **Orbites** (espace *Ciel*) : la **Terre en 3D** avec tes satellites favoris (ou ceux cochés dans *Tous*) sur leur orbite, leur **empreinte** au sol et un trait vers la station quand ils sont levés. Six rendus (*Réaliste*, *Dessin animé* d'origine, *Hologramme*, *Globe à points*, *Radar rétro*, *Carte ancienne*) ; le satellite choisi se distingue (anneau, ★, orbite épaisse) ; le temps de ×1 à ×1200. Voir [Orbites](SatMe-PC-Orbites).
+- **Détails** (simples, normaux, riches) : villes, relief ombré, et sur le dessin animé des **montagnes** sur les vrais sommets (relief ETOPO1 de la NOAA), des **monuments**, des bateaux, en riche des baleines, des forêts et des manchots. **Villes** : toutes, les **capitales** (nom, **drapeau** ou les deux), ou aucune. **Contacts** du carnet en points, avec l'indicatif, ou en carrés locators.
+- *Carte 2D* : les mêmes satellites à plat, empreintes, trace au sol, jour et nuit. *Passage* : les passages des 36 prochaines heures, **▶ Jouer le passage** en accéléré (AOS, culmination, LOS, ciel, élévation, azimut, distance, Doppler), trois caméras et une **hauteur** réglable.
+- Onglet *Suivi* : un bouton **Globe** à côté de *Ciel* et *Carte*.
+- **Journal** : une vue **Globe** rejoue le passage autour de la Terre, les contacts à leur heure (station → satellite → correspondant), les images SSTV près de la station ; le globe se **déplace** en le glissant, et la vidéo le garde où il est. Image, GIF et vidéo en vue Globe. Voir [La vue Globe](SatMe-PC-Carnet-et-Journal#la-vue-globe).
+- **Journal › 🌍 Session** : un satellite et deux dates, tous ses passages animés à la suite sur le globe (passages enchaînés ou temps continu), trois vitesses (hors passage, pendant le passage, sur une image ou un contact), la frise de la session, les images SSTV qui arrivent une à une ; **▶ Animer la session de l'événement** depuis un passage ; la **vidéo de la session** (carte d'ouverture, passages, cartes entre eux, mosaïque des images). La taille des textes des vidéos se règle, et leur légende donne l'AOS, la TCA et le LOS. Voir [Session](SatMe-PC-Carnet-et-Journal#session--plusieurs-passages-animés).
+- **Molette en relais** : la molette USB branchée sur un autre PC accorde ta station à distance (*Réglages › Interfaces › Molette USB › Relais vers une autre station* : l'adresse et le mot de passe de la station, qui sert une fois et n'est jamais gardé). **Molette sous Windows** : les touches de volume sont lues aussi, et peuvent être capturées. Voir [La molette USB](SatMe-PC-Reglages#la-molette-usb-vfo).
+- **SatMe-PC portable** : un dossier `donnees` à côté du programme garde tous les réglages et fichiers, rien n'est écrit ailleurs sur le PC. Voir [SatMe-PC portable](Installer-SatMe-PC#satme-pc-portable-sur-une-clé-usb).
+- Tout est calculé dans le navigateur, sans Internet.
+
+<p align="center"><img src="images/pc-orbites-globe.webp" width="49%" alt="L'onglet Orbites : la Terre en dessin animé, l'ISS choisie et les favoris"> <img src="images/pc-journal-session.webp" width="49%" alt="Journal, Session : quatre passages de l'ISS animés sur le globe"></p>
+
 ### SatMe-PC 2026.10.29
 
 [La page de la version](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.29)

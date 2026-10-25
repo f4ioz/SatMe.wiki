@@ -150,7 +150,7 @@ Pour d'autres programmes du PC (un carnet, un tableau de bord, un script) : **R�
 
 ### La molette USB (VFO)
 
-**Réglages › Interfaces › Molette USB**, coupé d'origine, **Linux seulement** : la molette de volume USB accorde, comme sur le téléphone. Elle est lue dans `/dev/input` ; illisible, la carte donne la règle udev (groupe **plugdev**) à copier dans un terminal.
+**Réglages › Interfaces › Molette USB**, coupé d'origine, **Linux et Windows** : la molette de volume USB accorde, comme sur le téléphone. Sous Linux, elle est lue dans `/dev/input` ; illisible, la carte donne la règle udev (groupe **plugdev**) à copier dans un terminal. Sous Windows, voir plus bas.
 
 - **Tourner** : un pas (10 Hz, 100 Hz ou 1 kHz). **L'appui** : changer le pas, cible suivante, ou décalage à zéro. Les touches A, B, C d'un petit clavier choisissent la cible (« Apprendre », puis presser la touche).
 - **Accorde** : *Auto* (l'onglet SDR accorde le récepteur SDR, le cockpit QO-100 la bande étroite ; ailleurs le poste relié en CAT, sinon le SDR en marche), ou toujours le *Poste* (VFO, décalage RX ou TX), le *SDR*, *QO-100*.
@@ -163,8 +163,19 @@ Pour d'autres programmes du PC (un carnet, un tableau de bord, un script) : **R�
   ```
 
   (la carte donne la même ligne avec les numéros de la molette branchée). Une puce dans le bandeau montre la cible et le pas, et les change.
+- **Sous Windows** : les touches de volume sont lues par PowerShell (livré avec Windows, rien à installer). Windows ne les distingue pas : ce sont **toutes les touches de volume du PC**, la molette comme celles d'un clavier. **Capturer** les prend toutes pour SatMe : le volume du PC ne bouge plus tant que SatMe-PC tourne (la carte le dit).
 
 <p align="center"><img src="images/pc-reglages-interfaces.png" width="80%" alt="Réglages, Interfaces : le lien satellite (WebSocket, port 8095), la fréquence pour les carnets (rigctld, port 4532, réseau local, montée, changement de fréquence), la molette USB (cible, pas, appui, touches A B C)"></p>
+
+#### Relais vers une autre station
+
+La molette branchée sur **ce** PC accorde **une autre** station SatMe-PC, celle que tu pilotes à distance. Sur ce PC, lancer SatMe-PC, cocher *Accorder avec la molette de volume USB*, puis dans la même carte, **Relais vers une autre station** :
+
+1. L'**adresse** de la station : `https://satme.mondomaine.fr` (derrière nginx) ou `http://192.168.0.65:8090` (à la maison).
+2. Son **mot de passe** d'accès à distance (celui de *Réglages › Accès à distance* de la station), **Se connecter**. Il sert une fois à ouvrir une session et **n'est jamais gardé** ; seule la session l'est, sur ce PC (lisible par ton compte seulement).
+3. « Relais en marche vers … · N crans envoyés » : chaque cran part à la station, qui l'applique **avec ses propres réglages de molette** (pas, cible, touches apprises), même si elle n'a pas de molette à elle. **Arrêter le relais** : la molette accorde de nouveau ce PC.
+
+La session terminée sur la station (*Fermer les autres sessions*, ou au bout de ses 30 jours) : « Session terminée sur … », et le relais attend le mot de passe. La station doit être une version récente de SatMe-PC. Réception seulement, comme toujours.
 
 ## Annonces vocales
 

@@ -116,6 +116,20 @@ The options come from the startup file (*Réglages › Démarrage*): no need for
 - **Update**: run `bash installe-satme.sh` again, or the same commands as in step 2 (stop SatMe-PC first). Settings, log, journal and recordings stay in `~/.satme`. SatMe-PC itself says when a newer version is published: a **⬆ 2026.10.NN** badge in the header (see [A new version](SatMe-PC-Getting-around#a-new-version)); it downloads and installs nothing by itself.
 - **Remove**: `rm -rf ~/satme` (and `~/.satme` to remove your data too).
 
+## Portable SatMe-PC (on a USB stick)
+
+A **`donnees`** folder beside the program, and SatMe-PC keeps **all its settings and files** there (log, journal, recordings, pictures, startup options); **nothing is written elsewhere** on the PC. Ideal on a USB stick.
+
+- **Linux**: unpack `satme-pc.tar` on the stick, then make `satme/donnees`, beside `bin` and `lib`; start `satme/bin/satme`. The PC needs Java (step 1).
+  ```
+  tar xf satme-pc.tar -C /media/$USER/MYSTICK
+  mkdir /media/$USER/MYSTICK/satme/donnees
+  /media/$USER/MYSTICK/satme/bin/satme
+  ```
+- **Windows**: unzip `satme-pc-windows.zip` (Java and ffmpeg inside), make the `donnees` folder in `SatMe-PC`, beside `SatMe-PC.exe`, and start `SatMe-PC.exe`. See [on Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.md).
+
+Without a `donnees` folder, SatMe-PC does as usual (`~/.satme`, `%APPDATA%\SatMe`).
+
 ## Building it yourself
 
 ```

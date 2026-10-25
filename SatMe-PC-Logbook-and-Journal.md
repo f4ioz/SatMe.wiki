@@ -4,7 +4,7 @@
 
 ← [SatMe-PC guide](SatMe-PC) · *October 2026*
 
-The **Carnet** workspace (key **5**): the logbook with the station live, the pass journal replayed with its sound (video, GIF, report), and the passes that came from the phone. The SSTV sheet has its own page: [SSTV sheet](SatMe-PC-SSTV-sheet).
+The **Carnet** workspace (key **5**): the logbook with the station live, the pass journal replayed with its sound (on the sky, the map or the globe; video, GIF, report; several passes in a row as a **session**), and the passes that came from the phone. The SSTV sheet has its own page: [SSTV sheet](SatMe-PC-SSTV-sheet).
 
 ## The logbook
 
@@ -71,7 +71,7 @@ Three views on the right: **Station en direct** (station live), **Contacts**, **
 
 **The replay**:
 
-- **Ciel** | **Carte**: the pass on the sky (planned dashed, done in cyan, the SSTV pictures in orange), or on the map (planned track dashed, followed part solid, footprint, each contact on the track at its moment and at its square; drag, wheel, double-click: the whole pass). The map loads the OpenStreetMap tiles (kept 30 days).
+- **Ciel** | **Carte**: the pass on the sky (planned dashed, done in cyan, the SSTV pictures in orange), or on the map (planned track dashed, followed part solid, footprint, each contact on the track at its moment and at its square; drag, wheel, double-click: the whole pass). The map loads the OpenStreetMap tiles (kept 30 days). **Globe**: the pass round the Earth, see [The globe view](#the-globe-view).
 - **The moment** (on the right): the time, Az / El, the RX frequency, the **S-meter** read over CAT (IC-9700, IC-9100, IC-910H, TS-2000), the SSTV picture coming in, the record of the station worked.
 - **▶ Lecture** / **⏸ Pause** (play / pause), **−10 s**, **+10 s**, **Vitesse** (speed) ×1 / ×2 / ×4, *Lecture accélérée* (fast playback: quick and silent where nothing is logged or heard). Without a recording, the replay goes ten times faster.
 - **The timeline** under the replay: click = go to that moment, **drag** = choose a section, wheel = zoom, double-click = the whole pass; **Space** play / pause, **← →** ±5 s (**Shift**: ±30 s).
@@ -87,6 +87,39 @@ Four tabs on the right:
 
 **+ Passage** (at the top): a pass made from nothing — the **Satellite**, the **Passage** (those of the last 7 days, or *autres heures…*, other times: start and end by hand), **Créer le passage** (create the pass); then its recording, its pictures and its contacts in *Ajouter*. A pass is deleted from the journal with **Supprimer** in its header (see above).
 
+### The globe view
+
+**Globe**, beside *Ciel* (sky) and *Carte* (map): the pass replayed round the Earth, with the globe of the [Orbites](SatMe-PC-Orbits) tab. The contacts light up at their time, with a line station → satellite → correspondent; the SSTV pictures received land beside the station.
+
+<p align="center"><img src="images/pc-journal-globe.webp" width="100%" alt="Journal, Globe view: an ISS pass on the cartoon, Chase camera, the footprint over Europe, the SSTV picture beside the station F4IOZ JN18FS, the contacts with their callsigns; on the right the Moments"></p>
+
+- **At the top right**, its choices: the **look** (the six of the Orbites tab), the **camera** (*Vue d'ensemble*, overview; *Poursuite*, chase; *Depuis la station*, from the station), **Villes** (cities: *toutes*, all; *capitales*, capitals; *aucune*, none), the city's **nom** (name), its country's **drapeau** (flag) or both, **Détails** (details: *simples*, *normaux*, *riches*).
+- **Drag** moves the globe on the screen, to make room for the SSTV picture; **double-click** puts it back in the centre; the **wheel** sets the height. The video keeps it where it is.
+
+### Session: several passes animated
+
+**🌍 Session** (at the top, beside *+ Passage*): all the passes of one satellite between two dates, animated one after another on the globe, with the SSTV pictures arriving one by one.
+
+<p align="center"><img src="images/pc-journal-session.webp" width="100%" alt="Journal, Session: ISS from 20 to 26 October 2026, four passes and twelve pictures; the globe in the cartoon look, the SSTV picture coming in, the caption (pass 1 / 4, AOS, TCA, LOS, AOS + 3:06); below, Passages enchaînés, the speed sliders, the timeline and a thumbnail; on the right, the session's video"></p>
+
+1. **Satellite**, **Du** … **au** (from … to; by default the satellite's last week), *seulement les passages avec des images SSTV* (only the passes with SSTV pictures; ticked), **▶ Animer la session** (play the session).
+2. The globe and its choices, as in the globe view. A caption gives the time, « Passage 2 / 4 · 5 images reçues » (pass 2 / 4 · 5 pictures received), the pass's AOS, TCA (max elevation) and LOS, and where we are: « AOS dans 0:20 » (AOS in 0:20), « AOS + 3:06 » (with Az / El), « après LOS » (after LOS).
+3. **▶ Lecture** / **⏸ Pause** (play / pause), and how it runs:
+   - **Passages enchaînés** (passes in a row): a pass, a short **pause** (the globe turns to the next one), the next pass;
+   - **Temps continu** (continuous time): time runs without stopping, faster between the passes.
+4. **Three speeds**, each with its slider: **Hors passage** (outside the passes; continuous time; ×1000 by default), **Pendant le passage** (during a pass; ×20), **Image ou contact** (on a picture or a contact; ×3: it slows down on an SSTV picture coming in or a contact). It goes from one to the next smoothly, without a jolt. With passes in a row, **Pause entre passages** (pause between passes; 0.5 to 6 s, 1.6 s by default) takes the place of *Hors passage*.
+5. *l'image SSTV qui arrive* (the SSTV picture coming in): the picture large over the globe, away from the satellite, drawn as it is received. *vignettes des images* (thumbnails): the pictures received, small, under the timeline.
+6. **The timeline**: the passes end to end (the hours between them left out), the pictures in orange; a click goes to that moment of the session.
+
+**From a pass**: in *Fabriquer › Éléments du rapport*, when the pass has an SSTV event, **▶ Animer la session de l'événement** (play the event's session) opens the session of its satellite and its days, and plays it.
+
+**The session's video** (the right column): a title, the **size**, the **format** (16:9 or 3:4), the same options as a pass's video (*Ouvrir sur un titre*, *Finir sur un bilan*, the SSTV picture, the station's record, the S-meter, the RX frequency, the callsign and locator, the thumbnails), **Taille des textes de la vidéo** (the video's text size), then **🎬 Vidéo de la session** (ffmpeg needed). The video, without sound: the **opening card** (the title, or the satellite and the dates, the passes and the pictures, the station), the passes one by one on the globe as it is framed, between two a **card of the next pass** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») while the globe turns, and to finish the **mosaic** of the session's pictures with the time each was received.
+
+<p align="center">
+<img src="images/pc-video-globe.webp" width="49%" alt="A frame of a session's video in the globe view: the ISS above Europe, the contact F5XYZ, the capitals in red; the caption: 17:44:02 CEST, AOS + 4:02, AOS 17:40:00, TCA 17:45 (max 65°), LOS 17:50:00, Passage 12 / 150, 37 images reçues, the S-meter">
+<img src="images/pc-video-session-mosaique.webp" width="49%" alt="The end of a session's video: « Session SSTV · ISS », three passes, three pictures received, as a mosaic with their time of reception">
+</p>
+
 ### Fabriquer: sound, picture, video, GIF, pass file
 
 <p align="center">
@@ -95,9 +128,11 @@ Four tabs on the right:
 </p>
 
 1. **Le morceau choisi** (the chosen section: dragged on the timeline, or *Choisir ce morceau*; with a **title**: « QSO EA4XYZ ») or **Le passage entier** (the whole pass).
-2. **Taille de la vidéo** (video size: 480, 720 or 1080 px), **Vue** (view) *Ciel* or *Carte*, **Format** *écran (16:9)* (screen) or *téléphone (3:4)* (phone). **The file's frame is drawn on the replay**: what is inside the frame is what the file shows, the caption at the bottom.
+2. **Taille de la vidéo** (video size: 480, 720 or 1080 px), **Vue** (view) *Ciel*, *Carte* or *Globe*, **Format** *écran (16:9)* (screen) or *téléphone (3:4)* (phone). **The file's frame is drawn on the replay**: what is inside the frame is what the file shows, the caption at the bottom. In *Globe*, the picture, the GIF and the video show the globe where it is placed, with its choices.
 3. Options: *Ouvrir sur un titre* (open on a title), *Finir sur un bilan (passage entier)* (end on a summary, whole pass), *Avec le son de l'enregistrement* (with the recording's sound), *Accélérée comme le rejeu* (sped up like the replay), *Fichier du passage avec ses contacts* (pass file with its contacts; ticked or not from the station's journal setting; **unticked, the pass file goes without the contacts**).
 4. **Son (WAV)**, **Image de ce moment** (picture of this moment), **Vidéo**, **GIF animé** or **Fichier du passage (.zip)**; then **⤓ Télécharger** (download; files `SatMe_<SAT>_<date>Z_<titre>.mp4`… in `exports/`; the **Image de ce moment** carries the time of the moment shown and, without a title, ends in `…_moment.png`). The video needs **ffmpeg**.
+
+**The videos' caption**: the **Taille des textes de la vidéo** (the video's text size) is set with a slider (×0.6 to ×2.5); it gives the pass's AOS, TCA and LOS and the time relative to it (« AOS + 4:02 »), in local time or UTC like the journal (the time setting of *Réglages › Ma station*).
 
 **The video's SSTV picture, with the mouse**: when *l'image SSTV qui arrive* (the SSTV picture coming in) is ticked, a dashed orange frame (« Image SSTV de la vidéo ») appears when hovering over the replay: **drag** it to move it, pull its **corner** (or use the **wheel**) for its size (4:3, from 15 to 90 % of the width). It is kept by the station and used as it is by the picture, the GIF and the video, in 16:9 as in 3:4. **Auto** puts it back in its original place: at the top, in the corner opposite the satellite.
 

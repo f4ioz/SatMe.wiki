@@ -16,7 +16,7 @@ SatMe runs on a PC (Linux, Windows, Raspberry Pi) and is driven from a browser. 
 |---|---|---|
 | 1 | [Getting around](SatMe-PC-Getting-around) | starting SatMe-PC and its options, **the quick setup, « Quoi de neuf », the new version badge**, the page (rail, header, status bar), the decoders' sound, Ctrl+K, the F1 manual, the shortcuts, the page on another machine |
 | 2 | [Passes, tracking and agenda](SatMe-PC-Passes-and-Agenda) | Suivi, Doppler, the rotator's plan, horizon, recording, automatic mode, **SSTV campaigns on auto-pilot**, **upcoming activities and their alerts**, timeline, skeds, squares |
-| 3 | [Logbook, journal, phone](SatMe-PC-Logbook-and-Journal) | the logbook and the station live, Wavelog, the phone by QR code, the pass journal, video and **the video's SSTV picture**, pass report |
+| 3 | [Logbook, journal, phone](SatMe-PC-Logbook-and-Journal) | the logbook and the station live, Wavelog, the phone by QR code, the pass journal, **the globe view**, **sessions of several passes** and their video, video and **the video's SSTV picture**, pass report |
 | 4 | [The QO-100 cockpit](SatMe-PC-QO-100) | the narrow band in four gestures, multiple decoders, PSK31 / RTTY, beacon, a drifting LNB |
 | 5 | [DATV](SatMe-PC-DATV) | MiniTiouner, Pluto, bladeRF, **SatMe-Node**; **the ground station's wide band and my reception**; quality, subtitles; DVB-S2 / DVB-S transmission, **Émis \| Reçu** (sent \| received), indoor test |
 | 6 | [SSTV](SatMe-PC-SSTV) | reception and **live quality**, **gallery by slide**, ratings, badges, the series' schedule, **correction, re-decoding, merging**, **QSL**, **ARISS pack**, retention, missing-slide alerts, transmission, test card |
@@ -25,7 +25,8 @@ SatMe runs on a PC (Linux, Windows, Raspberry Pi) and is driven from a browser. 
 | 9 | [The SDR receiver](SatMe-PC-SDR) | RTL-SDR, ADALM-PLUTO, bladeRF, the IC-9700's IF; memories, scanning, sound cleaning, I/Q, test generator, measurements |
 | 10 | [Map, aircraft, ships, space weather](SatMe-PC-Map-and-space-weather) | the map without the internet, ADS-B and aircraft scatter, AIS, Kp and aurora |
 | 11 | [The Montage](SatMe-PC-Montage) | the station drawn and lit up live, **several plans**, **the plan of what is running**, the detected chain, the profiles |
-| 12 | [Réglages](SatMe-PC-Settings) | rig (CAT, **IC-9700 over the network and transmitting**), **rotator and its calibration assistant**, orbital elements, interfaces, announcements, online services, **start-up (network, port, data folder, updates)**, remote access and HTTPS, backup and **deployment to another PC**, hardware safety |
+| 12 | [Réglages](SatMe-PC-Settings) | rig (CAT, **IC-9700 over the network and transmitting**), **rotator and its calibration assistant**, orbital elements, interfaces (**the knob on Windows and relayed**), announcements, online services, **start-up (network, port, data folder, updates)**, remote access and HTTPS, backup and **deployment to another PC**, hardware safety |
+| 13 | [Orbits, the Earth in 3D](SatMe-PC-Orbits) | **the 3D globe** and its six looks, details, cities and capitals, relief, the log's contacts; the **2D map**; **a pass played fast**; the Suivi tab's globe |
 
 Install: [on Linux](Install-SatMe-PC) · [on Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.md) · [SatMe-Node on a Raspberry Pi](Install-SatMe-Node). What's new: [Release notes](Release-notes).
 
@@ -37,6 +38,7 @@ Install: [on Linux](Install-SatMe-PC) · [on Windows](https://github.com/f4ioz/S
 | | **Agenda** | appointments and automatic mode · SSTV · auto-pilot · Activités à venir (upcoming activities) | [2](SatMe-PC-Passes-and-Agenda#the-agenda-and-the-automatic-mode) |
 | | **Frise** · **Sked** · **Carrés** | the passes on a timeline; the common windows with another station; the squares worked | [2](SatMe-PC-Passes-and-Agenda#frise-sked-and-carrés) |
 | | **Carte** · **Avions** · **Navires** · **Météo spatiale** | the shared map; ADS-B; AIS; Kp, solar flux, aurora | [10](SatMe-PC-Map-and-space-weather) |
+| | **Orbites** | the Earth in 3D and the satellites on their orbits, the 2D map, a pass animated | [13](SatMe-PC-Orbits) |
 | | **METEOR** · **Sondes** | LRPT pictures; radiosondes | [8](SatMe-PC-Digital-modes#meteor) |
 | QO-100 (2) | **QO-100** | the narrow band cockpit | [4](SatMe-PC-QO-100) |
 | DATV (3) | **DATV** | reception, transmission, quality, subtitles | [5](SatMe-PC-DATV) |

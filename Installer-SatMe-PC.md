@@ -116,6 +116,20 @@ Les options viennent du fichier de démarrage (*Réglages › Démarrage*) : pas
 - **Mettre à jour** : relancer `bash installe-satme.sh`, ou les mêmes commandes qu'à l'étape 2 (arrêter SatMe-PC d'abord). Réglages, carnet, journal et enregistrements restent dans `~/.satme`. SatMe-PC dit lui-même qu'une version plus récente est publiée : un badge **⬆ 2026.10.NN** dans le bandeau (voir [Une nouvelle version](SatMe-PC-Prise-en-main#une-nouvelle-version)) ; il ne télécharge ni n'installe rien tout seul.
 - **Désinstaller** : `rm -rf ~/satme` (et `~/.satme` pour effacer aussi vos données).
 
+## SatMe-PC portable (sur une clé USB)
+
+Un dossier **`donnees`** à côté du programme, et SatMe-PC y garde **tous ses réglages et fichiers** (carnet, journal, enregistrements, images, options de démarrage) ; **rien n'est écrit ailleurs** sur le PC. Idéal sur une clé USB.
+
+- **Linux** : décompresser `satme-pc.tar` sur la clé, puis créer `satme/donnees`, à côté de `bin` et `lib` ; lancer `satme/bin/satme`. Le PC doit avoir Java (étape 1).
+  ```
+  tar xf satme-pc.tar -C /media/$USER/MACLE
+  mkdir /media/$USER/MACLE/satme/donnees
+  /media/$USER/MACLE/satme/bin/satme
+  ```
+- **Windows** : décompresser `satme-pc-windows.zip` (Java et ffmpeg dedans), créer le dossier `donnees` dans `SatMe-PC`, à côté de `SatMe-PC.exe`, et lancer `SatMe-PC.exe`. Voir [sous Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.fr.md).
+
+Sans dossier `donnees`, SatMe-PC fait comme d'habitude (`~/.satme`, `%APPDATA%\SatMe`).
+
 ## Le compiler soi-même
 
 ```
