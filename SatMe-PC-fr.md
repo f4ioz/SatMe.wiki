@@ -20,7 +20,7 @@ SatMe tourne sur un PC (Linux, Windows, Raspberry Pi) et se pilote depuis un nav
 | 4 | [Le cockpit QO-100](SatMe-PC-QO-100-fr) | la bande étroite en quatre gestes, décodeurs multiples, PSK31 / RTTY, balise, LNB qui dérive |
 | 5 | [DATV](SatMe-PC-DATV-fr) | MiniTiouner, Pluto, bladeRF, **SatMe-Node** ; **la bande large de la station sol et ma réception** ; qualité, sous-titres ; émission DVB-S2 / DVB-S, **Émis \| Reçu**, essai en intérieur |
 | 6 | [SSTV](SatMe-PC-SSTV-fr) | réception et **qualité en direct**, **galerie par diapo**, notes, badges, horaire de la série, **correction, re-décodage, fusion**, **QSL**, **pack ARISS**, rétention, alertes de diapo manquante, émission, mire |
-| 7 | [La planche SSTV](SatMe-PC-Planche) | modèles, **événement**, **remplir par diapo**, **version de chaque case**, décor et écussons, modèle `.satme-planche`, **rapport de l'événement (web et PDF)** |
+| 7 | [La planche SSTV](SatMe-PC-Planche) | modèles, **événement**, **remplir par diapo**, **version de chaque case**, **planche stylée** (affiche ISS, titres, polices, effets, cadres), décor et écussons, modèle `.satme-planche`, **rapport de l'événement (web et PDF)** |
 | 8 | [Modes numériques](SatMe-PC-Modes-numeriques) | FT8 / FT4, APRS, télémesure (paquets, SSDV, FUNcube), phonie → texte et traduction, METEOR, radiosondes |
 | 9 | [Le récepteur SDR](SatMe-PC-SDR-fr) | RTL-SDR, ADALM-PLUTO, bladeRF, FI de l'IC-9700 ; mémoires, balayage, nettoyage du son, I/Q, générateur d'essai, mesures |
 | 10 | [Carte, avions, navires, météo spatiale](SatMe-PC-Carte-et-meteo) | la carte sans Internet, ADS-B et diffusion par avions, AIS, Kp et aurore |

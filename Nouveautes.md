@@ -8,6 +8,17 @@ Les versions publiées sur Google Play, de la plus récente à la plus ancienne.
 
 Chaque version sur [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases) : `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows), `SHA256SUMS`. SatMe-PC montre lui-même ces notes (fenêtre **Quoi de neuf**) et dit quand une version plus récente est publiée.
 
+### SatMe-PC : prochaine version
+
+Pas encore publiée : sur la branche principale.
+
+- **Planche SSTV stylée**, comme l'affiche d'une série ARISS : dans *Textes*, **Titres stylés** (*Série ARISS*, *Néon rétro*, *Écusson doré*, *Titre chrome*, ou *Titre simple* pour revenir) habille le titre en un clic, le numéro tiré du nom de l'événement ; chaque texte reste modifiable.
+- Pour chaque texte : une **Police** (sept polices libres livrées avec SatMe : Orbitron, Exo 2, Audiowide, Russo One, Michroma, Bungee, Monoton), un **Effet** (contour, relief, néon, chrome, or, dégradé), la **Seconde couleur**, l'**Italique**, les **Filets lumineux**, l'**Espacement des lettres**.
+- *Décor* : le **Cadre des images** (*Fin, blanc*, *Arrondi, ombré*, *Néon* et sa couleur) ; sept nouveaux fonds, cinq photos NASA (l'ISS au-dessus de la Terre et devant la Terre, ses panneaux solaires, la Terre de nuit, la nébuleuse du Papillon W40) et deux dessinés (*Nébuleuse*, *Orbite*).
+- **+ Affiche ISS** : une planche stylée toute prête, fond NASA, titre chrome et néon, douze cases au cadre néon. Voir [La planche stylée](SatMe-PC-Planche#la-planche-stylée).
+
+<p align="center"><img src="images/pc-planche-affiche.webp" width="100%" alt="La planche Affiche ISS : « SSTV » en chrome, « SÉRIE » en néon, « 34 » en chrome, douze cases au cadre néon sur l'ISS au-dessus de la Terre ; à droite les Titres stylés"></p>
+
 ### SatMe-PC 2026.10.28
 
 [La page de la version](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.28) — le démarrage et les mises à jour.
@@ -58,6 +69,7 @@ Sur la branche principale, pas encore dans une version publiée pour le téléph
 - **L'IC-9700 émet depuis SatMe-PC** : PTT tenu (un seul client, 2 s de garde, minuterie), le micro de la page vers le poste (carte son USB ou réseau), puissance plafonnée ; HTTPS pour la page ouverte d'une autre machine. Voir [SatMe-PC › L'IC-9700 en émission](SatMe-PC-Reglages#lic-9700-en-émission).
 - **SSTV** : une image finit quand il ne reste que le bruit FM ; les images nommées d'après le son qui les a faites (QO-100 quand c'est la clé sur QO-100) ; le satellite d'une image corrigé depuis la visionneuse.
 - Corrigé : les contacts d'un passage ne se dessinent plus les uns sur les autres dans le carnet.
+- **Planche SSTV stylée** (téléphone et poste de commande ; côté PC, dans la [prochaine version de SatMe-PC](#satme-pc--prochaine-version)) : **＋ Affiche ISS**, **Titres stylés**, la police et l'effet de chaque texte, le cadre des images, sept nouveaux fonds. Voir [Images SSTV](Images-SSTV#planche-sstv).
 
 <p align="center">
 <img src="images/pc-satme-node.webp" width="100%" alt="SatMe-PC, Station › SatMe-Node : la santé du Pi, les rôles des cartes, les services avec Redémarrer le Pi et Éteindre le Pi, la version, le journal">

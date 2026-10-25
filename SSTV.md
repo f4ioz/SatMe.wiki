@@ -102,8 +102,17 @@ Templates are kept, ready for the next series.
 
 **Background** *(upcoming)*, a fifth tab:
 
-- **Sheet background**: Starry sky, Dusk, Abyss, Slate, or four NASA pictures (aurora australis and Earth's glow seen from the ISS, an orbital sunrise, Hubble's Lagoon Nebula); or **your picture**, which fills the sheet without being stretched (what overflows is cut off around the centre). An imported template keeps its own background.
+- **Sheet background**: Starry sky, Dusk, Abyss, Slate, Nebula, Orbit, or nine NASA pictures (aurora australis and Earth's glow seen from the ISS, an orbital sunrise, Hubble's Lagoon Nebula, the ISS above and against the Earth, its solar arrays, the Earth at night, Spitzer's W40 Butterfly Nebula); or **your picture**, which fills the sheet without being stretched (what overflows is cut off around the centre). An imported template keeps its own background.
 - **Patches**: up to three (a mission patch, a club logo…), dragged with a finger, pinched or pulled by their corner to resize them. **Remove the surround** makes the plain background round the patch (black, white…) transparent; a round patch is cut to its circle.
+- **Picture frame** *(upcoming)*: **None**, **Fine, white**, **Rounded, shadow** or **Neon**, with its **Neon colour**.
+
+**Stylish sheet** *(upcoming, after 20.83)*, like an ARISS series poster:
+
+- **＋ ISS poster**, next to *Grid* and *Round the title*: a sheet ready made — the ISS above the Earth (NASA), « SSTV SERIES » in chrome and neon, twelve boxes in neon frames, the callsign in neon. The series' number comes from the name of the sheet's event: once the event is linked, tap **ARISS series** again in *Texts › Styled titles* to have it written.
+- **Texts › Styled titles**: **ARISS series**, **Retro neon**, **Gold badge**, **Chrome title** dress the title in one tap; **Plain title** brings the ordinary title back. Each line stays an editable text.
+- For the text chosen: **Font** (SatMe, or seven free fonts bundled with SatMe: Orbitron, Exo 2, Audiowide, Russo One, Michroma, Bungee, Monoton), **Effect** (Plain, Outline, Relief, Neon, Chrome, Gold, Gradient), **Second colour** (gradient, outline), **Italic**, **Glowing rules**, **Letter spacing**.
+
+The stylish sheet is drawn the same on the phone and on the PC: see [The stylish sheet](SatMe-PC-SSTV-sheet#the-stylish-sheet) and its screenshots.
 
 ### The sheet on the PC (from 20.80)
 
@@ -117,6 +126,7 @@ On a big screen, with the mouse: the same sheets, made from the PC. Turn on the 
 - **Import a template** straight from the PC (a JPEG or PNG, 25 MB at most): the phone finds its boxes and frames, as when imported on the phone.
 - **Download the sheet (PNG)**: made by the phone at full resolution and saved on the PC.
 - *(upcoming, after 20.83)* **Pictures on the sheet**: fewer pictures than the template, clicked one by one or by number, the sheet fitted so they are as large as can be; **Background** (the page's *Décor* tab in French): a background (built in, a NASA picture or your own) and up to three patches dragged with the mouse, the wheel or their corner for their size, the surround removed if need be.
+- *(upcoming, after 20.83)* **+ ISS poster** at the top; **Styled titles**, each text's **font** and **effect** (Texts); the **picture frame** (Background).
 
 <p>
 <img src="images/pc-planche-decor.webp" width="74%" alt="The sheet in SatMe-PC (French page), Décor tab: six ISS pictures (ARISS, October 2026) on a twelve-box template, fitted large, the « Lueur de la Terre (NASA, ISS) » background, the Expedition 75 patch placed on the left, its surround removed">

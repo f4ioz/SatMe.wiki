@@ -4,7 +4,7 @@
 
 ← [SatMe-PC guide](SatMe-PC) · *October 2026*
 
-The SSTV pictures of an event (an ARISS series, a satellite sending its pictures for a few days) laid out on a template — SatMe's grid, an « around the title » template, or the blank picture of an ARISS series —, with a background, patches, the callsign and the locator; downloaded at full size, sent in SSTV, or put in the **event report** (web page or PDF). It is the same sheet as on the phone.
+The SSTV pictures of an event (an ARISS series, a satellite sending its pictures for a few days) laid out on a template — SatMe's grid, an « around the title » template, the **ISS poster**, or the blank picture of an ARISS series —, with a background, patches, the callsign and the locator, and if you like **styled titles** like an ARISS series poster (fonts, chrome, neon, gold, glowing frames); downloaded at full size, sent in SSTV, or put in the **event report** (web page or PDF). It is the same sheet as on the phone.
 
 **Where**: workspace **Carnet** (key **5**) › **Planche** (a separate page, `http://localhost:8090/planche`; also **Planche SSTV ›** in SSTV › Images). The pictures come from this PC's [SSTV gallery](SatMe-PC-SSTV#the-pictures).
 
@@ -12,7 +12,7 @@ The SSTV pictures of an event (an ARISS series, a satellite sending its pictures
 
 ## The page
 
-- **At the top**: **Modèle** (template: the list of sheets, « name · event (number of pictures) »), **Renommer** (rename), **Supprimer** (delete), **+ Grille** (grid), **+ Autour du titre** (around the title), **Importer un modèle…** (import a template), **Exporter le modèle…** (export the template), **Rapport** (report), **Télécharger la planche (PNG)** (download the sheet).
+- **At the top**: **Modèle** (template: the list of sheets, « name · event (number of pictures) »), **Renommer** (rename), **Supprimer** (delete), **+ Grille** (grid), **+ Autour du titre** (around the title), **+ Affiche ISS** (ISS poster), **Importer un modèle…** (import a template), **Exporter le modèle…** (export the template), **Rapport** (report), **Télécharger la planche (PNG)** (download the sheet).
 - **On the left**: the sheet itself; below it, what is missing (« 10/12 images · manquent : 5, 6 », missing: 5, 6, or « Série complète », series complete).
 - **On the right**: four tabs, **Images**, **Disposition** (layout), **Textes** (texts), **Décor** (decoration).
 
@@ -24,6 +24,7 @@ Everything is saved by itself (half a second after each change) in SatMe-PC's `p
 
 - **+ Grille**: a new sheet « Modèle N » of 12 4:3 boxes in the right two thirds, the title, the dates, the callsign and « name @ locator » on the left, on a starry sky.
 - **+ Autour du titre**: 12 boxes around the centre, which is left to the title.
+- **+ Affiche ISS** (ISS poster): a stylish sheet ready made, « Affiche ISS N » — see [The stylish sheet](#the-stylish-sheet).
 - **Importer un modèle…**: the **blank picture of an ARISS series** (JPEG, PNG, 25 MB at most) — its « NO IMAGE » boxes are found by themselves (« Modèle importé : 12 case(s) trouvée(s). », template imported: 12 box(es) found) — or a **SatMe template** (`.satme-planche`, see below). Either can also be **dropped** anywhere on the page: a `.satme-planche`, or the JPEG/PNG picture of an ARISS series, becomes a new template (any other file is refused: « Ce fichier n'est ni un modèle SatMe (.satme-planche) ni une image JPEG ou PNG. », this file is neither a SatMe template nor a JPEG or PNG picture).
 - **Renommer**: the sheet's name (60 characters at most).
 
@@ -70,14 +71,63 @@ Each box's choice is kept with its slide by *Remplir par diapo*; *Tout réinitia
 - **Meilleures versions traitées (reçue, corrigée ou fusion : la mieux notée)** (best processed versions: received, corrected or merge, the best scored; unticked: the sheet stays clean, as received) and **Marquer « corrigée » / « fusion » sur la planche** (mark « corrected » / « merge » on the sheet; in the caption, else a badge in a corner).
 - **+ Case** (box; 60 boxes at most: beyond, « 60 cases au plus sur une planche. »), **Retirer la case choisie** (remove the selected box), and the **position and size** (in % of the sheet) of the selected element.
 
-**Textes**: **Indicatif** (callsign), **Nom** (name), **Locator**, **Dates** (empty: the default values — Réglages, the pictures' locator, the pictures' dates — are shown in grey), **Titre** (title); **+ Texte libre** (free text); for the selected text: its field, its **colour** (six swatches), its **background** (none, white veil, black veil), its position, **Retirer le texte choisi** (remove the selected text). The SatMe logo places itself next to the callsign. **Indicatif**, **Locator** and **Dates** typed here are **kept with the sheet** and used wherever it is drawn: the preview, the downloaded PNG, the sheet sent in SSTV and the report. They do not go into an exported template (each station puts its own). The **Nom** (name) is the station's (Réglages), not the sheet's. A sheet made before this version reads as before: empty fields, default values.
+**Textes**: **Indicatif** (callsign), **Nom** (name), **Locator**, **Dates** (empty: the default values — Réglages, the pictures' locator, the pictures' dates — are shown in grey), **Titre** (title); **+ Texte libre** (free text); for the selected text: its field, its **colour** (six swatches), its **background** (none, white veil, black veil), its **font** and **effect** (see [The stylish sheet](#the-stylish-sheet)), its position, **Retirer le texte choisi** (remove the selected text). The SatMe logo places itself next to the callsign. **Indicatif**, **Locator** and **Dates** typed here are **kept with the sheet** and used wherever it is drawn: the preview, the downloaded PNG, the sheet sent in SSTV and the report. They do not go into an exported template (each station puts its own). The **Nom** (name) is the station's (Réglages), not the sheet's. A sheet made before this version reads as before: empty fields, default values.
 
 **Décor**:
 
-- **Fond de la planche** (sheet background): Ciel étoilé (starry sky; the default), Crépuscule (dusk), Abysse (abyss), Ardoise (slate), four NASA pictures (Aurore australe, Lueur de la Terre, Lever de soleil orbital, Nébuleuse de la Lagune — aurora australis, airglow, orbital sunrise, Lagoon Nebula) or **Ton image** (your picture; **Choisir une image…**, choose a picture: it fills the sheet without being distorted, what sticks out is cropped). A template made from an imported ARISS picture keeps its own background.
+- **Fond de la planche** (sheet background): Ciel étoilé (starry sky; the default), Crépuscule (dusk), Abysse (abyss), Ardoise (slate), Nébuleuse (nebula), Orbite (orbit: the Earth's curve and its glow), nine NASA pictures (Aurore australe, Lueur de la Terre, Lever de soleil orbital, Nébuleuse de la Lagune, L'ISS au-dessus de la Terre, L'ISS devant la Terre, Panneaux solaires de l'ISS, La Terre de nuit, villes et aurore, Nébuleuse du Papillon W40 — aurora australis, airglow, orbital sunrise, Lagoon Nebula, the ISS above the Earth, the ISS against the Earth, the ISS solar arrays, Earth at night with cities and aurora, W40 Butterfly Nebula) or **Ton image** (your picture; **Choisir une image…**, choose a picture: it fills the sheet without being distorted, what sticks out is cropped). A template made from an imported ARISS picture keeps its own background.
+- **Cadre des images** (picture frame): **Aucun** (none: the thin white line as always), **Fin, blanc** (fine, white), **Arrondi, ombré** (rounded, shadow) or **Néon** (neon), with its **Couleur du néon** (neon colour; eight hues).
 - **Écussons** (patches; three at most): **+ Écusson…** (PNG, JPEG), then drag, the wheel or the corner for the size; **Enlever le contour** (remove the surround) makes the plain background around it transparent (a round patch is cut out as a circle); **Retirer l'écusson choisi** (remove the selected patch).
 
 <p align="center"><img src="images/pc-planche-decor.webp" width="100%" alt="The sheet, Décor tab: six ISS pictures fitted large on a twelve-box template, the NASA background « Lueur de la Terre », the Expedition 75 patch, surround removed"></p>
+
+## The stylish sheet
+
+Like an ARISS series poster: a big « SSTV » in chrome, « SÉRIE » (series) in neon between two glowing rules, the series' number, frames that glow. It is all done in the **Textes** (texts) and **Décor** tabs, on any sheet; **+ Affiche ISS** (ISS poster) makes one ready made. (The page is in French here; with SatMe-PC in English the labels are those in brackets.)
+
+<p align="center"><img src="images/pc-planche-affiche.webp" width="100%" alt="The sheet « Affiche ISS 1 · ARISS SSTV Series 34 », Textes tab: at the top « SSTV » in chrome, « SÉRIE » in blue neon between two rules, « 34 » in bluish chrome; twelve boxes in neon frames on the NASA photo of the ISS above the Earth, slides 2, 3, 8 and 9 in their places; at the bottom F4IOZ in neon, JN18FS and the dates; on the right the Titres stylés: Série ARISS, Néon rétro, Écusson doré, Titre chrome, Titre simple"></p>
+
+### + Affiche ISS
+
+**+ Affiche ISS** (ISS poster; at the top) makes a new sheet « Affiche ISS N »: the NASA background *L'ISS au-dessus de la Terre* (the ISS above the Earth), the styled title *Série ARISS*, twelve boxes in a blue **neon frame**, a line under each picture, and at the bottom the callsign (in neon), « name @ locator » and the dates. Fill it like any other (*Remplir par diapo*, by hand…); everything stays editable.
+
+The **series' number** comes from the name of the sheet's event (« ARISS SSTV Series 34 » → « 34 »). A poster made before the sheet has its event only says « SSTV SÉRIE »: once the event is chosen (Images tab), **click** *Série ARISS* **again** in *Textes › Titres stylés*.
+
+### Styled titles
+
+**Textes** tab, under the **Titre** field, **Titres stylés** (styled titles): one click dresses the sheet's title.
+
+- **Série ARISS** (ARISS series): « SSTV » in chrome, « SÉRIE » in blue neon between two glowing rules, the number in bluish chrome (no number known: « SSTV » and « SÉRIE » only).
+- **Néon rétro** (retro neon): the number (or « SSTV ») in cyan neon, the event's name in pink neon.
+- **Écusson doré** (gold badge): the event's name and the number in gold.
+- **Titre chrome** (chrome title): the sheet's **Titre**, in chrome.
+- **Titre simple** (plain title): the ordinary title comes back, in place of the styled one.
+
+The title goes where the previous one was, else on the title text, else in a band at the top; it grows into the free room around, without touching the boxes (in a row when wide, stacked otherwise), and pushes down the texts it would touch. Another styled title replaces the previous one in the same place. Each line stays an **ordinary text**: click it on the sheet to change its words, colour, font, effect or place.
+
+### Each text's font and effect
+
+With a text selected (click it on the sheet), the **Textes** tab also shows, under its colour and background:
+
+<p align="center"><img src="images/pc-planche-textes-style.webp" width="45%" alt="The Textes tab, the text « SÉRIE » selected: Titres stylés, its colour (the usual six and the neon hues), Police — each button writes SÉRIE in its font: SatMe (par défaut), Orbitron Black, Audiowide, Exo 2 Black Italic (chosen), Russo One, Michroma, Bungee, Monoton — Effet: Simple, Contour, Relief, Néon (chosen), Chrome, Or, Dégradé; Italique, Filets lumineux (ticked), Espacement des lettres"></p>
+
+- **Police** (font): each button writes the text in its font — *SatMe (par défaut)* (the default), Orbitron, Audiowide, Exo 2, Russo One, Michroma, Bungee, Monoton. Seven free fonts (OFL licence) bundled with SatMe: nothing is fetched from the internet. A letter a font lacks is replaced by the closest one (without its accent).
+- **Effet** (effect): **Simple** (plain), **Contour** (outline: hollow letters), **Relief**, **Néon** (neon), **Chrome**, **Or** (gold), **Dégradé** (gradient).
+- **Seconde couleur (dégradé, remplissage du contour)** (second colour: gradient, outline filling): with *Dégradé* or *Contour* only.
+- **Italique** (italic), **Filets lumineux** (glowing rules: a line that glows above and below the text, in its colour) and **Espacement des lettres** (letter spacing; a slider).
+
+The text's **colour** also has the neon hues (cyan, pink, violet…). The preview shows the font and the effect as soon as the sheet is saved (half a second after the click): it is the very drawing of the downloaded PNG, of the sheet sent in SSTV and of the report, and the same on the phone.
+
+### Backgrounds and frames
+
+**Décor** tab:
+
+<p align="center"><img src="images/pc-planche-cadre.webp" width="45%" alt="The Décor tab: Fond de la planche — Ciel étoilé, Crépuscule, Abysse, Ardoise, Nébuleuse, Orbite, Aurore australe, Lueur de la Terre, Lever de soleil orbital, Nébuleuse de la Lagune, L'ISS au-dessus de la Terre (chosen), L'ISS devant la Terre, Panneaux solaires de l'ISS, La Terre de nuit, villes et aurore, Nébuleuse du Papillon W40 — Choisir une image…; Cadre des images: Aucun, Fin, blanc, Arrondi, ombré, Néon (chosen); Couleur du néon, eight swatches"></p>
+
+- **Seven more backgrounds**: two drawn, **Nébuleuse** (nebula: clouds of colour over the stars) and **Orbite** (orbit: the Earth's curve and its blue glow), and five public-domain NASA photos: *L'ISS au-dessus de la Terre* (the ISS above the Earth), *L'ISS devant la Terre* (the ISS against the Earth), *Panneaux solaires de l'ISS* (the ISS solar arrays), *La Terre de nuit, villes et aurore* (Earth at night, cities and aurora), *Nébuleuse du Papillon W40* (W40 Butterfly Nebula, Spitzer). Where each picture comes from: the repository's `THIRD-PARTY.md`.
+- **Cadre des images** (picture frame), round each picture: **Aucun** (none: the thin white line as always), **Fin, blanc** (fine, white: a white mat), **Arrondi, ombré** (rounded, shadow), **Néon** (neon: a tube of light) and its **Couleur du néon** (neon colour).
+
+The font, the effect and the frame go with an **exported template** (`.satme-planche`).
 
 ## Downloading, sending in SSTV
 

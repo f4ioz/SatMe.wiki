@@ -20,7 +20,7 @@ SatMe runs on a PC (Linux, Windows, Raspberry Pi) and is driven from a browser. 
 | 4 | [The QO-100 cockpit](SatMe-PC-QO-100) | the narrow band in four gestures, multiple decoders, PSK31 / RTTY, beacon, a drifting LNB |
 | 5 | [DATV](SatMe-PC-DATV) | MiniTiouner, Pluto, bladeRF, **SatMe-Node**; **the ground station's wide band and my reception**; quality, subtitles; DVB-S2 / DVB-S transmission, **Émis \| Reçu** (sent \| received), indoor test |
 | 6 | [SSTV](SatMe-PC-SSTV) | reception and **live quality**, **gallery by slide**, ratings, badges, the series' schedule, **correction, re-decoding, merging**, **QSL**, **ARISS pack**, retention, missing-slide alerts, transmission, test card |
-| 7 | [The SSTV sheet](SatMe-PC-SSTV-sheet) | templates, **event**, **fill by slide**, **each box's version**, background and patches, `.satme-planche` template, **the event report (web and PDF)** |
+| 7 | [The SSTV sheet](SatMe-PC-SSTV-sheet) | templates, **event**, **fill by slide**, **each box's version**, **stylish sheet** (ISS poster, titles, fonts, effects, frames), background and patches, `.satme-planche` template, **the event report (web and PDF)** |
 | 8 | [Digital modes](SatMe-PC-Digital-modes) | FT8 / FT4, APRS, telemetry (packets, SSDV, FUNcube), voice to text and translation, METEOR, radiosondes |
 | 9 | [The SDR receiver](SatMe-PC-SDR) | RTL-SDR, ADALM-PLUTO, bladeRF, the IC-9700's IF; memories, scanning, sound cleaning, I/Q, test generator, measurements |
 | 10 | [Map, aircraft, ships, space weather](SatMe-PC-Map-and-space-weather) | the map without the internet, ADS-B and aircraft scatter, AIS, Kp and aurora |

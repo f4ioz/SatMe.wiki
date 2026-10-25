@@ -4,7 +4,7 @@
 
 ← [Guide SatMe-PC](SatMe-PC-fr) · *Octobre 2026*
 
-Les images SSTV d'un événement (une série ARISS, un satellite qui envoie ses images quelques jours) mises sur un modèle — la grille de SatMe, un modèle « autour du titre », ou l'image vide d'une série ARISS —, avec un fond, des écussons, l'indicatif et le locator ; téléchargée en pleine taille, envoyée en SSTV, ou mise dans le **rapport de l'événement** (page web ou PDF). C'est la même planche que sur le téléphone.
+Les images SSTV d'un événement (une série ARISS, un satellite qui envoie ses images quelques jours) mises sur un modèle — la grille de SatMe, un modèle « autour du titre », l'**affiche ISS**, ou l'image vide d'une série ARISS —, avec un fond, des écussons, l'indicatif et le locator, et si tu veux des **titres stylés** comme l'affiche d'une série ARISS (polices, chrome, néon, or, cadres lumineux) ; téléchargée en pleine taille, envoyée en SSTV, ou mise dans le **rapport de l'événement** (page web ou PDF). C'est la même planche que sur le téléphone.
 
 **Où** : espace **Carnet** (touche **5**) › **Planche** (une page à part, `http://localhost:8090/planche` ; aussi **Planche SSTV ›** dans SSTV › Images). Les images viennent de la [galerie SSTV](SatMe-PC-SSTV-fr#les-images) de ce PC.
 
@@ -12,7 +12,7 @@ Les images SSTV d'un événement (une série ARISS, un satellite qui envoie ses 
 
 ## La page
 
-- **En haut** : **Modèle** (la liste des planches : « nom · événement (nombre d'images) »), **Renommer**, **Supprimer**, **+ Grille**, **+ Autour du titre**, **Importer un modèle…**, **Exporter le modèle…**, **Rapport**, **Télécharger la planche (PNG)**.
+- **En haut** : **Modèle** (la liste des planches : « nom · événement (nombre d'images) »), **Renommer**, **Supprimer**, **+ Grille**, **+ Autour du titre**, **+ Affiche ISS**, **Importer un modèle…**, **Exporter le modèle…**, **Rapport**, **Télécharger la planche (PNG)**.
 - **À gauche** : la planche elle-même ; dessous, ce qui manque (« 10/12 images · manquent : 5, 6 », ou « Série complète »).
 - **À droite** : quatre onglets, **Images**, **Disposition**, **Textes**, **Décor**.
 
@@ -24,6 +24,7 @@ Tout est enregistré tout seul (une demi-seconde après chaque changement) dans 
 
 - **+ Grille** : une nouvelle planche « Modèle N » de 12 cases 4:3 dans les deux tiers droits, le titre, les dates, l'indicatif et « nom @ locator » à gauche, sur un ciel étoilé.
 - **+ Autour du titre** : 12 cases autour du centre, laissé au titre.
+- **+ Affiche ISS** : une planche stylée toute prête, « Affiche ISS N » — voir [La planche stylée](#la-planche-stylée).
 - **Importer un modèle…** : l'**image vide d'une série ARISS** (JPEG, PNG, 25 Mo au plus) — ses cases « NO IMAGE » sont trouvées toutes seules (« Modèle importé : 12 case(s) trouvée(s). ») — ou un **modèle SatMe** (`.satme-planche`, voir plus bas). L'un ou l'autre peut aussi être **déposé** n'importe où sur la page : un `.satme-planche`, ou l'image JPEG/PNG d'une série ARISS, devient un nouveau modèle (un autre fichier est refusé : « Ce fichier n'est ni un modèle SatMe (.satme-planche) ni une image JPEG ou PNG. »).
 - **Renommer** : le nom de la planche (60 caractères au plus).
 
@@ -70,14 +71,63 @@ Le choix de chaque case est gardé avec sa diapo par *Remplir par diapo* ; *Tout
 - **Meilleures versions traitées (reçue, corrigée ou fusion : la mieux notée)** (décochée : la planche reste propre, telle que reçue) et **Marquer « corrigée » / « fusion » sur la planche** (dans la légende, sinon une pastille dans un coin).
 - **+ Case** (60 cases au plus : au-delà, « 60 cases au plus sur une planche. »), **Retirer la case choisie**, et la **position et taille** (en % de la planche) de l'élément choisi.
 
-**Textes** : **Indicatif**, **Nom**, **Locator**, **Dates** (vides : les valeurs par défaut — Réglages, locator des images, dates des images — sont montrées en gris), **Titre** ; **+ Texte libre** ; pour le texte choisi : son champ, sa **couleur** (six pastilles), son **fond** (aucun, voile blanc, voile noir), sa position, **Retirer le texte choisi**. Le logo SatMe se place tout seul à côté de l'indicatif. **Indicatif**, **Locator** et **Dates** tapés ici sont **gardés avec la planche** et servent partout où elle est dessinée : l'aperçu, le PNG téléchargé, la planche émise en SSTV et le rapport. Ils ne partent pas dans un modèle exporté (chaque station y met les siens). Le **Nom** est celui de la station (Réglages), pas celui de la planche. Une planche faite avant cette version se lit comme avant : champs vides, valeurs par défaut.
+**Textes** : **Indicatif**, **Nom**, **Locator**, **Dates** (vides : les valeurs par défaut — Réglages, locator des images, dates des images — sont montrées en gris), **Titre** ; **+ Texte libre** ; pour le texte choisi : son champ, sa **couleur** (six pastilles), son **fond** (aucun, voile blanc, voile noir), sa **police** et son **effet** (voir [La planche stylée](#la-planche-stylée)), sa position, **Retirer le texte choisi**. Le logo SatMe se place tout seul à côté de l'indicatif. **Indicatif**, **Locator** et **Dates** tapés ici sont **gardés avec la planche** et servent partout où elle est dessinée : l'aperçu, le PNG téléchargé, la planche émise en SSTV et le rapport. Ils ne partent pas dans un modèle exporté (chaque station y met les siens). Le **Nom** est celui de la station (Réglages), pas celui de la planche. Une planche faite avant cette version se lit comme avant : champs vides, valeurs par défaut.
 
 **Décor** :
 
-- **Fond de la planche** : Ciel étoilé (d'origine), Crépuscule, Abysse, Ardoise, quatre images NASA (Aurore australe, Lueur de la Terre, Lever de soleil orbital, Nébuleuse de la Lagune) ou **Ton image** (**Choisir une image…** : elle remplit la planche sans être déformée, ce qui dépasse est coupé). Un modèle fait d'une image ARISS importée garde son propre fond.
+- **Fond de la planche** : Ciel étoilé (d'origine), Crépuscule, Abysse, Ardoise, Nébuleuse, Orbite (la courbe de la Terre et son halo), neuf images NASA (Aurore australe, Lueur de la Terre, Lever de soleil orbital, Nébuleuse de la Lagune, L'ISS au-dessus de la Terre, L'ISS devant la Terre, Panneaux solaires de l'ISS, La Terre de nuit, villes et aurore, Nébuleuse du Papillon W40) ou **Ton image** (**Choisir une image…** : elle remplit la planche sans être déformée, ce qui dépasse est coupé). Un modèle fait d'une image ARISS importée garde son propre fond.
+- **Cadre des images** : **Aucun** (le fin trait blanc de toujours), **Fin, blanc**, **Arrondi, ombré** ou **Néon**, avec sa **Couleur du néon** (huit teintes).
 - **Écussons** (trois au plus) : **+ Écusson…** (PNG, JPEG), puis glisser, la molette ou le coin pour la taille ; **Enlever le contour** rend transparent le fond uni autour (un écusson rond est découpé en cercle) ; **Retirer l'écusson choisi**.
 
 <p align="center"><img src="images/pc-planche-decor.webp" width="100%" alt="La planche, onglet Décor : six images de l'ISS ajustées en grand sur un modèle de douze cases, le fond NASA « Lueur de la Terre », l'écusson de l'Expédition 75, contour enlevé"></p>
+
+## La planche stylée
+
+Comme l'affiche d'une série ARISS : un grand « SSTV » en chrome, « SÉRIE » en néon entre deux filets lumineux, le numéro de la série, des cadres qui brillent. Tout se fait dans les onglets **Textes** et **Décor**, sur n'importe quelle planche ; **+ Affiche ISS** en fait une toute prête.
+
+<p align="center"><img src="images/pc-planche-affiche.webp" width="100%" alt="La planche « Affiche ISS 1 · ARISS SSTV Series 34 », onglet Textes : en haut « SSTV » en chrome, « SÉRIE » en néon bleu entre deux filets, « 34 » en chrome bleuté ; douze cases au cadre néon sur la photo NASA de l'ISS au-dessus de la Terre, les diapos 2, 3, 8 et 9 à leur place ; en bas F4IOZ en néon, JN18FS et les dates ; à droite les Titres stylés : Série ARISS, Néon rétro, Écusson doré, Titre chrome, Titre simple"></p>
+
+### + Affiche ISS
+
+**+ Affiche ISS** (en haut) crée une nouvelle planche « Affiche ISS N » : le fond NASA *L'ISS au-dessus de la Terre*, le titre stylé *Série ARISS*, douze cases au **cadre néon** bleu, une ligne sous chaque image, et en bas l'indicatif (en néon), « nom @ locator » et les dates. Remplis-la comme une autre (*Remplir par diapo*, à la main…) ; tout reste modifiable.
+
+Le **numéro de la série** vient du nom de l'événement de la planche (« ARISS SSTV Series 34 » → « 34 »). Une affiche faite avant que la planche ait son événement dit seulement « SSTV SÉRIE » : une fois l'événement choisi (onglet Images), **clique à nouveau** *Série ARISS* dans *Textes › Titres stylés*.
+
+### Titres stylés
+
+Onglet **Textes**, sous le champ **Titre** : un clic habille le titre de la planche.
+
+- **Série ARISS** : « SSTV » en chrome, « SÉRIE » en néon bleu entre deux filets lumineux, le numéro en chrome bleuté (sans numéro connu : « SSTV » et « SÉRIE » seulement).
+- **Néon rétro** : le numéro (ou « SSTV ») en néon cyan, le nom de l'événement en néon rose.
+- **Écusson doré** : le nom de l'événement et le numéro en or.
+- **Titre chrome** : le **Titre** de la planche, en chrome.
+- **Titre simple** : le titre ordinaire revient, à la place du titre stylé.
+
+Le titre se pose là où était le précédent, sinon sur le texte du titre, sinon en bande en haut ; il grandit dans la place libre autour, sans toucher les cases (en ligne s'il est large, empilé sinon), et pousse vers le bas les textes qu'il toucherait. Un autre titre stylé remplace le précédent au même endroit. Chaque ligne reste un **texte ordinaire** : clique dessus sur la planche pour changer ses mots, sa couleur, sa police, son effet ou sa place.
+
+### Police et effet de chaque texte
+
+Un texte choisi (clic dessus sur la planche), l'onglet **Textes** montre en plus, sous sa couleur et son fond :
+
+<p align="center"><img src="images/pc-planche-textes-style.webp" width="45%" alt="L'onglet Textes, le texte « SÉRIE » choisi : Titres stylés, sa couleur (les six de toujours et les teintes des néons), Police — chaque bouton écrit SÉRIE dans sa police : SatMe (par défaut), Orbitron Black, Audiowide, Exo 2 Black Italic (choisie), Russo One, Michroma, Bungee, Monoton — Effet : Simple, Contour, Relief, Néon (choisi), Chrome, Or, Dégradé ; Italique, Filets lumineux (cochée), Espacement des lettres"></p>
+
+- **Police** : chaque bouton écrit le texte dans sa police — *SatMe (par défaut)*, Orbitron, Audiowide, Exo 2, Russo One, Michroma, Bungee, Monoton. Sept polices libres (licence OFL) livrées avec SatMe : rien n'est cherché sur Internet. Une lettre qu'une police n'a pas est remplacée par la plus proche (sans son accent).
+- **Effet** : **Simple**, **Contour** (lettres creuses), **Relief**, **Néon**, **Chrome**, **Or**, **Dégradé**.
+- **Seconde couleur (dégradé, remplissage du contour)** : avec *Dégradé* ou *Contour* seulement.
+- **Italique**, **Filets lumineux** (un trait qui brille au-dessus et au-dessous du texte, de sa couleur) et **Espacement des lettres** (un curseur).
+
+La **couleur** du texte a aussi les teintes des néons (cyan, rose, violet…). L'aperçu montre la police et l'effet dès que la planche est enregistrée (une demi-seconde après le clic) : c'est le dessin même du PNG téléchargé, de la planche émise en SSTV et du rapport, et le même sur le téléphone.
+
+### Fonds et cadres
+
+Onglet **Décor** :
+
+<p align="center"><img src="images/pc-planche-cadre.webp" width="45%" alt="L'onglet Décor : Fond de la planche — Ciel étoilé, Crépuscule, Abysse, Ardoise, Nébuleuse, Orbite, Aurore australe, Lueur de la Terre, Lever de soleil orbital, Nébuleuse de la Lagune, L'ISS au-dessus de la Terre (choisi), L'ISS devant la Terre, Panneaux solaires de l'ISS, La Terre de nuit, villes et aurore, Nébuleuse du Papillon W40 — Choisir une image… ; Cadre des images : Aucun, Fin, blanc, Arrondi, ombré, Néon (choisi) ; Couleur du néon, huit pastilles"></p>
+
+- **Sept fonds de plus** : deux dessinés, **Nébuleuse** (des nuages de couleur sur les étoiles) et **Orbite** (la courbe de la Terre et son halo bleu), et cinq photos NASA du domaine public : *L'ISS au-dessus de la Terre*, *L'ISS devant la Terre*, *Panneaux solaires de l'ISS*, *La Terre de nuit, villes et aurore*, *Nébuleuse du Papillon W40* (Spitzer). D'où vient chaque image : `THIRD-PARTY.md` du dépôt.
+- **Cadre des images**, autour de chaque image : **Aucun** (le fin trait blanc de toujours), **Fin, blanc** (une marge blanche), **Arrondi, ombré** (coins arrondis, une ombre dessous), **Néon** (un tube de lumière) et sa **Couleur du néon**.
+
+La police, l'effet et le cadre partent avec un **modèle exporté** (`.satme-planche`).
 
 ## Télécharger, envoyer en SSTV
 

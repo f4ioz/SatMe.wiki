@@ -8,6 +8,17 @@ The versions published on Google Play, newest first. **SatMe-PC** has versions o
 
 Each version on [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases): `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows), `SHA256SUMS`. SatMe-PC shows these notes itself (the **Quoi de neuf** window) and says when a newer version is published.
 
+### SatMe-PC: next version
+
+Not published yet: on the main branch.
+
+- **Stylish SSTV sheet**, like an ARISS series poster: in *Textes* (texts), **Titres stylés** (styled titles: *Série ARISS*, *Néon rétro*, *Écusson doré*, *Titre chrome*, or *Titre simple* to go back) dresses the title in one click, the number taken from the event's name; each text stays editable.
+- For each text: a **Police** (font; seven free fonts bundled with SatMe: Orbitron, Exo 2, Audiowide, Russo One, Michroma, Bungee, Monoton), an **Effet** (effect: outline, relief, neon, chrome, gold, gradient), the **Seconde couleur** (second colour), **Italique** (italic), **Filets lumineux** (glowing rules), **Espacement des lettres** (letter spacing).
+- *Décor* (background): the **Cadre des images** (picture frame: *Fin, blanc*, *Arrondi, ombré*, *Néon* and its colour); seven new backgrounds, five NASA photos (the ISS above and against the Earth, its solar arrays, the Earth at night, the W40 Butterfly Nebula) and two drawn ones (*Nébuleuse*, *Orbite*).
+- **+ Affiche ISS** (ISS poster): a stylish sheet ready made, NASA background, chrome and neon title, twelve boxes in neon frames. See [The stylish sheet](SatMe-PC-SSTV-sheet#the-stylish-sheet).
+
+<p align="center"><img src="images/pc-planche-affiche.webp" width="100%" alt="The Affiche ISS sheet: « SSTV » in chrome, « SÉRIE » in neon, « 34 » in chrome, twelve boxes in neon frames over the ISS above the Earth; on the right the Titres stylés"></p>
+
 ### SatMe-PC 2026.10.28
 
 [The release page](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.28) — start-up and updates.
@@ -58,6 +69,7 @@ On the main branch, not yet in a version published for the phone. On the PC, the
 - **The IC-9700 transmits from SatMe-PC**: PTT held (one client, 2 s watchdog, time-out), the page's microphone to the rig (USB sound card or network), RF power capped; HTTPS for the page opened from another machine. See [SatMe-PC › The IC-9700 transmitting](SatMe-PC-Settings#the-ic-9700-transmitting).
 - **SSTV**: a picture ends when only FM noise remains; pictures named after the sound that made them (QO-100 when it is the dongle on QO-100); a picture's satellite corrected from the viewer.
 - Fixed: a pass's contacts are no longer drawn on top of each other in the log.
+- **Stylish SSTV sheet** (phone and control desk; on the PC, in the [next SatMe-PC version](#satme-pc-next-version)): **＋ ISS poster**, **Styled titles**, each text's font and effect, the picture frame, seven new backgrounds. See [SSTV](SSTV#sstv-sheet).
 
 <p align="center">
 <img src="images/pc-satme-node.webp" width="100%" alt="SatMe-PC, Station › SatMe-Node: the Pi's health, the board roles, the services with Redémarrer le Pi and Éteindre le Pi, the version, the log">

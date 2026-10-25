@@ -102,8 +102,17 @@ Les modèles sont gardés, prêts pour la série suivante.
 
 **Décor** *(en cours)*, un cinquième onglet :
 
-- **Fond de la planche** : Ciel étoilé, Crépuscule, Abysse, Ardoise, ou quatre images de la NASA (aurore australe et lueur de la Terre vues de l'ISS, lever de soleil orbital, nébuleuse de la Lagune par Hubble) ; ou **votre image**, qui remplit la planche sans être déformée (ce qui dépasse est coupé autour du centre). Un modèle importé garde son propre fond.
+- **Fond de la planche** : Ciel étoilé, Crépuscule, Abysse, Ardoise, Nébuleuse, Orbite, ou neuf images de la NASA (aurore australe et lueur de la Terre vues de l'ISS, lever de soleil orbital, nébuleuse de la Lagune par Hubble, l'ISS au-dessus de la Terre et devant la Terre, ses panneaux solaires, la Terre de nuit, la nébuleuse du Papillon W40 par Spitzer) ; ou **votre image**, qui remplit la planche sans être déformée (ce qui dépasse est coupé autour du centre). Un modèle importé garde son propre fond.
 - **Écussons** : jusqu'à trois (un écusson de mission, un logo de club…), glissés au doigt, pincés ou tirés par leur coin pour changer leur taille. **Enlever le contour** rend transparent le fond uni autour de l'écusson (noir, blanc…) ; un écusson rond est découpé en cercle.
+- **Cadre des images** *(en cours)* : **Aucun**, **Fin, blanc**, **Arrondi, ombré** ou **Néon**, avec sa **Couleur du néon**.
+
+**Planche stylée** *(en cours, après la 20.83)*, comme l'affiche d'une série ARISS :
+
+- **＋ Affiche ISS**, à côté de *Grille* et *Autour du titre* : une planche toute prête — l'ISS au-dessus de la Terre (NASA), « SSTV SÉRIE » en chrome et néon, douze cases au cadre néon, l'indicatif en néon. Le numéro de la série vient du nom de l'événement de la planche : une fois l'événement lié, touchez à nouveau **Série ARISS** dans *Textes › Titres stylés* pour qu'il s'écrive.
+- **Textes › Titres stylés** : **Série ARISS**, **Néon rétro**, **Écusson doré**, **Titre chrome** habillent le titre d'un toucher ; **Titre simple** remet le titre ordinaire. Chaque ligne reste un texte modifiable.
+- Pour le texte choisi : **Police** (SatMe, ou sept polices libres livrées avec SatMe : Orbitron, Exo 2, Audiowide, Russo One, Michroma, Bungee, Monoton), **Effet** (Simple, Contour, Relief, Néon, Chrome, Or, Dégradé), **Seconde couleur** (dégradé, contour), **Italique**, **Filets lumineux**, **Espacement**.
+
+La planche stylée est dessinée de même sur le téléphone et sur le PC : voir [La planche stylée](SatMe-PC-Planche#la-planche-stylée) et ses captures.
 
 ### La planche sur le PC (à partir de la 20.80)
 
@@ -117,6 +126,7 @@ Sur un grand écran, à la souris : les mêmes planches, faites depuis le PC. Ac
 - **Importer un modèle** directement depuis le PC (un JPEG ou un PNG, 25 Mo au plus) : le téléphone trouve ses cases et ses cadres, comme à l'import sur le téléphone.
 - **Télécharger la planche (PNG)** : fabriquée par le téléphone en pleine résolution et enregistrée sur le PC.
 - *(en cours, après la 20.83)* **Images sur la planche** : moins d'images que le modèle, cliquées une à une ou par nombre, la planche ajustée pour qu'elles soient les plus grandes ; **Décor** : un fond (intégré, image NASA ou la vôtre) et jusqu'à trois écussons glissés à la souris, la molette ou le coin pour leur taille, contour enlevé au besoin.
+- *(en cours, après la 20.83)* **+ Affiche ISS** en haut ; **Titres stylés**, la **police** et l'**effet** de chaque texte (Textes) ; le **cadre des images** (Décor).
 
 <p>
 <img src="images/pc-planche-decor.webp" width="74%" alt="La planche dans SatMe-PC, onglet Décor : six images de l'ISS (ARISS, octobre 2026) sur un modèle de douze cases, ajustées en grand, le fond « Lueur de la Terre (NASA, ISS) », l'écusson de l'Expédition 75 placé à gauche, son contour enlevé">
