@@ -62,7 +62,7 @@ Au premier démarrage **après une mise à jour**, une fenêtre **Quoi de neuf**
 
 ### Une nouvelle version
 
-SatMe-PC demande à GitHub, au démarrage puis une fois par jour, la dernière version publiée. Plus récente : un badge discret **⬆ 2026.10.NN** apparaît dans le bandeau, avant le **?**. Un clic ouvre **Nouvelle version … disponible** : ses nouveautés, **La page de la version** (sur GitHub) et le bon fichier — `satme-pc-windows.msi` sous Windows (fermer SatMe-PC, lancer l'installateur), `satme-pc.tar` sous Linux (relancer `bash installe-satme.sh`, ou décompresser le tar à la place de l'ancien) ; les réglages restent. **Masquer** cache le badge pour cette version, dans ce navigateur.
+SatMe-PC demande à GitHub, au démarrage puis une fois par jour, la dernière version publiée. Plus récente : la fenêtre **Nouvelle version … disponible** s'ouvre d'elle-même, une fois par version et par navigateur, et un badge discret **⬆ 2026.10.NN** reste dans le bandeau, avant le **?**. Un clic sur le badge rouvre **Nouvelle version … disponible** : ses nouveautés, **La page de la version** (sur GitHub) et le bon fichier — `satme-pc-windows.msi` sous Windows (fermer SatMe-PC, lancer l'installateur), `satme-pc.tar` sous Linux (relancer `bash installe-satme.sh`, ou décompresser le tar à la place de l'ancien) ; les réglages restent. **Masquer** cache la fenêtre et le badge pour cette version, dans ce navigateur.
 
 **Rien n'est téléchargé ni installé tout seul.** Pour ne plus rien demander à GitHub : décocher *Réglages › Démarrage › Mise à jour › Vérifier les mises à jour* ; **Vérifier maintenant** redemande tout de suite.
 

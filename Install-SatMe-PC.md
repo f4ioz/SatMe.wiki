@@ -118,7 +118,7 @@ The options come from the startup file (*Réglages › Démarrage*): no need for
 
 ## Portable SatMe-PC (on a USB stick)
 
-A **`donnees`** folder beside the program, and SatMe-PC keeps **all its settings and files** there (log, journal, recordings, pictures, startup options); **nothing is written elsewhere** on the PC. Ideal on a USB stick.
+A **`donnees`** folder beside the program, and SatMe-PC keeps **all its settings and files** there (log, journal, recordings, pictures, startup options); **nothing is written elsewhere** on the PC. Ideal on a USB stick. The page's header then shows **Portable** (hover: the data folder).
 
 - **Linux**: unpack `satme-pc.tar` on the stick, then make `satme/donnees`, beside `bin` and `lib`; start `satme/bin/satme`. The PC needs Java (step 1).
   ```

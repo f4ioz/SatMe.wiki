@@ -62,7 +62,7 @@ At the first start **after an update**, a **Quoi de neuf** window (what's new) s
 
 ### A new version
 
-SatMe-PC asks GitHub, at start and then once a day, for the latest published version. Newer: a discreet **⬆ 2026.10.NN** badge appears in the header, before the **?**. A click opens **Nouvelle version … disponible** (new version available): its notes, **La page de la version** (the release page on GitHub) and the right file — `satme-pc-windows.msi` on Windows (close SatMe-PC, run the installer), `satme-pc.tar` on Linux (run `bash installe-satme.sh` again, or unpack the tar over the old one); the settings stay. **Masquer** (hide) hides the badge for that version, in this browser.
+SatMe-PC asks GitHub, at start and then once a day, for the latest published version. Newer: the **Nouvelle version … disponible** (new version available) window opens by itself, once per version and per browser, and a discreet **⬆ 2026.10.NN** badge stays in the header, before the **?**. A click on the badge opens again **Nouvelle version … disponible** (new version available): its notes, **La page de la version** (the release page on GitHub) and the right file — `satme-pc-windows.msi` on Windows (close SatMe-PC, run the installer), `satme-pc.tar` on Linux (run `bash installe-satme.sh` again, or unpack the tar over the old one); the settings stay. **Masquer** (hide) hides the window and the badge for that version, in this browser.
 
 **Nothing is downloaded or installed by itself.** To ask GitHub nothing more: untick *Réglages › Démarrage › Mise à jour › Vérifier les mises à jour*; **Vérifier maintenant** (check now) asks again at once.
 

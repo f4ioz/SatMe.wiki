@@ -110,15 +110,28 @@ Four tabs on the right:
 4. **Three speeds**, each with its slider: **Hors passage** (outside the passes; continuous time; ×1000 by default), **Pendant le passage** (during a pass; ×20), **Image ou contact** (on a picture or a contact; ×3: it slows down on an SSTV picture coming in or a contact). It goes from one to the next smoothly, without a jolt. With passes in a row, **Pause entre passages** (pause between passes; 0.5 to 6 s, 1.6 s by default) takes the place of *Hors passage*.
 5. *l'image SSTV qui arrive* (the SSTV picture coming in): the picture large over the globe, away from the satellite, drawn as it is received. *vignettes des images* (thumbnails): the pictures received, small, under the timeline.
 6. **The timeline**: the passes end to end (the hours between them left out), the pictures in orange; a click goes to that moment of the session.
+7. **Two zooms**: **Zoom hors passage** (outside the passes, from afar, ×0.9 by default) and **Zoom passage** (in a pass, near, ×1.8). The camera comes near smoothly before the AOS and goes away after the LOS, at any speed; with passes in a row, it goes away during the pause and comes back. The **wheel** on the globe sets the zoom of the moment.
+8. **Satellites en plus** (more satellites; right column): tick favourites, they go round the globe too, quieter than the session's (a light and their name), with *leurs taches au sol* (their footprints) as an option. Their positions come from today's orbits.
 
 **From a pass**: in *Fabriquer › Éléments du rapport*, when the pass has an SSTV event, **▶ Animer la session de l'événement** (play the event's session) opens the session of its satellite and its days, and plays it.
 
-**The session's video** (the right column): a title, the **size**, the **format** (16:9 or 3:4), the same options as a pass's video (*Ouvrir sur un titre*, *Finir sur un bilan*, the SSTV picture, the station's record, the S-meter, the RX frequency, the callsign and locator, the thumbnails), **Taille des textes de la vidéo** (the video's text size), then **🎬 Vidéo de la session** (ffmpeg needed). The video, without sound: the **opening card** (the title, or the satellite and the dates, the passes and the pictures, the station), the passes one by one on the globe as it is framed, between two a **card of the next pass** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») while the globe turns, and to finish the **mosaic** of the session's pictures with the time each was received. The video follows the session's **three speeds**: fast outside the passes, slower in a pass, slowly on a picture (seen being drawn) or a recorded contact.
+**The session is a small video editor**: what you set on the page (globe style, cities, names, details, framing, speeds, zooms, more satellites, SSTV picture, texts) is what the file shows.
+
+**The session's video** (the right column): a title, the **size**, the **format** (16:9 or 3:4), the same options as a pass's video (*Ouvrir sur un titre*, *Finir sur un bilan*, the SSTV picture, the station's record, the S-meter, the RX frequency, the callsign and locator, the thumbnails), **Taille des textes de la vidéo** (the video's text size), **Avec le son de l'enregistrement** (with the recording's sound), then the same files as a pass:
+
+- **🎬 Vidéo de la session** (MP4, ffmpeg needed);
+- **GIF animé**: the session in fewer frames, looping;
+- **Image de ce moment**: the moment shown, as a PNG;
+- **Son (WAV)**: the video's sound track.
+
+**With the sound**: a contact heard (its pass has a recording) plays **in real time**, on the page as in the video, and the video has its sound; the rest is silent. The video: the **opening card** (the title, or the satellite and the dates, the passes and the pictures, the station), the passes one by one on the globe as it is framed, between two a **card of the next pass** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») while the globe turns, and to finish the **mosaic** of the session's pictures with the time each was received. The video follows the session's **three speeds**: fast outside the passes, slower in a pass, slowly on a picture (seen being drawn) or a recorded contact.
 
 <p align="center">
 <img src="images/pc-video-globe.webp" width="49%" alt="A frame of a session's video in the globe view: the ISS above Europe, the contact F5XYZ, the capitals in red; the caption: 17:44:02 CEST, AOS + 4:02, AOS 17:40:00, TCA 17:45 (max 65°), LOS 17:50:00, Passage 12 / 150, 37 images reçues, the S-meter">
 <img src="images/pc-video-session-mosaique.webp" width="49%" alt="The end of a session's video: « Session SSTV · ISS », three passes, three pictures received, as a mosaic with their time of reception">
 </p>
+
+<p align="center"><img src="images/pc-video-session-compagnons.webp" width="70%" alt="Picture of a moment of a session: the ISS above Europe, pass zoom, SO-50 and JO-97 going round too with their footprints, the SSTV picture at the top left, the caption AOS + 5:25, Passage 2 / 4, 7 images reçues"></p>
 
 ### Fabriquer: sound, picture, video, GIF, pass file
 

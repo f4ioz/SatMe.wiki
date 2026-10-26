@@ -110,15 +110,28 @@ Quatre onglets à droite :
 4. **Trois vitesses**, chacune avec son curseur : **Hors passage** (temps continu ; ×1000 d'origine), **Pendant le passage** (×20), **Image ou contact** (×3 : on ralentit sur une image SSTV qui arrive ou un contact). On passe de l'une à l'autre en douceur, sans à-coup. En passages enchaînés, **Pause entre passages** (de 0,5 à 6 s ; 1,6 s d'origine) remplace *Hors passage*.
 5. *l'image SSTV qui arrive* : l'image en grand sur le globe, à l'opposé du satellite, qui se dessine pendant qu'elle est reçue. *vignettes des images* : les images reçues, en petit, sous la frise.
 6. **La frise** : les passages bout à bout (les heures entre eux retirées), les images en orange ; un clic va à ce moment de la session.
+7. **Deux zooms** : **Zoom hors passage** (de loin, ×0,9 d'origine) et **Zoom passage** (de près, ×1,8). La caméra se rapproche en douceur avant l'AOS et s'éloigne après le LOS, à toutes les vitesses ; en passages enchaînés, elle s'éloigne pendant la pause et revient. La **molette** sur le globe règle le zoom du moment.
+8. **Satellites en plus** (colonne de droite) : coche des favoris, ils tournent aussi autour du globe, plus discrets que celui de la session (une lumière et leur nom), avec *leurs taches au sol* en option. Leurs positions viennent des orbites d'aujourd'hui.
 
 **Depuis un passage** : dans *Fabriquer › Éléments du rapport*, quand le passage a un événement SSTV, **▶ Animer la session de l'événement** ouvre la session de son satellite et de ses jours, et la lance.
 
-**La vidéo de la session** (colonne de droite) : un titre, la **taille**, le **format** (16:9 ou 3:4), les mêmes options que la vidéo d'un passage (*Ouvrir sur un titre*, *Finir sur un bilan*, l'image SSTV, la fiche de la station, le S-mètre, la fréquence RX, l'indicatif et le locator, les vignettes), **Taille des textes de la vidéo**, puis **🎬 Vidéo de la session** (il faut ffmpeg). La vidéo, sans son : la **carte d'ouverture** (le titre, ou le satellite et les dates, les passages et les images, la station), les passages un à un sur le globe tel qu'il est cadré, entre deux une **carte du passage suivant** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») pendant que le globe tourne, et pour finir la **mosaïque** des images de la session avec leur heure de réception. La vidéo suit les **trois vitesses** de la session : vite hors des passages, moins vite pendant un passage, lentement sur une image (on la voit se dessiner) ou un contact enregistré.
+**La session est un petit éditeur vidéo** : ce que tu règles sur la page (style du globe, villes, noms, détails, cadrage, vitesses, zooms, satellites en plus, image SSTV, textes) est ce que montre le fichier.
+
+**La vidéo de la session** (colonne de droite) : un titre, la **taille**, le **format** (16:9 ou 3:4), les mêmes options que la vidéo d'un passage (*Ouvrir sur un titre*, *Finir sur un bilan*, l'image SSTV, la fiche de la station, le S-mètre, la fréquence RX, l'indicatif et le locator, les vignettes), **Taille des textes de la vidéo**, **Avec le son de l'enregistrement**, puis les mêmes fichiers qu'un passage :
+
+- **🎬 Vidéo de la session** (MP4, il faut ffmpeg) ;
+- **GIF animé** : la session en moins d'images, en boucle ;
+- **Image de ce moment** : le moment affiché, en PNG ;
+- **Son (WAV)** : la bande son de la vidéo.
+
+**Avec le son** : un contact entendu (son passage a un enregistrement) passe **en temps réel**, sur la page comme dans la vidéo, et la vidéo a son son ; le reste est muet. La vidéo : la **carte d'ouverture** (le titre, ou le satellite et les dates, les passages et les images, la station), les passages un à un sur le globe tel qu'il est cadré, entre deux une **carte du passage suivant** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») pendant que le globe tourne, et pour finir la **mosaïque** des images de la session avec leur heure de réception. La vidéo suit les **trois vitesses** de la session : vite hors des passages, moins vite pendant un passage, lentement sur une image (on la voit se dessiner) ou un contact enregistré.
 
 <p align="center">
 <img src="images/pc-video-globe.webp" width="49%" alt="Une image de la vidéo d'une session en vue Globe : l'ISS au-dessus de l'Europe, le contact F5XYZ, les capitales en rouge ; la légende : 17:44:02 CEST, AOS + 4:02, AOS 17:40:00, TCA 17:45 (max 65°), LOS 17:50:00, Passage 12 / 150, 37 images reçues, le S-mètre">
 <img src="images/pc-video-session-mosaique.webp" width="49%" alt="La fin de la vidéo d'une session : « Session SSTV · ISS », trois passages, trois images reçues, en mosaïque avec leur heure de réception">
 </p>
+
+<p align="center"><img src="images/pc-video-session-compagnons.webp" width="70%" alt="Image de ce moment d'une session : l'ISS au-dessus de l'Europe, zoom passage, SO-50 et JO-97 qui tournent aussi avec leur tache au sol, l'image SSTV en haut à gauche, la légende AOS + 5:25, Passage 2 / 4, 7 images reçues"></p>
 
 ### Fabriquer : son, image, vidéo, GIF, fichier de passage
 

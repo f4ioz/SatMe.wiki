@@ -118,7 +118,7 @@ Les options viennent du fichier de démarrage (*Réglages › Démarrage*) : pas
 
 ## SatMe-PC portable (sur une clé USB)
 
-Un dossier **`donnees`** à côté du programme, et SatMe-PC y garde **tous ses réglages et fichiers** (carnet, journal, enregistrements, images, options de démarrage) ; **rien n'est écrit ailleurs** sur le PC. Idéal sur une clé USB.
+Un dossier **`donnees`** à côté du programme, et SatMe-PC y garde **tous ses réglages et fichiers** (carnet, journal, enregistrements, images, options de démarrage) ; **rien n'est écrit ailleurs** sur le PC. Idéal sur une clé USB. Le bandeau de la page affiche alors **Portable** (au survol : le dossier des données).
 
 - **Linux** : décompresser `satme-pc.tar` sur la clé, puis créer `satme/donnees`, à côté de `bin` et `lib` ; lancer `satme/bin/satme`. Le PC doit avoir Java (étape 1).
   ```
