@@ -90,7 +90,7 @@ La page a quatre parties fixes :
 | **5** | **Carnet** | Carnet, Journal, Planche |
 | **6** | **Station** | Montage, SDR, Son, SatMe-Node, Réglages |
 
-Chaque espace rouvre son dernier onglet. **Avions**, **Navires** et **Sondes** n'apparaissent que cochés dans *Réglages › Ma station › Fonctions non satellite*. Le **Journal** et la **Planche** sont des pages à part (`/journal`, `/planche`) dans le même cadre : le rail y ramène aux autres onglets. Chaque onglet a aussi son adresse (`http://localhost:8090/#sstv`, `#agenda`…), à mettre en favori. Sur un écran étroit (téléphone), le rail devient une barre en bas.
+Chaque espace rouvre son dernier onglet. **Avions**, **Navires** et **Sondes** n'apparaissent que cochés dans *Réglages › Modules*. Le **Journal** et la **Planche** sont des pages à part (`/journal`, `/planche`) dans le même cadre : le rail y ramène aux autres onglets. Chaque onglet a aussi son adresse (`http://localhost:8090/#sstv`, `#agenda`…), à mettre en favori. Sur un écran étroit (téléphone), le rail devient une barre en bas.
 
 ### Le bandeau
 

@@ -4,7 +4,7 @@
 
 ← [Guide SatMe-PC](SatMe-PC-fr) · *Octobre 2026*
 
-La carte commune, sans Internet ; l'ADS-B (1090 MHz) et la diffusion par avions ; l'AIS (162 MHz) ; la météo spatiale de la NOAA. Avions et navires sont des fonctions *hors satellites*, montrées seulement une fois cochées (*Réglages › Ma station › Fonctions non satellite*). Tout est en réception.
+La carte commune, sans Internet ; l'ADS-B (1090 MHz) et la diffusion par avions ; l'AIS (162 MHz) ; la météo spatiale de la NOAA. Avions et navires sont des fonctions *hors satellites*, montrées seulement une fois cochées (*Réglages › Modules*). Tout est en réception.
 
 ## La carte
 
@@ -16,7 +16,7 @@ La carte commune, **sans Internet** (le trait de côte que SatMe porte). Couches
 
 ## Avions (ADS-B)
 
-**Où** : espace **Ciel** › **Avions** (montré seulement si *Réglages › Ma station › Fonctions non satellite › Avions* est coché).
+**Où** : espace **Ciel** › **Avions** (montré seulement si *Réglages › Modules › Avions* est coché).
 
 L'onglet **Avions** reçoit l'**ADS-B** à 1090 MHz (2 MS/s), coupé tant qu'on ne clique pas **Recevoir**. Réception seulement.
 
@@ -29,7 +29,7 @@ L'onglet **Avions** reçoit l'**ADS-B** à 1090 MHz (2 MS/s), coupé tant qu'on 
 
 ## Navires (AIS)
 
-**Où** : espace **Ciel** › **Navires** (montré seulement si *Fonctions non satellite › Navires* est coché).
+**Où** : espace **Ciel** › **Navires** (montré seulement si *Réglages › Modules › Navires* est coché).
 
 L'onglet **Navires** reçoit l'**AIS** à 162 MHz, coupé tant qu'on ne clique pas **Recevoir**. Réception seulement.
 

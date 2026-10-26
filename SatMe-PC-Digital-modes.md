@@ -94,6 +94,6 @@ What the station hears in SSB or FM — the sound card, the SDR dongle's sound, 
 
 ## Radiosondes
 
-**Where**: workspace **Ciel** › **Sondes** (shown only if *Réglages › Ma station › Fonctions non satellite › Sondes* is ticked). The dongle receives in narrow FM, at the model's bandwidth (naming it tightens the filter: a few dB on a distant sonde). The frequency (**−10 k**, **+10 k**, or in kHz then **Aller**), the **Modèle** (model), **Démarrer** / **Arrêter** (start / stop); **Recentrer sur le signal** (re-centre on the signal; *toutes les 2 s*, every 2 s); the **lâchers près d'ici** (launches near here; a click sets its frequency; times in UTC); the flight on a map, **GPX**, **KML**, **Oublier le vol** (forget the flight).
+**Where**: workspace **Ciel** › **Sondes** (shown only if *Réglages › Modules › Sondes* is ticked). The dongle receives in narrow FM, at the model's bandwidth (naming it tightens the filter: a few dB on a distant sonde). The frequency (**−10 k**, **+10 k**, or in kHz then **Aller**), the **Modèle** (model), **Démarrer** / **Arrêter** (start / stop); **Recentrer sur le signal** (re-centre on the signal; *toutes les 2 s*, every 2 s); the **lâchers près d'ici** (launches near here; a click sets its frequency; times in UTC); the flight on a map, **GPX**, **KML**, **Oublier le vol** (forget the flight).
 
 <p align="center"><img src="images/pc-sondes.webp" width="60%" alt="Radiosondes: nearby launches, the flight on a map"></p>

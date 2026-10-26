@@ -4,7 +4,7 @@
 
 ← [Guide SatMe-PC](SatMe-PC-fr) · *Octobre 2026*
 
-L'espace **Carnet** (touche **5**) : le carnet de trafic avec la station en direct, le journal des passages rejoués avec leur son (sur le ciel, la carte ou le globe ; vidéo, GIF, rapport ; plusieurs passages à la suite en **session**), et les passages venus du téléphone. La planche SSTV a sa page : [Planche SSTV](SatMe-PC-Planche).
+L'espace **Carnet** (touche **5**) : le carnet de trafic avec la station en direct, le journal des passages rejoués avec leur son (sur le ciel, la carte ou le globe ; un passage ou plusieurs dans le même éditeur ; vidéo, GIF, son, rapport), et les passages venus du téléphone. La planche SSTV a sa page : [Planche SSTV](SatMe-PC-Planche).
 
 ## Le carnet
 
@@ -73,7 +73,7 @@ Trois vues à droite : **Station en direct**, **Contacts**, **🏆 Records**.
 
 - **Ciel** | **Carte** : le passage sur le ciel (prévu en pointillés, fait en cyan, les images SSTV en orange), ou sur la carte (trace prévue en pointillés, partie suivie en plein, empreinte, chaque contact sur la trace à son moment et à son carré ; glisser, molette, double-clic : tout le passage). La carte charge les tuiles OpenStreetMap (gardées 30 jours). **Globe** : le passage autour de la Terre, voir [La vue Globe](#la-vue-globe).
 - **Le moment** (à droite) : l'heure, Az / El, la fréquence RX, le **S-mètre** lu par le CAT (IC-9700, IC-9100, IC-910H, TS-2000), l'image SSTV qui arrive, la fiche de la station contactée.
-- **▶ Lecture** / **⏸ Pause**, **−10 s**, **+10 s**, **Vitesse** ×1 / ×2 / ×4, *Lecture accélérée* (rapide et muette là où rien n'est consigné ni entendu). Sans enregistrement, le rejeu va dix fois plus vite.
+- **▶ Lecture** / **⏸ Pause**, **−10 s**, **+10 s**, **Vitesse** ×1 / ×2 / ×4, *Lecture accélérée* (rapide et muette là où rien n'est consigné ni entendu). Le rejeu suit le rythme réglé dans *Options* : ×20 dans le passage, temps réel avec le son là où un contact est entendu (voir [Un passage ou plusieurs](#un-passage-ou-plusieurs--le-même-éditeur)).
 - **La frise** sous le rejeu : clic = aller à ce moment, **glisser** = choisir un morceau, molette = zoomer, double-clic = tout le passage ; **Espace** lecture / pause, **← →** ±5 s (**Maj** : ±30 s).
 - **Rapport du passage** (lien dans l'en-tête du passage) : voir plus bas.
 - **Supprimer** (en rose, dans l'en-tête du passage) : après confirmation (« Supprimer du journal le passage ISS · … ? Ses enregistrements, ses images SSTV et ses contacts du carnet restent. »), **seule l'entrée du journal** est retirée ; les enregistrements, les images SSTV et les contacts du carnet restent où ils sont.
@@ -81,11 +81,39 @@ Trois vues à droite : **Station en direct**, **Contacts**, **🏆 Records**.
 Quatre onglets à droite :
 
 - **Moments** : chaque contact, trame APRS, image SSTV, à son heure (un clic y va) ; **Choisir ce morceau** prend le moment entier ; puis les **Enregistrements** (⤓) et le **Journal Doppler / CAT (CSV)** du passage.
-- **Rejeu** : la lecture accélérée et sa vitesse (×5 à ×50), commencer N s avant un contact, continuer N s après, ralentir sur l'activité entendue ; **Afficher** : l'image SSTV qui arrive, la fiche de la station, le S-mètre, la fréquence RX, mon indicatif et mon locator sur la carte. **Ce que tu changes ici est gardé dans ce navigateur** ; le reste suit les réglages du journal de la station (qui, eux, ne changent pas) : une option jamais touchée prend la valeur de la station, même si celle-ci change ensuite.
+- **Options** : avant et après le passage, les vitesses, la lecture accélérée (commencer N s avant un contact, continuer N s après, ralentir sur l'activité entendue), le globe (zooms, satellites en plus) ; voir [Un passage ou plusieurs](#un-passage-ou-plusieurs--le-même-éditeur). **Afficher** : l'image SSTV qui arrive, la fiche de la station, le S-mètre, la fréquence RX, mon indicatif et mon locator sur la carte. **Ce que tu changes ici est gardé dans ce navigateur** ; le reste suit les réglages du journal de la station (qui, eux, ne changent pas) : une option jamais touchée prend la valeur de la station, même si celle-ci change ensuite.
 - **Fabriquer** (voir plus bas).
 - **Ajouter** : **un contact, à son heure** (indicatif prédit et QRZ, carré, mode — *auto (selon le passage)* —, RS, commentaire, l'heure du rejeu en pause ; **Ajouter** ou Entrée : il va au carnet ; s'il est refusé, la vraie raison est dite — « Pas ajouté (il faut un indicatif). », « (satellite absent du catalogue actuel…) », « (le carnet n'a pas pris ce contact) ») ; **un son** (WAV ou MP3, son début ; 400 Mo au plus) ; **des images** (PNG ou JPEG, reçues à…, leur mode).
 
 **+ Passage** (en haut) : un passage fait de rien — le **Satellite**, le **Passage** (ceux des 7 derniers jours, ou *autres heures…* : début et fin à la main), **Créer le passage** ; puis son enregistrement, ses images et ses contacts dans *Ajouter*. Un passage se supprime du journal par **Supprimer** dans son en-tête (voir plus haut).
+
+### Un passage ou plusieurs : le même éditeur
+
+Un passage ouvert, c'est une session d'**un** passage ; une session en regroupe plusieurs. **Un seul éditeur** pour les deux : même aperçu, mêmes onglets (**Moments**, **Options**, **Fabriquer**, **Ajouter**), mêmes réglages, mêmes fichiers.
+
+<p align="center"><img src="images/pc-journal-916.webp" width="100%" alt="Journal : l'éditeur sur quatre passages de l'ISS (22 au 25 octobre 2026), vue Globe au format téléphone 9:16, le cadre du fichier dessiné sur l'aperçu ; en tête Ouvrir seul ; à droite la mosaïque SSTV et l'onglet Fabriquer (Taille de la vidéo, Vue Globe, Format téléphone 9:16)"></p>
+
+- **🌍 Plusieurs passages** (en tête d'un passage) : l'éditeur sur les passages de son satellite, de la veille au lendemain.
+- **Ouvrir seul** (en tête, quand il y en a plusieurs) : le passage affiché, à part.
+- **Le ciel et la carte** montrent les passages l'un après l'autre ; **le globe**, tous ensemble. Au-dessus de la frise, une bande avec tous les passages bout à bout : un clic y va.
+- Le moment, les moments, le son, les versions SSTV et les éléments du rapport sont ceux du **passage affiché**.
+- **L'aperçu est le fichier** : la page joue aux vitesses de la vidéo et montre ce qui est coché pour elle (RX, S-mètre, fiche du correspondant, carte d'ouverture, carte du passage suivant, mosaïque).
+
+**Options** (gardé dans ce navigateur) :
+
+- **Avant et après le passage** : **Commencer avant l'AOS** et **Finir après le LOS** (0 à 30 min ; 30 s d'origine). Avec quelques minutes, on voit le satellite arriver sur le globe, puis repartir. Sur la page comme dans les fichiers.
+- **Vitesses**, le rythme : **Pendant le passage** (×20 d'origine), **Image ou contact** (lent : l'image SSTV se dessine), **Enchaînement** (passages enchaînés avec une pause, ou temps continu à la vitesse **Hors passage** ; ne sert qu'à plusieurs passages). On passe de l'une à l'autre en douceur ; la lecture ralentit à l'approche d'un passage ou d'une image.
+- **Avec le son** : là où un contact est entendu, le temps passe **en temps réel**, avec l'enregistrement. Pour écouter **tout** le passage : *Pendant le passage* à **×1**.
+- **Lecture accélérée** : normale autour de ce qui est consigné ou entendu, rapide et muette ailleurs. Elle remplace ces vitesses dans les passages.
+- **Deux zooms** pour le globe : **Zoom hors passage** (de loin) et **Zoom passage** (de près). La caméra passe de l'un à l'autre en douceur avant l'AOS et après le LOS.
+- **Satellites en plus** : des favoris qui tournent aussi autour du globe, avec *leurs taches au sol* en option.
+
+**Fabriquer** :
+
+- **Format** : **écran (16:9)** ou **téléphone (9:16)**, le plein écran d'un téléphone debout. Le **cadre** du fichier est dessiné sur l'aperçu.
+- L'**image SSTV** et les **incrustations** du rapport se placent dans le cadre **à la souris ou au doigt** : glisser pour déplacer, le coin ou la molette pour la taille. La vidéo, le GIF et l'image les reprennent à la même place, dans les deux formats.
+- **Exports**, d'un passage ou de plusieurs : **vidéo MP4** avec le son des contacts (il faut ffmpeg), **GIF animé**, **image du moment** (PNG), **son WAV** (les enregistrements des passages bout à bout, une seconde entre deux), **fichiers des passages** (à plusieurs : un par passage, réunis dans un **ZIP**).
+- Le tout, ou **le morceau choisi** sur la frise (en temps réel, avec son son).
 
 ### La vue Globe
 
@@ -98,7 +126,7 @@ Quatre onglets à droite :
 
 ### Session : plusieurs passages animés
 
-**🌍 Session** (en haut, à côté de *+ Passage*) : tous les passages d'un satellite entre deux dates, animés à la suite sur le globe, avec les images SSTV qui arrivent une à une.
+**🌍 Session** (en haut, à côté de *+ Passage*) : l'éditeur sur tous les passages d'un satellite entre deux dates, animés à la suite (tous ensemble sur le globe, l'un après l'autre sur le ciel ou la carte), avec les images SSTV qui arrivent une à une.
 
 <p align="center"><img src="images/pc-journal-session.webp" width="100%" alt="Journal, Session : ISS du 20 au 26 octobre 2026, quatre passages et douze images ; le globe en dessin animé, l'image SSTV qui arrive, le bandeau (passage 1 / 4, AOS, TCA, LOS, AOS + 3:06) ; dessous Passages enchaînés, les curseurs de vitesse, la frise et une vignette ; à droite La vidéo de la session"></p>
 
@@ -115,14 +143,15 @@ Quatre onglets à droite :
 
 **Depuis un passage** : dans *Fabriquer › Éléments du rapport*, quand le passage a un événement SSTV, **▶ Animer la session de l'événement** ouvre la session de son satellite et de ses jours, et la lance.
 
-**La session est un petit éditeur vidéo** : ce que tu règles sur la page (style du globe, villes, noms, détails, cadrage, vitesses, zooms, satellites en plus, image SSTV, textes) est ce que montre le fichier.
+**L'aperçu est le fichier** : ce que tu règles sur la page (style du globe, villes, noms, détails, cadrage, marges, vitesses, zooms, satellites en plus, image SSTV, incrustations, textes) est ce que montre le fichier.
 
-**La vidéo de la session** (colonne de droite) : un titre, la **taille**, le **format** (16:9 ou 3:4), les mêmes options que la vidéo d'un passage (*Ouvrir sur un titre*, *Finir sur un bilan*, l'image SSTV, la fiche de la station, le S-mètre, la fréquence RX, l'indicatif et le locator, les vignettes), **Taille des textes de la vidéo**, **Avec le son de l'enregistrement**, puis les mêmes fichiers qu'un passage :
+**La vidéo de la session** (onglet *Fabriquer*) : un titre, la **taille**, le **format** (écran 16:9 ou téléphone 9:16), les mêmes options que la vidéo d'un passage (*Ouvrir sur un titre*, *Finir sur un bilan*, l'image SSTV, la fiche de la station, le S-mètre, la fréquence RX, l'indicatif et le locator, les vignettes), **Taille des textes de la vidéo**, **Avec le son de l'enregistrement**, puis les mêmes fichiers qu'un passage :
 
 - **🎬 Vidéo de la session** (MP4, il faut ffmpeg) ;
 - **GIF animé** : la session en moins d'images, en boucle ;
 - **Image de ce moment** : le moment affiché, en PNG ;
-- **Son (WAV)** : la bande son de la vidéo.
+- **Son (WAV)** : les enregistrements des passages bout à bout ;
+- **Fichier du passage** : un par passage, réunis dans un ZIP.
 
 **Avec le son** : un contact entendu (son passage a un enregistrement) passe **en temps réel**, sur la page comme dans la vidéo, et la vidéo a son son ; le reste est muet. La vidéo : la **carte d'ouverture** (le titre, ou le satellite et les dates, les passages et les images, la station), les passages un à un sur le globe tel qu'il est cadré, entre deux une **carte du passage suivant** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») pendant que le globe tourne, et pour finir la **mosaïque** des images de la session avec leur heure de réception. La vidéo suit les **trois vitesses** de la session : vite hors des passages, moins vite pendant un passage, lentement sur une image (on la voit se dessiner) ou un contact enregistré.
 
@@ -137,17 +166,17 @@ Quatre onglets à droite :
 
 <p align="center">
 <img src="images/pc-journal.webp" width="49%" alt="Journal des passages : un passage de l'ISS rejoué sur la carte">
-<img src="images/pc-journal-cadre.webp" width="49%" alt="Une vidéo 3:4 : le cadre du fichier sur la carte, la légende dessous">
+<img src="images/pc-journal-cadre.webp" width="49%" alt="Le cadre du fichier dessiné sur la carte, la légende dessous">
 </p>
 
 1. **Le morceau choisi** (glissé sur la frise, ou *Choisir ce morceau* ; avec un **titre** : « QSO EA4XYZ ») ou **Le passage entier**.
-2. **Taille de la vidéo** (480, 720 ou 1080 px), **Vue** *Ciel*, *Carte* ou *Globe*, **Format** *écran (16:9)* ou *téléphone (3:4)*. **Le cadre du fichier est dessiné sur le rejeu** : ce qui est dans le cadre est ce que montre le fichier, la légende en bas. En *Globe*, l'image, le GIF et la vidéo montrent le globe là où il est placé, avec ses choix.
-3. Options : *Ouvrir sur un titre*, *Finir sur un bilan (passage entier)*, *Avec le son de l'enregistrement*, *Accélérée comme le rejeu*, *Fichier du passage avec ses contacts* (cochée ou non d'après le réglage du journal de la station ; **décochée, le fichier du passage part sans les contacts**).
-4. **Son (WAV)**, **Image de ce moment**, **Vidéo**, **GIF animé** ou **Fichier du passage (.zip)** ; puis **⤓ Télécharger** (fichiers `SatMe_<SAT>_<date>Z_<titre>.mp4`… dans `exports/` ; l'**Image de ce moment** porte l'heure du moment montré et, sans titre, finit en `…_moment.png`). La vidéo demande **ffmpeg**.
+2. **Taille de la vidéo** (480, 720 ou 1080 px), **Vue** *Ciel*, *Carte* ou *Globe*, **Format** *écran (16:9)* ou *téléphone (9:16)* (le téléphone lui-même fait ses fichiers en 3:4). **Le cadre du fichier est dessiné sur le rejeu** : ce qui est dans le cadre est ce que montre le fichier, la légende en bas. En *Globe*, l'image, le GIF et la vidéo montrent le globe là où il est placé, avec ses choix.
+3. Options : *Ouvrir sur un titre*, *Finir sur un bilan (passage entier)*, *Avec le son de l'enregistrement*, *Lecture accélérée, comme l'aperçu*, *Fichier du passage avec ses contacts* (cochée ou non d'après le réglage du journal de la station ; **décochée, le fichier du passage part sans les contacts**).
+4. **Son (WAV)**, **Image de ce moment**, **Vidéo**, **GIF animé** ou **Fichier du passage (.zip)** (à plusieurs passages : un par passage, dans un ZIP) ; puis **⤓ Télécharger** (fichiers `SatMe_<SAT>_<date>Z_<titre>.mp4`… dans `exports/` ; l'**Image de ce moment** porte l'heure du moment montré et, sans titre, finit en `…_moment.png`). La vidéo demande **ffmpeg**.
 
 **La légende des vidéos** : la **Taille des textes de la vidéo** se règle d'un curseur (×0,6 à ×2,5) ; elle donne l'AOS, la TCA et le LOS du passage et l'heure par rapport à lui (« AOS + 4:02 »), à l'heure locale ou en UTC comme le journal (le réglage d'heure de *Réglages › Ma station*).
 
-**L'image SSTV de la vidéo, à la souris** : quand *l'image SSTV qui arrive* est cochée, un cadre orange pointillé (« Image SSTV de la vidéo ») apparaît au survol du rejeu : le **glisser** pour la déplacer, tirer son **coin** (ou la **molette**) pour sa taille (4:3, de 15 à 90 % de la largeur). Elle est gardée par la station et reprise telle quelle par l'image, le GIF et la vidéo, en 16:9 comme en 3:4. **Auto** la remet à sa place d'origine : en haut, dans le coin opposé au satellite.
+**L'image SSTV de la vidéo, à la souris** : quand *l'image SSTV qui arrive* est cochée, un cadre orange pointillé (« Image SSTV de la vidéo ») apparaît au survol du rejeu : le **glisser** pour la déplacer, tirer son **coin** (ou la **molette**) pour sa taille (4:3, de 15 à 90 % de la largeur). Elle est gardée par la station et reprise telle quelle par l'image, le GIF et la vidéo, en 16:9 comme en 9:16. Au doigt aussi, sur une tablette. **Auto** la remet à sa place d'origine : en haut, dans le coin opposé au satellite.
 
 <p align="center"><img src="images/pc-journal-sstv.webp" width="100%" alt="Journal : un passage de l'ISS du 24 octobre 2026 rejoué sur le ciel, l'image SSTV qui arrive en haut à droite du rejeu et dans le moment, le S-mètre S8, les trois images SSTV dans Moments, la frise avec les images en orange"></p>
 

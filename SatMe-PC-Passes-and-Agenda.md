@@ -34,6 +34,16 @@ The **Ciel** workspace (key **1**): the passes, the followed satellite and its D
 
 **The rig follows at once**: changing the followed satellite retunes the rig on CAT immediately (to the middle of a linear transponder's band). *Régler le poste même quand le satellite n'est pas visible* (tune the rig even when the satellite is not visible; Réglages › Poste et rotor, unticked by default) tunes it before AOS — tuning only, never transmission. **The knob** (USB, or the mouse wheel on the RX/TX frequencies) tunes; see [the USB knob](SatMe-PC-Settings#the-usb-volume-knob-vfo).
 
+### The layout your way
+
+With the mouse, or a finger on a tablet. Kept in this browser.
+
+- **Fold a panel**: a click on its title (▾).
+- **The handles**: the one between two columns widens them; the one under the sky, the map or the globe makes it taller. Double-click: the original size. The arrow keys too.
+- **⤢** on the followed satellite's screen: the other columns hide (once more: they come back).
+- **▭** turns *Fréquences (Doppler)* **compact**: the transmitter, RX and TX, nothing else.
+- **⊞ Disposition** (layout; bottom right): the columns shown, the panels unfolded, **Rétablir** (reset).
+
 ### The rotator's plan
 
 Before AOS, SatMe plans the whole pass: which side of the end stop, upright or **flipped** (a rotator that goes to 180° follows over the zenith: az + 180°, 180° − el, no turn), and if needed the one moment the rotator changes (a flip, or an **unwind**: one turn, ~1 min without reception), played at the rotator's measured speed and placed when the satellite is low or hidden. The plan is **drawn on the sky** of Suivi — violet: upright; amber: flipped; dashed red: the change, with its time; grey: the hidden zones — and said in one sentence below. Tracking takes the plan's branch from the clock: no more hesitating at the edge of the end stop. The settings (travel, end stop, 180°, hidden zones, calibration): [The rotator](SatMe-PC-Settings#the-rotator).

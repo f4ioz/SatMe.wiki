@@ -90,7 +90,7 @@ The page has four fixed parts:
 | **5** | **Carnet** | Carnet, Journal, Planche |
 | **6** | **Station** | Montage, SDR, Son, SatMe-Node, Réglages |
 
-Each workspace reopens its last tab. **Avions**, **Navires** and **Sondes** appear only when ticked in *Réglages › Ma station › Fonctions non satellite* (non-satellite functions). The **Journal** and the **Planche** are separate pages (`/journal`, `/planche`) in the same frame: the rail leads back to the other tabs. Each tab also has its own address (`http://localhost:8090/#sstv`, `#agenda`…), to bookmark. On a narrow screen (phone), the rail becomes a bar at the bottom.
+Each workspace reopens its last tab. **Avions**, **Navires** and **Sondes** appear only when ticked in *Réglages › Modules*. The **Journal** and the **Planche** are separate pages (`/journal`, `/planche`) in the same frame: the rail leads back to the other tabs. Each tab also has its own address (`http://localhost:8090/#sstv`, `#agenda`…), to bookmark. On a narrow screen (phone), the rail becomes a bar at the bottom.
 
 ### The header
 

@@ -34,6 +34,16 @@ L'espace **Ciel** (touche **1**) : les passages, le satellite suivi et son Doppl
 
 **Le poste suit tout de suite** : changer de satellite suivi réaccorde le poste en CAT aussitôt (sur le milieu de la bande d'un transpondeur linéaire). *Régler le poste même quand le satellite n'est pas visible* (Réglages › Poste et rotor, décoché d'origine) l'accorde avant l'AOS — accord seulement, jamais d'émission. **La molette** (USB, ou de la souris sur les fréquences RX/TX) accorde ; voir [la molette USB](SatMe-PC-Reglages#la-molette-usb-vfo).
 
+### La disposition à ta façon
+
+À la souris, ou au doigt sur une tablette. Gardée dans ce navigateur.
+
+- **Replier un panneau** : un clic sur son titre (▾).
+- **Les poignées** : celle entre deux colonnes les élargit ; celle sous le ciel, la carte ou le globe le rend plus haut. Double-clic : la taille d'origine. Les flèches du clavier aussi.
+- **⤢** sur l'écran du satellite suivi : les autres colonnes se cachent (encore une fois : elles reviennent).
+- **▭** passe *Fréquences (Doppler)* en **compact** : l'émetteur, RX et TX, rien d'autre.
+- **⊞ Disposition** (en bas à droite) : les colonnes affichées, les panneaux dépliés, **Rétablir**.
+
 ### Le plan du rotor
 
 Avant l'AOS, SatMe prévoit tout le passage : de quel côté de la butée, droit ou **retourné** (un rotor qui monte à 180° suit par-dessus le zénith : az + 180°, 180° − el, sans tour), et s'il le faut le seul moment où le rotor change (retournement, ou **déroulement** : un tour, ~1 min sans réception), joué à la vitesse mesurée du rotor et placé quand le satellite est bas ou caché. Le plan est **dessiné sur le ciel** de Suivi — violet : droit ; ambre : retourné ; rouge pointillé : le changement, avec son heure ; gris : les zones cachées — et dit en une phrase dessous. Le suivi prend la branche du plan d'après l'horloge : plus d'hésitation au bord de la butée. Les réglages (course, butée, 180°, zones cachées, calibration) : [Le rotor](SatMe-PC-Reglages#le-rotor).

@@ -4,7 +4,7 @@
 
 ← [SatMe-PC guide](SatMe-PC) · *October 2026*
 
-The shared map, without Internet; ADS-B (1090 MHz) and aircraft scatter; AIS (162 MHz); NOAA's space weather. Aircraft and ships are *non-satellite* functions, shown only once ticked (*Réglages › Ma station › Fonctions non satellite*). Everything is reception only.
+The shared map, without Internet; ADS-B (1090 MHz) and aircraft scatter; AIS (162 MHz); NOAA's space weather. Aircraft and ships are *non-satellite* functions, shown only once ticked (*Réglages › Modules*). Everything is reception only.
 
 ## The map
 
@@ -16,7 +16,7 @@ The shared map, **without Internet** (SatMe's own coastlines). Layers: satellite
 
 ## Aircraft (ADS-B)
 
-**Where**: **Ciel** workspace › **Avions** (shown only if *Réglages › Ma station › Fonctions non satellite › Avions* is ticked).
+**Where**: **Ciel** workspace › **Avions** (shown only if *Réglages › Modules › Avions* is ticked).
 
 The **Avions** tab receives **ADS-B** on 1090 MHz (2 MS/s), off until **Recevoir** (receive) is clicked. Reception only.
 
@@ -29,7 +29,7 @@ The **Avions** tab receives **ADS-B** on 1090 MHz (2 MS/s), off until **Recevoir
 
 ## Ships (AIS)
 
-**Where**: **Ciel** workspace › **Navires** (shown only if *Fonctions non satellite › Navires* is ticked).
+**Where**: **Ciel** workspace › **Navires** (shown only if *Réglages › Modules › Navires* is ticked).
 
 The **Navires** tab receives **AIS** on 162 MHz, off until **Recevoir** is clicked. Reception only.
 

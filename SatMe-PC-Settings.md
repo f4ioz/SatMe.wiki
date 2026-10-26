@@ -8,7 +8,8 @@
 
 | Category | What is set there |
 |---|---|
-| **Ma station** (my station) | callsign, locator, minimum elevation; horizon; non-satellite functions (Avions, Navires, Sondes) |
+| **Ma station** (my station) | callsign, locator, minimum elevation; horizon |
+| **Modules** | the parts of SatMe-PC you care about, the profiles |
 | **Poste et rotor** (rig and rotator) | the rig (CAT, over USB or the network; the IC-9700 as IF), the TH-D72, the rotator, its plan and its calibration, the converters, the Doppler / CAT log, the ADALM-PLUTO |
 | **Satellites** | orbital elements, AMSAT status, QO-100 at start |
 | **Interfaces** | satellite link (WebSocket), frequency for logging programs (rigctld), USB knob |
@@ -29,9 +30,17 @@
 - **Station** card: *Indicatif* (callsign), *Locator (JN18FS)*, *Passages au-dessus de N° d'élévation* (passes above N° of elevation), **Enregistrer**. Required before any transmission, and for the sheet, the QSL, the log.
 - **Horizon** card: see [The horizon](SatMe-PC-Passes-and-Agenda#the-horizon).
 
-### Non-satellite functions
+## Modules
 
-**Fonctions non satellite** card: *Avions — ADS-B 1090 MHz, diffusion par avions* (aircraft — ADS-B 1090 MHz, aircraft scatter), *Navires — AIS 162 MHz* (ships), *Sondes — radiosondes 400 à 406 MHz*. The tabs not about satellites — **Avions**, **Navires**, **Sondes** — are shown only when ticked (off by default; at the first start, those the station already used stay). Unticked: the tab leaves the rail, the palette and the map's layers, its address shows a notice and its starts are refused; unticked while receiving, it stops after confirmation and gives its dongle back. The choice is kept by SatMe-PC: the same menu for every browser.
+**Where**: Réglages › **Modules**. Tick what interests you, one box per part of SatMe-PC: SDR, QO-100, DATV, FT8 / FT4, CW, Phonie → texte (voice to text), spoken announcements, APRS / KISS, telemetry, SSTV (with the Planche and the Agenda's auto-pilot), Orbites, space weather, upcoming activities, METEOR, radiosondes, planes, ships, Montage, SatMe-Node, phone.
+
+The core is always there: Suivi, Agenda, Frise, Carrés, Sked, Carte, the rig, the rotator and Doppler, the log, the Journal, Son, Réglages, remote access, updates.
+
+- **Profiles**, in one click: **Satellites FM/SSB**, **SSTV ARISS**, **Parabole QO-100 / DATV** (dish), **Météo et non-sat** (weather and non-sat), **Tout** (everything). Then tick or untick module by module.
+- **A module unticked** leaves the rail (an empty workspace too), the palette (Ctrl+K), the map's layers, its settings cards and its status-bar items. Its address shows « Ce module est désactivé · Réglages › Modules » (this module is off). Unticked while receiving or transmitting, it stops after confirmation and gives its receiver back.
+- **Beside each box**, what it needs: METEOR, radiosondes, planes and ships go through the SDR (or a SatMe-Node).
+- The choice is kept by SatMe-PC: the same menu in every browser.
+- **On updating**, everything stays ticked (except planes, ships and radiosondes if they were unticked). A module added later comes ticked. The [quick setup](#quick-setup) offers the profiles.
 
 ## The rig (CAT)
 

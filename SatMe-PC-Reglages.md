@@ -8,7 +8,8 @@
 
 | Catégorie | Ce qu'on y règle |
 |---|---|
-| **Ma station** | indicatif, locator, élévation minimale ; horizon ; fonctions non satellite (Avions, Navires, Sondes) |
+| **Ma station** | indicatif, locator, élévation minimale ; horizon |
+| **Modules** | les parties de SatMe-PC qui t'intéressent, les profils |
 | **Poste et rotor** | le poste (CAT, par USB ou par le réseau ; l'IC-9700 en FI), le TH-D72, le rotor, son plan et sa calibration, les convertisseurs, le journal Doppler / CAT, l'ADALM-PLUTO |
 | **Satellites** | éléments orbitaux, statut AMSAT, QO-100 au démarrage |
 | **Interfaces** | lien satellite (WebSocket), fréquence pour les carnets (rigctld), molette USB |
@@ -29,9 +30,17 @@
 - Carte **Station** : *Indicatif*, *Locator (JN18FS)*, *Passages au-dessus de N° d'élévation*, **Enregistrer**. Indispensable avant toute émission, et pour la planche, la QSL, le carnet.
 - Carte **Horizon** : voir [L'horizon](SatMe-PC-Passages-et-Agenda#lhorizon).
 
-### Fonctions non satellite
+## Modules
 
-Carte **Fonctions non satellite** : *Avions — ADS-B 1090 MHz, diffusion par avions*, *Navires — AIS 162 MHz*, *Sondes — radiosondes 400 à 406 MHz*. Les onglets qui ne parlent pas de satellites — **Avions**, **Navires**, **Sondes** — ne sont montrés que cochés (décochés d'origine ; au premier démarrage, ceux que la station utilisait déjà restent). Décoché : l'onglet quitte le rail, la palette et les couches de la carte, son adresse affiche un avis et ses démarrages sont refusés ; décoché pendant qu'il reçoit, il s'arrête après confirmation et rend sa clé. Le choix est gardé par SatMe-PC : le même menu pour tous les navigateurs.
+**Où** : Réglages › **Modules**. Coche ce qui t'intéresse, une case par partie de SatMe-PC : SDR, QO-100, DATV, FT8 / FT4, CW, Phonie → texte, Annonces vocales, APRS / KISS, Télémesure, SSTV (avec la Planche et l'auto-pilote de l'Agenda), Orbites, Météo spatiale, Activités à venir, METEOR, Sondes, Avions, Navires, Montage, SatMe-Node, Téléphone.
+
+Le cœur est toujours là : Suivi, Agenda, Frise, Carrés, Sked, Carte, le poste, le rotor et le Doppler, le Carnet, le Journal, le Son, les Réglages, l'accès à distance, les mises à jour.
+
+- **Les profils**, en un clic : **Satellites FM/SSB**, **SSTV ARISS**, **Parabole QO-100 / DATV**, **Météo et non-sat**, **Tout**. Puis on coche ou décoche module par module.
+- **Un module décoché** quitte le rail (et un espace vide aussi), la palette (Ctrl+K), les couches de la carte, ses cartes de réglages et ses voyants de la barre d'état. Son adresse affiche « Ce module est désactivé · Réglages › Modules ». Décoché pendant qu'il reçoit ou émet, il s'arrête après confirmation et rend son récepteur.
+- **À côté de chaque case**, ce qu'il lui faut : METEOR, Sondes, Avions et Navires passent par le SDR (ou un SatMe-Node).
+- Le choix est gardé par SatMe-PC : le même menu dans tous les navigateurs.
+- **À la mise à jour**, tout reste coché (sauf Avions, Navires et Sondes s'ils étaient décochés). Un module ajouté plus tard arrive coché. La [configuration rapide](#configuration-rapide) propose les profils.
 
 ## Le poste (CAT)
 

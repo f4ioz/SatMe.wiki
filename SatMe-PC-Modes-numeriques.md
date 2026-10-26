@@ -94,6 +94,6 @@ Ce que la station entend en BLU ou en FM — la carte son, le son de la clé SDR
 
 ## Radiosondes
 
-**Où** : espace **Ciel** › **Sondes** (montré seulement si *Réglages › Ma station › Fonctions non satellite › Sondes* est coché). La clé reçoit en FM étroite, à la largeur du modèle (le nommer resserre le filtre : quelques dB sur une sonde lointaine). La fréquence (**−10 k**, **+10 k**, ou en kHz puis **Aller**), le **Modèle**, **Démarrer** / **Arrêter** ; **Recentrer sur le signal** (*toutes les 2 s*) ; les **lâchers près d'ici** (un clic règle sa fréquence ; heures en UTC) ; le vol sur une carte, **GPX**, **KML**, **Oublier le vol**.
+**Où** : espace **Ciel** › **Sondes** (montré seulement si *Réglages › Modules › Sondes* est coché). La clé reçoit en FM étroite, à la largeur du modèle (le nommer resserre le filtre : quelques dB sur une sonde lointaine). La fréquence (**−10 k**, **+10 k**, ou en kHz puis **Aller**), le **Modèle**, **Démarrer** / **Arrêter** ; **Recentrer sur le signal** (*toutes les 2 s*) ; les **lâchers près d'ici** (un clic règle sa fréquence ; heures en UTC) ; le vol sur une carte, **GPX**, **KML**, **Oublier le vol**.
 
 <p align="center"><img src="images/pc-sondes.webp" width="60%" alt="Radiosondes : les lâchers proches, le vol sur une carte"></p>
