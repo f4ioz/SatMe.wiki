@@ -8,6 +8,24 @@ The versions published on Google Play, newest first. **SatMe-PC** has versions o
 
 Each version on [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases): `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows), `SHA256SUMS`. SatMe-PC shows these notes itself (the **Quoi de neuf** window) and says when a newer version is published.
 
+### SatMe-PC 2026.10.31
+
+[The release page](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.31) — one Journal editor (16:9 or 9:16), Orbites live, the dashboard and its Vitrine look, satellite cards with photos, the modules.
+
+- **Journal: one editor, for one pass as for several.** A session groups passes; an opened pass is a session of one pass. The same preview, the same tabs (**Moments**, **Options**, **Fabriquer**, **Ajouter**), the same settings, the same files. The sky and the map show the passes one after the other, the globe all together. **🌍 Plusieurs passages** at the top of a pass, **Ouvrir seul** (open alone) from several.
+- **Screen 16:9 or phone 9:16 format**: the frame is drawn over the preview (*Fabriquer*); the **SSTV picture** and the **overlays** are placed with the mouse or a finger, and the video, the GIF and the picture keep them in the same place.
+- **Start before the AOS, end after the LOS** (0 to 30 min): you see the satellite coming, on the page as in the files.
+- **Two zooms** (from afar outside the passes, near in a pass), the camera eases from one to the other; **more satellites** (favourites, their footprints as an option); the replay slows down as a pass or a picture comes near.
+- **The preview is the file**: the page plays at the video's speeds (×20 in a pass, real time with the sound where a contact is heard; speed ×1 to hear the whole pass) and shows what is ticked for the video (RX, S-meter, the contact's record, opening card, next pass's card, mosaic).
+- **Exports** of one pass or several: MP4 video with the contacts' sound, animated GIF, picture of the moment, WAV sound (end to end), the passes' files in a ZIP.
+- **Orbites always at the present time**: opening the tab or the dashboard is at ×1, never paused nor on a replayed pass. The **Passage** view follows the pass under way **live**, else the next one with its countdown (**▶ Rejouer en accéléré** is a click away).
+- **⛶ Tableau**: Orbites full screen, six **looks** — *Dessin animé* (the globe turns by itself), *Classique radioamateur* (flat map, grey line), *Nuit*, *Rétro*, *Pédagogique* (bubbles coming one at a time, cards, "did you know?") and **Vitrine** for a stand or a club fair (big cards turning by themselves: "the ISS passes over us in 12 min — come and listen!", a satellite's photo, amateur radio in four lines, the club and its link as a QR code). Panels as you choose: time, next passes, chosen satellite, station, sunrise and sunset, the **Moon**, space weather, ticker.
+- **Satellite cards with a real photo** (under Orbites' list, a dashboard panel): country, launch, mission, orbit, a story, frequencies, Wikipedia summary; a free photo (author and licence shown) asked once from Wikimedia Commons then kept, a drawing without the Internet.
+- **Nearly 250 landmarks**, drawn by family: *none / main / all*, **Types ▾** and **Size** (small to very big).
+- **Suivi your way** (mouse or finger): panels **fold**, **handles** widen the columns and make the sky / map / globe bigger, *Fréquences* **compact**, **⊞ Disposition**.
+- **Modules** (Réglages › Modules): tick what interests you — QO-100, DATV, SSTV, SDR, FT8, APRS, METEOR, planes, ships… — or pick a profile. A module unticked leaves the menu, its settings and the status bar. On updating, everything stays ticked.
+- **New version**: its window opens by itself, once per version. **Portable** shows in the header when SatMe-PC runs from its `donnees` folder. The **SSTV auto-pilot** banner counts the AOS and LOS down every second.
+
 ### SatMe-PC 2026.10.30
 
 [The release page](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.30) — orbits in 3D, the journal's sessions, the knob relayed, portable SatMe-PC.

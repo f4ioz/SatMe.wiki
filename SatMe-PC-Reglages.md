@@ -241,7 +241,7 @@ Carte **Mise à jour** : **Vérifier les mises à jour** (cochée d'origine) —
 
 ### Configuration rapide
 
-Carte **Configuration rapide** : **Configuration rapide…** rouvre les quatre étapes du premier lancement (voir [Prise en main](SatMe-PC-Prise-en-main#la-configuration-rapide)), **Quoi de neuf…** les notes de toutes les versions ; la version de ce SatMe-PC à côté.
+Carte **Configuration rapide** : **Configuration rapide…** rouvre les cinq étapes du premier lancement (voir [Prise en main](SatMe-PC-Prise-en-main#la-configuration-rapide)), **Quoi de neuf…** les notes de toutes les versions ; la version de ce SatMe-PC à côté.
 
 ## Accès à distance, HTTPS, mode distant
 

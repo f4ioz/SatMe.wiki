@@ -43,12 +43,13 @@ Starting SatMe-PC, the first start (quick setup, « Quoi de neuf », a new versi
 
 ### Quick setup
 
-At the **first install** (no settings yet), the **Configuration rapide** window (quick setup) opens by itself. Four steps, **Suivant ›** / **‹ Précédent** (next, previous), **Terminer** (finish) at the last:
+At the **first install** (no settings yet), the **Configuration rapide** window (quick setup) opens by itself. Five steps, **Suivant ›** / **‹ Précédent** (next, previous), **Terminer** (finish) at the last:
 
 1. **Ta station** (your station): the *Indicatif* (callsign, checked: letters, digits, « / ») and the *Nom* (name, written under the callsign on SSTV sheets, optional).
 2. **Où est la station** (where the station is): the *Locator (carré Maidenhead)*, checked (« ✓ carré reconnu », square recognised); or, under *ou le calculer depuis la latitude et la longitude (plus précis)* (or compute it from latitude and longitude, more precise), the latitude and longitude in decimal degrees — the six-character square is computed on the spot, without the Internet, and the passes start from that exact point. Then *Passages au-dessus de (° d'élévation)* (passes above, degrees of elevation).
 3. **Affichage** (display): the *Heures* (times: *heure locale de ce PC*, this PC's local time, or *UTC*, like the log) and the *Langue des rapports PDF, des messages et des notes de version* (language of PDF reports, messages and release notes: *celle du système*, the system's, *français*, *anglais*; the page itself is in French). **Le poste et le rotor** (rig and rotator) are not set here: a link, *Terminer et y aller* (finish and go there), leads to *Réglages › Poste et rotor*.
-4. **Démarrage** (start-up): **Accès depuis le réseau** (the page open to the other machines, with the same warning as in the settings) and the *Port de la page* (the page's port) — taken into account at the next start; from this PC only, or a session opened with the password. And *Me prévenir quand une nouvelle version de SatMe-PC est publiée* (tell me when a new version is published, ticked).
+4. **Ce qui t'intéresse** (what interests you): a profile of the modules (*Satellites FM/SSB*, *SSTV ARISS*, *Parabole QO-100 / DATV* (dish), *Météo et non-sat* (weather and non-sat), *Tout* (everything), the default); fine-tune later in *Réglages › Modules*.
+5. **Démarrage** (start-up): **Accès depuis le réseau** (the page open to the other machines, with the same warning as in the settings) and the *Port de la page* (the page's port) — taken into account at the next start; from this PC only, or a session opened with the password. And *Me prévenir quand une nouvelle version de SatMe-PC est publiée* (tell me when a new version is published, ticked).
 
 **Passer** (skip), at any time, closes the window without blocking anything. It writes the same settings as *Réglages › Ma station* (and *Réglages › Démarrage* for the network and the port), and opens again from **Réglages › Démarrage › Configuration rapide…**, the help window (**?**) or the palette (**Ctrl K**).
 

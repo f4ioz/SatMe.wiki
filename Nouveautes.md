@@ -8,6 +8,24 @@ Les versions publiées sur Google Play, de la plus récente à la plus ancienne.
 
 Chaque version sur [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases) : `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows), `SHA256SUMS`. SatMe-PC montre lui-même ces notes (fenêtre **Quoi de neuf**) et dit quand une version plus récente est publiée.
 
+### SatMe-PC 2026.10.31
+
+[La page de la version](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.31) — un seul éditeur dans le Journal (16:9 ou 9:16), Orbites en direct, le tableau et sa Vitrine, les fiches des satellites avec photo, les modules.
+
+- **Journal : un seul éditeur, pour un passage comme pour plusieurs.** Une session regroupe des passages ; un passage ouvert, c'est une session d'un passage. Même aperçu, mêmes onglets (**Moments**, **Options**, **Fabriquer**, **Ajouter**), mêmes réglages, mêmes fichiers. Le ciel et la carte montrent les passages l'un après l'autre, le globe tous ensemble. **🌍 Plusieurs passages** en tête d'un passage, **Ouvrir seul** depuis plusieurs.
+- **Format écran 16:9 ou téléphone 9:16** : le cadre est dessiné sur l'aperçu (*Fabriquer*) ; l'**image SSTV** et les **incrustations** se placent à la souris ou au doigt, et la vidéo, le GIF et l'image les reprennent à la même place.
+- **Commencer avant l'AOS, finir après le LOS** (0 à 30 min) : on voit arriver le satellite, sur la page comme dans les fichiers.
+- **Deux zooms** (de loin hors des passages, de près pendant), la caméra passe de l'un à l'autre en douceur ; **satellites en plus** (favoris, avec leurs taches au sol en option) ; la lecture ralentit à l'approche d'un passage ou d'une image.
+- **L'aperçu est le fichier** : la page joue aux vitesses de la vidéo (×20 dans un passage, temps réel avec le son là où un contact est entendu ; vitesse ×1 pour écouter tout le passage) et montre ce qui est coché pour la vidéo (RX, S-mètre, fiche du correspondant, cartes d'ouverture, du passage suivant, mosaïque).
+- **Exports** d'un passage ou de plusieurs : vidéo MP4 avec le son des contacts, GIF animé, image du moment, son WAV (bout à bout), fichiers des passages dans un ZIP.
+- **Orbites toujours à l'heure présente** : en ouvrant l'onglet ou le tableau, on est à ×1, jamais en pause ni sur un passage rejoué. La vue **Passage** suit **en direct** le passage en cours, sinon le prochain avec son compte à rebours (**▶ Rejouer en accéléré** reste à un clic).
+- **⛶ Tableau** : Orbites en plein écran, six **thèmes** — *Dessin animé* (le globe tourne seul), *Classique radioamateur* (carte à plat, ligne grise), *Nuit*, *Rétro*, *Pédagogique* (bulles qui viennent une à une, fiches, « Le savais-tu ? ») et **Vitrine** pour un stand ou un forum des associations (grandes cartes qui tournent seules : « l'ISS passe au-dessus de nous dans 12 min — venez écouter ! », photo d'un satellite, le radioamateur en quatre phrases, le club et son lien en QR code). Panneaux au choix : heure, prochains passages, satellite choisi, station, lever et coucher du Soleil, **Lune**, météo spatiale, bandeau.
+- **Fiches des satellites avec une vraie photo** (sous la liste d'Orbites, panneau du tableau) : pays, lancement, mission, orbite, anecdote, fréquences, résumé Wikipédia ; photo libre (auteur et licence affichés) demandée une fois à Wikimedia Commons puis gardée, un dessin sans Internet.
+- **Près de 250 monuments**, dessinés selon leur famille : *aucun / principaux / tous*, **Types ▾** et **Taille** (petite à très grande).
+- **Suivi à ta façon** (souris ou doigt) : panneaux **repliables**, **poignées** pour élargir les colonnes et grandir le ciel / la carte / le globe, *Fréquences* en **compact**, **⊞ Disposition**.
+- **Modules** (Réglages › Modules) : coche ce qui t'intéresse — QO-100, DATV, SSTV, SDR, FT8, APRS, METEOR, avions, navires… — ou prends un profil. Un module décoché quitte le menu, ses réglages et la barre d'état. À la mise à jour, tout reste coché.
+- **Nouvelle version** : sa fenêtre s'ouvre d'elle-même, une fois par version. **Portable** s'affiche dans le bandeau quand SatMe-PC tourne depuis son dossier `donnees`. Le bandeau de l'**auto-pilote SSTV** compte l'AOS et le LOS à la seconde.
+
 ### SatMe-PC 2026.10.30
 
 [La page de la version](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.30) — les orbites en 3D, les sessions du journal, la molette en relais, SatMe-PC portable.

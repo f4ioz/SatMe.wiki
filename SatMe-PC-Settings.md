@@ -241,7 +241,7 @@ The command line options, set from the page: **Accès depuis le réseau** (acces
 
 ### Quick setup
 
-**Configuration rapide** card: **Configuration rapide…** opens the four steps of the first start again (see [Getting around](SatMe-PC-Getting-around#quick-setup)), **Quoi de neuf…** the notes of every version; this SatMe-PC's version beside them.
+**Configuration rapide** card: **Configuration rapide…** opens the five steps of the first start again (see [Getting around](SatMe-PC-Getting-around#quick-setup)), **Quoi de neuf…** the notes of every version; this SatMe-PC's version beside them.
 
 ## Remote access, HTTPS, remote mode
 
