@@ -10,7 +10,7 @@
 |---|---|
 | **Ma station** (my station) | callsign, locator, minimum elevation; horizon |
 | **Modules** | the parts of SatMe-PC you care about, the profiles |
-| **Poste et rotor** (rig and rotator) | the rig (CAT, over USB or the network; the IC-9700 as IF), the TH-D72, the rotator, its plan and its calibration, the converters, the Doppler / CAT log, the ADALM-PLUTO |
+| **Poste et rotor** (rig and rotator) | the rig (CAT, over USB or the network; the IC-9700 as IF), the TH-D72, the rotator, its plan and its calibration, the converters, the Doppler / CAT log, the ADALM-PLUTO, the [antenna polarisation](SatMe-PC-Polarisation) box |
 | **Satellites** | orbital elements, AMSAT status, QO-100 at start |
 | **Interfaces** | satellite link (WebSocket), frequency for logging programs (rigctld), USB knob |
 | **Annonces** (announcements) | spoken announcements |

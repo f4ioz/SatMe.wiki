@@ -17,7 +17,7 @@ SatMe runs on a PC (Linux, Windows, Raspberry Pi) and is driven from a browser. 
 | 1 | [Getting around](SatMe-PC-Getting-around) | starting SatMe-PC and its options, **the quick setup, « Quoi de neuf », the new version badge**, the page (rail, header, status bar), the decoders' sound, Ctrl+K, the F1 manual, the shortcuts, the page on another machine |
 | 2 | [Passes, tracking and agenda](SatMe-PC-Passes-and-Agenda) | Suivi, Doppler, the rotator's plan, horizon, recording, automatic mode, **SSTV campaigns on auto-pilot**, **upcoming activities and their alerts**, timeline, skeds, squares |
 | 3 | [Logbook, journal, phone](SatMe-PC-Logbook-and-Journal) | the logbook and the station live, Wavelog, the phone by QR code, the pass journal, **the globe view**, **sessions of several passes** and their video, video and **the video's SSTV picture**, pass report |
-| 4 | [The QO-100 cockpit](SatMe-PC-QO-100) | the narrow band in four gestures, multiple decoders, PSK31 / RTTY, beacon, a drifting LNB |
+| 4 | [The QO-100 cockpit](SatMe-PC-QO-100) | the narrow band in four gestures, multiple decoders, PSK31 / RTTY, beacon, a drifting LNB, **transmitting in SSB, CW and FT8** (Pluto direct or IC-9700 + up-converter) |
 | 5 | [DATV](SatMe-PC-DATV) | MiniTiouner, Pluto, bladeRF, **SatMe-Node**; **the ground station's wide band and my reception**; quality, subtitles; DVB-S2 / DVB-S transmission, **Émis \| Reçu** (sent \| received), indoor test |
 | 6 | [SSTV](SatMe-PC-SSTV) | reception and **live quality**, **gallery by slide**, ratings, badges, the series' schedule, **correction, re-decoding, merging**, **QSL**, **ARISS pack**, retention, missing-slide alerts, transmission, test card |
 | 7 | [The SSTV sheet](SatMe-PC-SSTV-sheet) | templates, **event**, **fill by slide**, **each box's version**, **stylish sheet** (ISS poster, titles, fonts, effects, frames), background and patches, `.satme-planche` template, **the event report (web and PDF)** |
@@ -27,6 +27,8 @@ SatMe runs on a PC (Linux, Windows, Raspberry Pi) and is driven from a browser. 
 | 11 | [The Montage](SatMe-PC-Montage) | the station drawn and lit up live, **several plans**, **the plan of what is running**, the detected chain, the profiles |
 | 12 | [Réglages](SatMe-PC-Settings) | rig (CAT, **IC-9700 over the network and transmitting**), **rotator and its calibration assistant**, orbital elements, interfaces (**the knob on Windows and relayed**), announcements, online services, **start-up (network, port, data folder, updates)**, remote access and HTTPS, backup and **deployment to another PC**, hardware safety |
 | 13 | [Orbits, the Earth in 3D](SatMe-PC-Orbits) | **the 3D globe** and its six looks, details, cities and capitals, relief, the log's contacts; the **2D map**; **a pass played fast**; the Suivi tab's globe |
+| 14 | [Antenna polarisation](SatMe-PC-Polarisation) | the **ESP32 box** and the WiMo switch, V / H / right / left from Suivi, the profile at AOS, **probing H / V** and what it learns, the transmit lock |
+| 15 | [The demonstration](SatMe-PC-Demo) | `satme --demo`, a made-up station (QF4DMO), **installing it on a VM or a Raspberry Pi**, making it new again |
 
 Install: [on Linux](Install-SatMe-PC) · [on Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.md) · [SatMe-Node on a Raspberry Pi](Install-SatMe-Node). What's new: [Release notes](Release-notes).
 

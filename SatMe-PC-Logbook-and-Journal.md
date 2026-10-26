@@ -176,6 +176,13 @@ An opened pass is a session of **one** pass; a session groups several. **One edi
 
 **The videos' caption**: the **Taille des textes de la vidéo** (the video's text size) is set with a slider (×0.6 to ×2.5); it gives the pass's AOS, TCA and LOS and the time relative to it (« AOS + 4:02 »), in local time or UTC like the journal (the time setting of *Réglages › Ma station*).
 
+**In 16:9 the caption is a slim band** under the view: about **19 %** of the picture at normal text size, **28 % at most** with the largest texts (it took nearly half before). Three columns: on the left the satellite, the date and time, the pointing (Az / El); in the middle AOS, RX, AOS · TCA · LOS and the S-meter; on the right the mark, the pass and the pictures received, the station. When room runs short, the least useful line goes first. The view (sky, map, globe) gets the room, and the *Fabriquer* preview shows exactly the same frame. In 9:16 the caption stays in rows under the view.
+
+<p align="center">
+<img src="images/pc-journal-editeur-169.webp" width="49%" alt="The Journal editor on a session of four ISS passes (demonstration, QF4DMO): the 16:9 frame drawn over the globe, the low caption band, an SSTV picture landing near the station, the strip of passes, the Fabriquer tab">
+<img src="images/pc-video-legende-169.webp" width="49%" alt="A frame of an exported 16:9 video: the ISS over Europe on the cartoon globe, its footprint, two SSTV thumbnails at the bottom right, and the compact three-column caption: ISS, the date, Az 303° El 29°; AOS + 3:58, AOS 08:07:21, TCA 08:12 (max 55°), LOS 08:18:09; SatMe and the station">
+</p>
+
 **The video's SSTV picture, with the mouse**: when *l'image SSTV qui arrive* (the SSTV picture coming in) is ticked, a dashed orange frame (« Image SSTV de la vidéo ») appears when hovering over the replay: **drag** it to move it, pull its **corner** (or use the **wheel**) for its size (4:3, from 15 to 90 % of the width). It is kept by the station and used as it is by the picture, the GIF and the video, in 16:9 as in 9:16. With a finger too, on a tablet. **Auto** puts it back in its original place: at the top, in the corner opposite the satellite.
 
 <p align="center"><img src="images/pc-journal-sstv.webp" width="100%" alt="Journal: an ISS pass of 24 October 2026 replayed on the sky, the SSTV picture coming in at the top right of the replay and in the moment, the S-meter at S8, the three SSTV pictures in Moments, the timeline with the pictures in orange"></p>

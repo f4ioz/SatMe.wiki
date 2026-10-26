@@ -176,6 +176,13 @@ Un passage ouvert, c'est une session d'**un** passage ; une session en regroupe 
 
 **La légende des vidéos** : la **Taille des textes de la vidéo** se règle d'un curseur (×0,6 à ×2,5) ; elle donne l'AOS, la TCA et le LOS du passage et l'heure par rapport à lui (« AOS + 4:02 »), à l'heure locale ou en UTC comme le journal (le réglage d'heure de *Réglages › Ma station*).
 
+**En 16:9, la légende est une bande basse** sous la vue : environ **19 %** de l'image à la taille de texte normale, **28 % au plus** avec les plus grands textes (elle prenait près de la moitié avant). Trois colonnes : à gauche le satellite, la date et l'heure, le pointage (Az / El) ; au milieu AOS, RX, AOS · TCA · LOS et le S-mètre ; à droite la marque, le passage et les images reçues, la station. Quand la place manque, la ligne la moins utile part d'abord. La vue (ciel, carte, globe) gagne la place, et l'aperçu de *Fabriquer* montre exactement le même cadre. En 9:16, la légende reste en lignes sous la vue.
+
+<p align="center">
+<img src="images/pc-journal-editeur-169.webp" width="49%" alt="L'éditeur du Journal sur une session de quatre passages de l'ISS (démonstration, QF4DMO) : le cadre 16:9 dessiné sur le globe, la bande de légende basse, une image SSTV qui se pose près de la station, la frise des passages, l'onglet Fabriquer">
+<img src="images/pc-video-legende-169.webp" width="49%" alt="Une image d'une vidéo 16:9 exportée : l'ISS au-dessus de l'Europe sur le globe dessiné, son empreinte, deux vignettes SSTV en bas à droite, et la légende compacte en trois colonnes : ISS, la date, Az 303° El 29° ; AOS + 3:58, AOS 08:07:21, TCA 08:12 (max 55°), LOS 08:18:09 ; SatMe et la station">
+</p>
+
 **L'image SSTV de la vidéo, à la souris** : quand *l'image SSTV qui arrive* est cochée, un cadre orange pointillé (« Image SSTV de la vidéo ») apparaît au survol du rejeu : le **glisser** pour la déplacer, tirer son **coin** (ou la **molette**) pour sa taille (4:3, de 15 à 90 % de la largeur). Elle est gardée par la station et reprise telle quelle par l'image, le GIF et la vidéo, en 16:9 comme en 9:16. Au doigt aussi, sur une tablette. **Auto** la remet à sa place d'origine : en haut, dans le coin opposé au satellite.
 
 <p align="center"><img src="images/pc-journal-sstv.webp" width="100%" alt="Journal : un passage de l'ISS du 24 octobre 2026 rejoué sur le ciel, l'image SSTV qui arrive en haut à droite du rejeu et dans le moment, le S-mètre S8, les trois images SSTV dans Moments, la frise avec les images en orange"></p>

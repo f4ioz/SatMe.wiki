@@ -46,13 +46,14 @@ Under the receiver, **Décodeur**: **Auto** (that of the signal clicked), **Phon
 
 ## The sub-tabs
 
-**Calage** · **Qualité** · **Balise** · **Mémoires** · **Poste & chaîne** · **Pointage**, on the right under the log entry (and the *Émission IC-9700* panel when the rig is one).
+**Calage** · **Qualité** · **Balise** · **Mémoires** · **Poste & chaîne** · **Émission** · **Pointage**, on the right under the log entry (and the *Émission IC-9700* or *Émission Pluto* panel when the uplink goes through one of them).
 
 - **Calage** (calibration): **Caler sur la mesure** (calibrate on the measurement); **Calage automatique** (the middle beacon measured every 5 s, the LNB's drift followed by small steps, never on a weak measurement); **Verrouillage sur la balise** (beacon lock; off by default, see below); the *Écart mémorisé* (stored offset); *À la main* (by hand): type where the beacon really falls (sky MHz), **Appliquer** (apply) or **Remettre à zéro** (reset).
 - **Qualité** (quality): beacon over noise, offset, the LNB's error and drift over the hour, noise floor; **Stations entendues** (stations heard; a click: tune to it).
 - **Balise** (beacon): the middle beacon's telemetry (400 bit/s BPSK, 256-byte coded frames in the manner of AO-40, 512-byte uncoded blocks). **Décoder la balise** (decode the beacon) puts a *Multiple decoders* channel on it, **Retirer le canal** (remove the channel), **Essai** (test; a made-up signal), *octets bruts* (raw bytes). Frames are kept in `telemesure/`.
 - **Mémoires**: the frequencies memorised here (« QO-100 » tag), *Nom* (name) then **Mémoriser ici** (memorise here), **Oublier** (forget).
 - **Poste & chaîne** (rig & chain): **Appliquer au poste** (apply to the rig; the CAT rig follows the cockpit, the followed satellite's Doppler is paused and the log records on QO-100) and **Appliquer à la clé SDR** (apply to the SDR dongle); the **Transpondeur** and *Balayer tout QO-100* (scan all of QO-100; listening); the **Chaîne de station** (station chain; one or more, *Nouvelle chaîne…*, new chain, then **Ajouter**, add), the converters' **OL descente** and **OL montée** (downlink and uplink LO); *Mesurer un oscillateur* (measure an oscillator: a WebSDR reference and your rig on the same signal).
+- **Émission** (transmission): the uplink profile (Fixe, Portable…), the estimated EIRP and suggested power, the Pluto's settings; see [Transmitting on QO-100](#transmitting-on-qo-100).
 - **Pointage** (pointing): initial setup, dish pointing and the Sun.
 
 <p align="center"><img src="images/pc-qo100-calage.webp" width="40%" alt="QO-100 cockpit, Calage sub-tab: automatic calibration and beacon lock ticked, « balise cherchée » while the receiver is not running, the stored offset"></p>
@@ -69,6 +70,60 @@ This **mitigates** the problem without solving it: **the real answer is an LNB h
 
 ## Transmitting on QO-100
 
-- **In SSB / CW with the IC-9700** and its converters: *Poste & chaîne* › **Appliquer au poste**, then the **Émission IC-9700** panel (held PTT, the page's microphone): see [The IC-9700 transmitting](SatMe-PC-Settings#the-ic-9700-transmitting).
-- **In SSTV** (USB, digital or mixed segments) with a Pluto or a bladeRF: [SSTV › Transmitting a picture](SatMe-PC-SSTV#transmitting-a-picture).
-- **In DATV** (wide band): [DATV: transmission](SatMe-PC-DATV#transmission).
+Three ways up to the satellite:
+
+- **Narrow band in SSB, CW or FT8** — from the cockpit's **Émission** sub-tab, through the **ADALM-PLUTO straight on 2.4 GHz** or the **IC-9700 with an up-converter**: below.
+- **SSTV** (USB, digital or mixed segments) with a Pluto or a bladeRF: [SSTV › Transmitting a picture](SatMe-PC-SSTV#transmitting-a-picture).
+- **DATV** (wide band): [DATV: transmission](SatMe-PC-DATV#transmission).
+
+> **Status (October 2026)**: narrow-band transmitting is written and tried on the simulated rig and with the Pluto held on its dummy-load stage. It has **not yet been tried on the air with real hardware**. Go step by step (see [A first try](#a-first-try-step-by-step)) and watch your own signal against the beacon.
+
+<p align="center">
+<img src="images/pc-qo100-emission.webp" width="49%" alt="QO-100 cockpit (demonstration, SDR test generator): the signals named on the waterfall, the band plan, the Émission IC-9700 panel and the Émission Pluto panel held at -40 dB on a dummy load, uplink 2400.200 MHz tied to the cockpit">
+<img src="images/pc-qo100-profil.webp" width="49%" alt="The Émission sub-tab, Profil de montée card: Fixe or Portable; ADALM-PLUTO straight on 2.4 GHz, 20-turn right-hand helix without a dish (15 dBi), 10 W, 1.5 dB of losses; estimated EIRP 23.5 dBW, 10 W suggested at the amplifier's output">
+</p>
+
+### Two chains
+
+- **ADALM-PLUTO straight on 2.4 GHz** — the **Émission Pluto** panel (right-hand column) holds the PTT. **SSB** (upper sideband) from the **browser's microphone** or a **sound card of this PC**: for **FT8**, WSJT-X's audio output to a virtual card or a loopback, source « carte son du PC ». **CW**: a text sent at the chosen speed (the PTT taken and given back by itself), or **Touche** (key) held: a carrier 700 Hz above the dial, keyed without clicks. The uplink follows the cockpit (**liée**, tied, while transmitting too) or is typed.
+- **IC-9700 + up-converter** — the **Émission IC-9700** panel ([The IC-9700 transmitting](SatMe-PC-Settings#the-ic-9700-transmitting)). Uplink = the rig's frequency + the converter's LO (measured, *Poste & chaîne*), shown on screen; uplink and downlink tied without inversion; the beacon calibration corrects the downlink only. With *Appliquer au poste* ticked, **the PTT is refused on a beacon** or outside the band plan, and **LEILA heard releases it**. **Mesurer l'OL sur ma descente** (measure the LO on my downlink): SatMe keys the IC-9700 in CW (a carrier), finds it on the downlink and keeps the converter's real oscillator in the chain.
+
+### The band plan
+
+The **AMSAT-DL band plan** is applied per mode, to the whole signal: SSB in the voice and mixed segments, CW in its own and the mixed one, digital in theirs and the mixed one. **Never** on a beacon, the broadcast or the emergency frequency. When the uplink falls outside, the panel says why and a button tunes the cockpit to the mode's starting frequency.
+
+### The Pluto's correction
+
+The Pluto's **oscillator is parked below the transponder** (2399.6 MHz) and the signal moved up digitally: neither its leak nor its image reaches the satellite. Its crystal is off by a little — **1 ppm = 2.4 kHz on QO-100** — so give it its **correction**: typed in Hz at 2400 MHz, or **measured on the downlink** (on the air, in CW with the key down: the carrier found by the receiver calibrated on the beacon).
+
+### Uplink profiles: Fixe and Portable
+
+The **Émission** sub-tab picks an **uplink profile**: the chain, the antenna, the amplifier (its power, its gain when known) and the cable losses. **Fixe** / **Portable** in one click, more as wanted (*Modifier ce profil*).
+
+| Antenna | Typical use |
+|---|---|
+| 80 cm dish + POTY feed | the fixed station |
+| 35 cm dish + helix | portable |
+| 20-turn right-hand helix, no dish | a simple fixed or portable start |
+| another one | its gain typed |
+
+SatMe derives an **estimated EIRP** and a **suggested power** to stay under the beacon (3 dB under it in SSB, 6 in CW, 10 in digital modes). It is an **order of magnitude**, said as such: the real check is your own signal against the beacon on the downlink. **Voir au Montage** opens a plan that draws the profile ("QO-100 fixe : Pluto + hélice 20 tours", "QO-100 portable : Pluto + parabole 35 cm"; nothing replaced) — the [Montage](SatMe-PC-Montage) catalogue has the 2.4 GHz helix and the 35 cm dish.
+
+### Safety
+
+- **Nothing transmits by itself**: not at start, not from a setting, not after a reconnection. The Pluto is started at each press and stopped (oscillator off) at each release.
+- **PTT** held by the button (or the space bar), or **maintenu** (latched: one click transmits, another releases — for FT8). Released by **2 s** without news from the page, the **time-out** (1 to 10 min), the frequency becoming forbidden, and **LEILA**: heard, the transmission is cut at once and no new press is taken for 15 s. **Esc** and the red TX band stop everything.
+- **Dummy load first**: *sur charge* holds the Pluto's gain at **−40 dB** under a red band. Every SatMe-PC start comes back to it; leaving it (on the station's PC only) asks for a confirmation, and so does the first PTT on the air.
+- **Cap**: the highest Pluto gain, under the station's own (*Réglages › Poste et rotor › ADALM-PLUTO*, *Gain d'émission maximal*). From another machine: only with *émission par le réseau autorisée*. A callsign is required.
+- **Your signal vs the beacon**: while you transmit, the panel compares your level with the beacon's when SatMe hears the downlink (an SDR dongle behind the LNB). Never louder than the beacon.
+- While the Pluto transmits it does not receive, and DATV, SSTV, the I/Q correction and the IC-9700 wait (and the other way round). A missing Pluto is looked for every 5 s while the page is open; the panel says so.
+
+### A first try, step by step
+
+1. **Receive first**: the downlink must be heard by another receiver (an RTL-SDR or a bladeRF behind the LNB, or a SatMe-Node), the beacon calibration on (*Calage*). That is what shows your own signal later.
+2. **Settings**: your callsign in *Réglages › Ma station*; the Pluto's address in the **SDR** tab; the highest transmit gain in *Réglages › Poste et rotor › ADALM-PLUTO*.
+3. **On a dummy load**: the Pluto's output (or the amplifier's) on a dummy load, *sur charge* ticked. Choose the profile, a mode, then try the PTT: the panel, the TX band, Esc, the time-out, closing the tab (released after 2 s). An SDR nearby, or the Pluto's output through an attenuator, shows the carrier where expected.
+4. **The correction**: type the Pluto's error if you know it; otherwise keep it for the first carrier on the air.
+5. **On the helix** (or the dish): untick *sur charge* (confirmation), low gain, **CW** in the CW segment, a short **Touche**. Find your carrier on the downlink, then **measure the correction** on it.
+6. **Raise slowly**, watching *your signal vs the beacon*: under the beacon, always. Then SSB, then FT8 with *maintenu*.
+7. If **LEILA** sounds, you were too loud: the PTT is already released; lower the gain before trying again.

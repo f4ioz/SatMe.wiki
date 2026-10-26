@@ -17,7 +17,7 @@ SatMe tourne sur un PC (Linux, Windows, Raspberry Pi) et se pilote depuis un nav
 | 1 | [Prise en main](SatMe-PC-Prise-en-main) | lancer SatMe-PC et ses options, **la configuration rapide, « Quoi de neuf », le badge de nouvelle version**, la page (rail, bandeau, barre d'état), le son des décodeurs, Ctrl+K, le manuel F1, les raccourcis, la page sur une autre machine |
 | 2 | [Passages, suivi et agenda](SatMe-PC-Passages-et-Agenda) | Suivi, Doppler, plan du rotor, horizon, enregistrement, mode automatique, **campagnes SSTV en auto-pilote**, **activités à venir et leurs alertes**, frise, skeds, carrés |
 | 3 | [Carnet, journal, téléphone](SatMe-PC-Carnet-et-Journal) | le carnet et la station en direct, Wavelog, le téléphone par QR code, le journal des passages, **la vue Globe**, **les sessions de plusieurs passages** et leur vidéo, vidéo et **image SSTV de la vidéo**, rapport de passage |
-| 4 | [Le cockpit QO-100](SatMe-PC-QO-100-fr) | la bande étroite en quatre gestes, décodeurs multiples, PSK31 / RTTY, balise, LNB qui dérive |
+| 4 | [Le cockpit QO-100](SatMe-PC-QO-100-fr) | la bande étroite en quatre gestes, décodeurs multiples, PSK31 / RTTY, balise, LNB qui dérive, **l'émission en BLU, CW et FT8** (Pluto en direct ou IC-9700 + convertisseur) |
 | 5 | [DATV](SatMe-PC-DATV-fr) | MiniTiouner, Pluto, bladeRF, **SatMe-Node** ; **la bande large de la station sol et ma réception** ; qualité, sous-titres ; émission DVB-S2 / DVB-S, **Émis \| Reçu**, essai en intérieur |
 | 6 | [SSTV](SatMe-PC-SSTV-fr) | réception et **qualité en direct**, **galerie par diapo**, notes, badges, horaire de la série, **correction, re-décodage, fusion**, **QSL**, **pack ARISS**, rétention, alertes de diapo manquante, émission, mire |
 | 7 | [La planche SSTV](SatMe-PC-Planche) | modèles, **événement**, **remplir par diapo**, **version de chaque case**, **planche stylée** (affiche ISS, titres, polices, effets, cadres), décor et écussons, modèle `.satme-planche`, **rapport de l'événement (web et PDF)** |
@@ -27,6 +27,8 @@ SatMe tourne sur un PC (Linux, Windows, Raspberry Pi) et se pilote depuis un nav
 | 11 | [Le Montage](SatMe-PC-Montage-fr) | la station dessinée et allumée en direct, **plusieurs plans**, **le plan de ce qui tourne**, la chaîne détectée, les profils |
 | 12 | [Réglages](SatMe-PC-Reglages) | poste (CAT, **IC-9700 par le réseau et en émission**), **rotor et son assistant de calibration**, éléments orbitaux, interfaces (**la molette sous Windows et en relais**), annonces, services en ligne, **démarrage (réseau, port, dossier des données, mises à jour)**, accès à distance et HTTPS, sauvegarde et **déploiement sur un autre PC**, sécurité du matériel |
 | 13 | [Orbites, la Terre en 3D](SatMe-PC-Orbites) | **le globe 3D** et ses six rendus, détails, villes et capitales, relief, contacts du carnet ; la **carte 2D** ; un **passage joué en accéléré** ; le globe de l'onglet Suivi |
+| 14 | [Polarisation d'antenne](SatMe-PC-Polarisation-fr) | le **boîtier ESP32** et le commutateur WiMo, V / H / droite / gauche depuis le Suivi, le profil à l'AOS, **sonder H / V** et ce que ça apprend, le verrou d'émission |
+| 15 | [La démonstration](SatMe-PC-Demo-fr) | `satme --demo`, une station fictive (QF4DMO), **l'installer sur une VM ou un Raspberry Pi**, la remettre à neuf |
 
 Installer : [sous Linux](Installer-SatMe-PC) · [sous Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.fr.md) · [SatMe-Node sur un Raspberry Pi](Installer-SatMe-Node). Les nouveautés : [Nouveautés](Nouveautes).
 

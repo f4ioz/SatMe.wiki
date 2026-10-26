@@ -10,7 +10,7 @@
 |---|---|
 | **Ma station** | indicatif, locator, élévation minimale ; horizon |
 | **Modules** | les parties de SatMe-PC qui t'intéressent, les profils |
-| **Poste et rotor** | le poste (CAT, par USB ou par le réseau ; l'IC-9700 en FI), le TH-D72, le rotor, son plan et sa calibration, les convertisseurs, le journal Doppler / CAT, l'ADALM-PLUTO |
+| **Poste et rotor** | le poste (CAT, par USB ou par le réseau ; l'IC-9700 en FI), le TH-D72, le rotor, son plan et sa calibration, les convertisseurs, le journal Doppler / CAT, l'ADALM-PLUTO, le boîtier de [polarisation d'antenne](SatMe-PC-Polarisation-fr) |
 | **Satellites** | éléments orbitaux, statut AMSAT, QO-100 au démarrage |
 | **Interfaces** | lien satellite (WebSocket), fréquence pour les carnets (rigctld), molette USB |
 | **Annonces** | annonces vocales |
