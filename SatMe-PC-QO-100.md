@@ -52,11 +52,17 @@ Under the receiver, **Décodeur**: **Auto** (that of the signal clicked), **Phon
 - **Qualité** (quality): beacon over noise, offset, the LNB's error and drift over the hour, noise floor; **Stations entendues** (stations heard; a click: tune to it).
 - **Balise** (beacon): the middle beacon's telemetry (400 bit/s BPSK, 256-byte coded frames in the manner of AO-40, 512-byte uncoded blocks). **Décoder la balise** (decode the beacon) puts a *Multiple decoders* channel on it, **Retirer le canal** (remove the channel), **Essai** (test; a made-up signal), *octets bruts* (raw bytes). Frames are kept in `telemesure/`.
 - **Mémoires**: the frequencies memorised here (« QO-100 » tag), *Nom* (name) then **Mémoriser ici** (memorise here), **Oublier** (forget).
-- **Poste & chaîne** (rig & chain): **Appliquer au poste** (apply to the rig; the CAT rig follows the cockpit, the followed satellite's Doppler is paused and the log records on QO-100) and **Appliquer à la clé SDR** (apply to the SDR dongle); the **Transpondeur** and *Balayer tout QO-100* (scan all of QO-100; listening); the **Chaîne de station** (station chain; one or more, *Nouvelle chaîne…*, new chain, then **Ajouter**, add), the converters' **OL descente** and **OL montée** (downlink and uplink LO); *Mesurer un oscillateur* (measure an oscillator: a WebSDR reference and your rig on the same signal).
+- **Poste & chaîne** (rig & chain): **Appliquer au poste** (apply to the rig; the CAT rig follows the cockpit, the followed satellite's Doppler is paused and the log records on QO-100) and **Appliquer à la clé SDR** (apply to the SDR dongle); the **Transpondeur** and *Balayer tout QO-100* (scan all of QO-100; listening); the **Chaîne de station** (station chain; one or more, *Nouvelle chaîne…*, new chain, then **Ajouter**, add), the converters' **OL descente** and **OL montée** (downlink and uplink LO) — tied both ways to the « Chaîne QO-100 » lines of the [converter and transverter table](#converters-calibration-and-alignment); *Mesurer un oscillateur* (measure an oscillator: a WebSDR reference and your rig on the same signal).
 - **Émission** (transmission): the uplink profile (Fixe, Portable…), the estimated EIRP and suggested power, the Pluto's settings; see [Transmitting on QO-100](#transmitting-on-qo-100).
 - **Pointage** (pointing): initial setup, dish pointing and the Sun.
 
 <p align="center"><img src="images/pc-qo100-calage.webp" width="40%" alt="QO-100 cockpit, Calage sub-tab: automatic calibration and beacon lock ticked, « balise cherchée » while the receiver is not running, the stored offset"></p>
+
+## Converters, calibration and alignment
+
+- **The converter and transverter table** (*Réglages › Poste et rotor › Convertisseurs et transverters*): one line per box between the antenna and a device — RF band (sky side), LO, *Inversé* (inverted), and in front of what: **Clé SDR** (SDR dongle), **CAT RX**, **CAT TX**. The first active line that covers the frequency wins; QO-100 presets (9750 LNB to the dongle, LNB + down-converter to 2 m or 70 cm, 2400 uplink from 432 or 144). The cockpit's previous setting becomes the « Chaîne QO-100 » lines, tied to *Poste & chaîne*. **With no converting line, nothing is sent to the rig** (10 489 MHz is not an IC-9700 frequency): the *Poste* chip turns yellow. Hovering the cockpit's RX / TX frequencies: « FI envoyée au poste : … MHz » (IF sent to the rig). Details: [Settings](SatMe-PC-Settings).
+- **Calibrer la clé SDR…** (calibrate the SDR dongle; the table's button, or beside the ppm error of the SDR tab): on a QO-100 CW or PSK beacon, a GSM base station's FCCH tone or a known frequency, SatMe finds the peak, gives the dongle's error in ppm (**Enregistrer**, save) and, behind an LNB, its **real oscillator** (**Corriger l'OL de cette ligne**, correct this line's LO). One measurement cannot split the two errors: calibrate the dongle on a terrestrial reference first, then the beacon. Afterwards, reset the cockpit's calibration.
+- **Aligner…** (align; **Suivi** tab, **Fréquences (Doppler)** card): for a linear transponder, step by step and kept per satellite — the downlink on the beacon (RX calibration), then the uplink with your own dots (TX offset; **you key the transmitter yourself**, the assistant never does), **Mémoriser pour ce satellite** (remember for this satellite).
 
 ## A drifting LNB
 
@@ -70,9 +76,10 @@ This **mitigates** the problem without solving it: **the real answer is an LNB h
 
 ## Transmitting on QO-100
 
-Three ways up to the satellite:
+Four ways up to the satellite:
 
 - **Narrow band in SSB, CW or FT8** — from the cockpit's **Émission** sub-tab, through the **ADALM-PLUTO straight on 2.4 GHz** or the **IC-9700 with an up-converter**: below.
+- **FT8 / FT4 through the IC-9700** — from the **FT8/FT4** tab (**Émission FT8/FT4** card), the rig put in USB-D by itself, never unattended: [FT8 / FT4 transmit](SatMe-PC-FT8-FT4). In the digital segment, weaker than the beacon.
 - **SSTV** (USB, digital or mixed segments) with a Pluto or a bladeRF: [SSTV › Transmitting a picture](SatMe-PC-SSTV#transmitting-a-picture).
 - **DATV** (wide band): [DATV: transmission](SatMe-PC-DATV#transmission).
 
@@ -86,7 +93,7 @@ Three ways up to the satellite:
 ### Two chains
 
 - **ADALM-PLUTO straight on 2.4 GHz** — the **Émission Pluto** panel (right-hand column) holds the PTT. **SSB** (upper sideband) from the **browser's microphone** or a **sound card of this PC**: for **FT8**, WSJT-X's audio output to a virtual card or a loopback, source « carte son du PC ». **CW**: a text sent at the chosen speed (the PTT taken and given back by itself), or **Touche** (key) held: a carrier 700 Hz above the dial, keyed without clicks. The uplink follows the cockpit (**liée**, tied, while transmitting too) or is typed.
-- **IC-9700 + up-converter** — the **Émission IC-9700** panel ([The IC-9700 transmitting](SatMe-PC-Settings#the-ic-9700-transmitting)). Uplink = the rig's frequency + the converter's LO (measured, *Poste & chaîne*), shown on screen; uplink and downlink tied without inversion; the beacon calibration corrects the downlink only. With *Appliquer au poste* ticked, **the PTT is refused on a beacon** or outside the band plan, and **LEILA heard releases it**. **Mesurer l'OL sur ma descente** (measure the LO on my downlink): SatMe keys the IC-9700 in CW (a carrier), finds it on the downlink and keeps the converter's real oscillator in the chain.
+- **IC-9700 + up-converter** — the **Émission IC-9700** panel ([The IC-9700 transmitting](SatMe-PC-Settings#the-ic-9700-transmitting)). Uplink = the rig's frequency + the converter's LO (the *CAT TX* line of the [converter table](#converters-calibration-and-alignment), tied to *Poste & chaîne*; measured), shown on screen; uplink and downlink tied without inversion; the beacon calibration corrects the downlink only. With *Appliquer au poste* ticked, **the PTT is refused on a beacon** or outside the band plan, and **LEILA heard releases it**. **Mesurer l'OL sur ma descente** (measure the LO on my downlink): SatMe keys the IC-9700 in CW (a carrier), finds it on the downlink and keeps the converter's real oscillator in the chain.
 
 ### The band plan
 

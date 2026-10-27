@@ -87,7 +87,7 @@ The page has four fixed parts:
 | **1** | **Ciel** | Suivi, Agenda, Frise, Sked, Carrés, Carte, Avions, Navires, Météo spatiale, METEOR, Sondes |
 | **2** | **QO-100** | the QO-100 cockpit |
 | **3** | **DATV** | DATV reception and transmission |
-| **4** | **Modes** | SSTV, APRS, FT8, Télémesure |
+| **4** | **Modes** | SSTV, APRS, FT8/FT4, Télémesure |
 | **5** | **Carnet** | Carnet, Journal, Planche |
 | **6** | **Station** | Montage, SDR, Son, SatMe-Node, Réglages |
 
@@ -102,7 +102,7 @@ From left to right:
 - **Son**: the decoders' sound chip (see below).
 - **🤖 Auto-pilote**: the master switch of the [SSTV campaigns](SatMe-PC-Passes-and-Agenda#sstv-campaigns-the-auto-pilot) (« Auto-pilote coupé », auto-pilot off, by default).
 - The **next pass** and its countdown (« ISS AOS 8 h 44 »), or the LOS of the pass under way.
-- Red-orange **TX** during a transmission (DATV, SSTV, the IC-9700's PTT, I/Q calibration, test card): **one click stops everything**.
+- Red-orange **TX** during a transmission (DATV, SSTV, FT8 / FT4, the IC-9700's PTT, I/Q calibration, test card): **one click stops everything**.
 - When a newer version is published: the **⬆ 2026.10.NN** badge (see [A new version](#a-new-version)).
 - 🔍 **Commandes** (Ctrl K), **Distant** (the [remote mode](SatMe-PC-Settings#remote-mode)), **🔈 Écouter ici** (listen here: SatMe-PC's sound played in this browser), **?** (the shortcuts), local time and UTC.
 - When they are in use: the **USB knob**'s chip (target and step), the 🔊 loudspeaker of the **spoken announcements** (one click silences them at once).
@@ -154,7 +154,7 @@ In it you will find:
 
 | Key | Effect |
 |---|---|
-| **Esc** | stop every transmission (DATV, SSTV, I/Q calibration, test card) and release the IC-9700's PTT; only stops, never starts anything. Also the header's **TX** light, with one click |
+| **Esc** | stop every transmission (DATV, SSTV, FT8 / FT4, I/Q calibration, test card) and release the IC-9700's PTT; only stops, never starts anything. Also the header's **TX** light, with one click |
 | **Ctrl+K** | the command palette |
 | **1** … **6** | the workspaces: 1 Ciel · 2 QO-100 · 3 DATV · 4 Modes · 5 Carnet · 6 Station |
 | **?** · **F1** · **[** | this help · the manual · unfold or fold the rail |

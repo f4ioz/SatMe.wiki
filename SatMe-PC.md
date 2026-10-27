@@ -15,20 +15,22 @@ SatMe runs on a PC (Linux, Windows, Raspberry Pi) and is driven from a browser. 
 | | Chapter | What you will find there |
 |---|---|---|
 | 1 | [Getting around](SatMe-PC-Getting-around) | starting SatMe-PC and its options, **the quick setup, « Quoi de neuf », the new version badge**, the page (rail, header, status bar), the decoders' sound, Ctrl+K, the F1 manual, the shortcuts, the page on another machine |
-| 2 | [Passes, tracking and agenda](SatMe-PC-Passes-and-Agenda) | Suivi, Doppler, the rotator's plan, horizon, recording, automatic mode, **SSTV campaigns on auto-pilot**, **upcoming activities and their alerts**, timeline, skeds, squares |
-| 3 | [Logbook, journal, phone](SatMe-PC-Logbook-and-Journal) | the logbook and the station live, Wavelog, the phone by QR code, the pass journal, **the globe view**, **sessions of several passes** and their video, video and **the video's SSTV picture**, pass report |
-| 4 | [The QO-100 cockpit](SatMe-PC-QO-100) | the narrow band in four gestures, multiple decoders, PSK31 / RTTY, beacon, a drifting LNB, **transmitting in SSB, CW and FT8** (Pluto direct or IC-9700 + up-converter) |
-| 5 | [DATV](SatMe-PC-DATV) | MiniTiouner, Pluto, bladeRF, **SatMe-Node**; **the ground station's wide band and my reception**; quality, subtitles; DVB-S2 / DVB-S transmission, **Émis \| Reçu** (sent \| received), indoor test |
+| 2 | [Passes, tracking and agenda](SatMe-PC-Passes-and-Agenda) | Suivi, Doppler, the rotator's plan, horizon, recording, automatic mode, **SSTV campaigns on auto-pilot**, **upcoming activities and their alerts** (one-click **Activer l'auto-pilote**), timeline, **skeds on the map or the globe and their video**, squares |
+| 3 | [Logbook, journal, phone](SatMe-PC-Logbook-and-Journal) | the logbook and the station live, Wavelog, the phone by QR code, the pass journal, **the FT4 / FT8 decodes on the replay**, **the globe view**, **sessions of several passes** and their video, video and **the video's SSTV picture**, pass report |
+| 4 | [The QO-100 cockpit](SatMe-PC-QO-100) | the narrow band in four gestures, multiple decoders, PSK31 / RTTY, beacon, a drifting LNB, **transmitting in SSB, CW and FT8** (Pluto direct or IC-9700 + up-converter), aligning a transponder |
+| 5 | [DATV](SatMe-PC-DATV) | MiniTiouner, Pluto, bladeRF, **SatMe-Node**; **the ground station's wide band and my reception**, my spectrum; **pointing**, quality and history, level, beacon calibration; subtitles, **spoken translation**, summary; DVB-S2 / DVB-S transmission, **free slots**, encoder test, ramp, **Émis \| Reçu** (sent \| received), indoor test |
 | 6 | [SSTV](SatMe-PC-SSTV) | reception and **live quality**, **gallery by slide**, ratings, badges, the series' schedule, **correction, re-decoding, merging**, **QSL**, **ARISS pack**, retention, missing-slide alerts, transmission, test card |
 | 7 | [The SSTV sheet](SatMe-PC-SSTV-sheet) | templates, **event**, **fill by slide**, **each box's version**, **stylish sheet** (ISS poster, titles, fonts, effects, frames), background and patches, `.satme-planche` template, **the event report (web and PDF)** |
-| 8 | [Digital modes](SatMe-PC-Digital-modes) | FT8 / FT4, APRS, telemetry (packets, SSDV, FUNcube), voice to text and translation, METEOR, radiosondes |
-| 9 | [The SDR receiver](SatMe-PC-SDR) | RTL-SDR, ADALM-PLUTO, bladeRF, the IC-9700's IF; memories, scanning, sound cleaning, I/Q, test generator, measurements |
+| 8 | [Digital modes](SatMe-PC-Digital-modes) | FT8 / FT4 receiving, APRS, telemetry (packets, **SSDV over several passes**, FUNcube), voice to text and translation, METEOR, radiosondes |
+| 9 | [The SDR receiver](SatMe-PC-SDR) | RTL-SDR, ADALM-PLUTO, bladeRF, the IC-9700's IF; **the satellite scale** over the waterfall, memories, scanning, sound cleaning, I/Q, test generator, measurements |
 | 10 | [Map, aircraft, ships, space weather](SatMe-PC-Map-and-space-weather) | the map without the internet, ADS-B and aircraft scatter, AIS, Kp and aurora |
 | 11 | [The Montage](SatMe-PC-Montage) | the station drawn and lit up live, **several plans**, **the plan of what is running**, the detected chain, the profiles |
-| 12 | [Réglages](SatMe-PC-Settings) | rig (CAT, **IC-9700 over the network and transmitting**), **rotator and its calibration assistant**, orbital elements, interfaces (**the knob on Windows and relayed**), announcements, online services, **start-up (network, port, data folder, updates)**, remote access and HTTPS, backup and **deployment to another PC**, hardware safety |
-| 13 | [Orbits, the Earth in 3D](SatMe-PC-Orbits) | **the 3D globe** and its six looks, details, cities and capitals, relief, the log's contacts; the **2D map**; **a pass played fast**; the Suivi tab's globe |
+| 12 | [Réglages](SatMe-PC-Settings) | rig (CAT, **IC-9700 over the network and transmitting**), **converters and transverters**, **calibrating the SDR dongle**, **rotator and its calibration assistant**, orbital elements, interfaces (**the knob on Windows and relayed**), announcements, online services, **start-up (network, port, data folder, updates)**, remote access and HTTPS, backup and **deployment to another PC**, hardware safety |
+| 13 | [Orbits, the Earth in 3D](SatMe-PC-Orbits) | **the 3D globe** and its six looks, details, cities and capitals, relief, the log's contacts, landmarks, tracks; the **2D map**; **a pass live or played fast**, the **view from the satellite**; **📺 the ISS live**; the **full-screen board** (Vitrine, Pédagogique…); the Suivi tab's globe |
 | 14 | [Antenna polarisation](SatMe-PC-Polarisation) | the **ESP32 box** and the WiMo switch, V / H / right / left from Suivi, the profile at AOS, **probing H / V** and what it learns, the transmit lock |
 | 15 | [The demonstration](SatMe-PC-Demo) | `satme --demo`, a made-up station (QF4DMO), **installing it on a VM or a Raspberry Pi**, making it new again |
+| 16 | [FT8 / FT4 transmit](SatMe-PC-FT8-FT4) | the **Émission FT8/FT4** card through the IC-9700, terrestrial or through a transponder, **USB-D** set by itself, **the rule: never unattended**, the **first on-air test** step by step |
+| 17 | [Awards](SatMe-PC-Awards) | **Agenda › Diplômes**: ARISS SSTV, AMSAT, VUCC, DXCC, WAS…, matched with the gallery and the log, alerts, **the request prepared** (nothing is sent) |
 
 Install: [on Linux](Install-SatMe-PC) · [on Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.md) · [SatMe-Node on a Raspberry Pi](Install-SatMe-Node). What's new: [Release notes](Release-notes).
 
@@ -37,15 +39,15 @@ Install: [on Linux](Install-SatMe-PC) · [on Windows](https://github.com/f4ioz/S
 | Workspace (key) | Tab | What it does | Chapter |
 |---|---|---|---|
 | Ciel (1) | **Suivi** | the passes of the next 24 h, the followed satellite on the sky or the map, the AMSAT box, the Doppler, the rig and the rotator | [2](SatMe-PC-Passes-and-Agenda#suivi-the-passes-and-the-followed-satellite) |
-| | **Agenda** | appointments and automatic mode · SSTV · auto-pilot · Activités à venir (upcoming activities) | [2](SatMe-PC-Passes-and-Agenda#the-agenda-and-the-automatic-mode) |
+| | **Agenda** | appointments and automatic mode · SSTV · auto-pilot · Activités à venir (upcoming activities) · Diplômes (awards) | [2](SatMe-PC-Passes-and-Agenda#the-agenda-and-the-automatic-mode) |
 | | **Frise** · **Sked** · **Carrés** | the passes on a timeline; the common windows with another station; the squares worked | [2](SatMe-PC-Passes-and-Agenda#frise-sked-and-carrés) |
 | | **Carte** · **Avions** · **Navires** · **Météo spatiale** | the shared map; ADS-B; AIS; Kp, solar flux, aurora | [10](SatMe-PC-Map-and-space-weather) |
-| | **Orbites** | the Earth in 3D and the satellites on their orbits, the 2D map, a pass animated | [13](SatMe-PC-Orbits) |
+| | **Orbites** | the Earth in 3D and the satellites on their orbits, the 2D map, a pass animated, the view from the satellite, the ISS live, the full-screen board | [13](SatMe-PC-Orbits) |
 | | **METEOR** · **Sondes** | LRPT pictures; radiosondes | [8](SatMe-PC-Digital-modes#meteor) |
 | QO-100 (2) | **QO-100** | the narrow band cockpit | [4](SatMe-PC-QO-100) |
 | DATV (3) | **DATV** | reception, transmission, quality, subtitles | [5](SatMe-PC-DATV) |
 | Modes (4) | **SSTV** | reception, transmission, test card, pictures, settings | [6](SatMe-PC-SSTV) |
-| | **APRS** · **FT8** · **Télémesure** | APRS and KISS radio; FT8 / FT4; packets, SSDV, FUNcube | [8](SatMe-PC-Digital-modes) |
+| | **APRS** · **FT8/FT4** · **Télémesure** | APRS and KISS radio; FT8 / FT4 receive and transmit; packets, SSDV, FUNcube | [8](SatMe-PC-Digital-modes) · [16](SatMe-PC-FT8-FT4) |
 | Carnet (5) | **Carnet** · **Journal** | the logbook; the passes replayed | [3](SatMe-PC-Logbook-and-Journal) |
 | | **Planche** | the SSTV sheet and the event report | [7](SatMe-PC-SSTV-sheet) |
 | Station (6) | **Montage** | the station chain | [11](SatMe-PC-Montage) |
@@ -63,7 +65,7 @@ Install: [on Linux](Install-SatMe-PC) · [on Windows](https://github.com/f4ioz/S
 
 ## Safety, in two lines
 
-**Nothing transmits without a confirmed click** (DATV, SSTV, the IC-9700's PTT), under rules written in the code; **Esc** or the **TX** light stops everything. **Nothing goes out to the internet without a ticked box** (only the look for a new version, one question to GitHub a day, is ticked by default; nothing is installed by itself). The details: [Hardware safety](SatMe-PC-Settings#hardware-safety).
+**Nothing transmits without a confirmed click** (DATV, SSTV, the IC-9700's PTT; FT8 / FT4 never unattended), under rules written in the code; **Esc** or the **TX** light stops everything. **Nothing goes out to the internet without a ticked box** (only the look for a new version, one question to GitHub a day, is ticked by default; nothing is installed by itself). The details: [Hardware safety](SatMe-PC-Settings#hardware-safety).
 
 ## The PDF manual
 

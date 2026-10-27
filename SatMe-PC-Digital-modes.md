@@ -8,7 +8,7 @@ FT8 / FT4, APRS, satellite telemetry (packets, SSDV, FUNcube), voice written out
 
 ## FT8 / FT4
 
-**Where**: workspace **Modes** (key **4**) › **FT8**. At the top: **Écouter** / **Arrêter** (listen / stop), **FT8** or **FT4**, **Effacer** (clear), *Filtrer* (filter: callsign, country, square…), *CQ seulement* (CQ only), **📊 Tableau** (table) or **💬 Messages**, and **👁 Stations guettées** (watched stations: the callsigns to watch for, « K1ABC EA8/F4XYZ »). The sound: the rig's through the sound card (Son tab) or the SDR dongle; the PC's clock must be right to the second (NTP). On QO-100, the cockpit has its own FT8 decoder (see [QO-100](SatMe-PC-QO-100#the-decoder)).
+**Where**: workspace **Modes** (key **4**) › **FT8/FT4** (all on one page: the waterfall, decoded lines and « Qui appeler maintenant » on the left, the **Émission FT8/FT4** card and the radar on the right). At the top: **Écouter** / **Arrêter** (listen / stop), **FT8** or **FT4**, **Effacer** (clear), *Filtrer* (filter: callsign, country, square…), *CQ seulement* (CQ only), **📊 Tableau** (table) or **💬 Messages**, and **👁 Stations guettées** (watched stations: the callsigns to watch for, « K1ABC EA8/F4XYZ »). The sound: the rig's through the sound card (Son tab) or the SDR dongle; the PC's clock must be right to the second (NTP). On QO-100, the cockpit has its own FT8 decoder (see [QO-100](SatMe-PC-QO-100#the-decoder)).
 
 A tab made to see the band, not only to read it:
 
@@ -20,6 +20,10 @@ A tab made to see the band, not only to read it:
 - **💬 Messages**, like a messaging app: the conversations between two stations (flags, last message, ✓ when the QSO is complete), each one as bubbles, or everything as it comes. Each message says what it is: 📣 call, 📍 square, 📶 report, ✅ report received, 🤝 RR73 / 73.
 
 **The decoder**, measured on a corpus of whole slots (weak stations down to −22 dB, overlaps, Doppler slopes, FT4): the satellite's known **Doppler drift** removed before decoding; each candidate read in its own narrow channel (start to 1/32 of a symbol, frequency to 1/16 of a tone); decoded signals **subtracted** and the remainder searched again; the residual drift searched, and that of an LNB on the move (up to ±15 Hz/s, see [A drifting LNB](SatMe-PC-QO-100#a-drifting-lnb)); **hashed callsigns** recovered (`<CALLSIGN>` when known); during a QSO, **a priori decoding** of the other station's possible replies (marked *ap*). SatMe-PC digs deeper when the satellite is low or time is left in the slot. FT8 listening (on or not) and the FT8 / FT4 mode are kept from one restart to the next.
+
+Reports show as sent: « R-12 » with its R, « -07 » on two digits; free text is decoded.
+
+**Transmitting FT8 / FT4** through the IC-9700 (**Émission FT8/FT4** card: answer with a double-click, **📣 Appeler CQ**, automatic sequence, USB-D, never unattended, a first test step by step): its own page, [FT8 / FT4: receiving and transmitting](SatMe-PC-FT8-FT4).
 
 **PSK Reporter** (*Réglages › Services en ligne*, online services; off by default): the FT8 / FT4 stations heard sent every 5 minutes with their square, the frequency and the satellite — only when the frequency is certain (rig on CAT).
 
@@ -58,7 +62,14 @@ The **Paquets** sub-tab decodes cubesats in FSK or GMSK from 1200 to 9600 bit/s,
 
 ### SSDV pictures
 
-The **Images SSDV** sub-tab rebuilds the SSDV pictures (JPEG in 256-byte packets, CRC-32 and Reed-Solomon) found in the decoded frames, packet by packet; the blocks of missing packets stay grey. Pictures are kept in `telemesure/ssdv/`.
+The **Images SSDV** sub-tab rebuilds the SSDV pictures (JPEG in 256-byte packets, CRC-32 and Reed-Solomon) found in the decoded frames, packet by packet; the blocks of missing packets stay grey.
+
+- **Over several passes**: satellites often send a picture again, or its rest, an orbit or a day later. A packet with the same callsign and image number as a picture received within the last 3 days, of the same size and quality, completes it; the image number is a single byte and comes round, so a packet number already there with other bytes, or one past the end of a finished picture, starts a new picture. Duplicates (both bit readings, a replay, an import) are kept once; every packet's CRC is checked.
+- Each picture shows **N/M paquets, X %** (M guessed, « ≈ », until the last packet came), **en cours** or **complète**, a **strip** of its packets coloured by the pass that brought them (dark: missing), and the list of passes (time, packets, source). The picture updates live during the pass.
+- **Kept on disk**: each picture's packets in `telemesure/ssdv/paquets/<id>.jsonl` (one line a packet, read back at start: a picture under way survives a restart). A complete picture is written as a JPEG in `telemesure/ssdv/` and joins the gallery.
+- **⤓ PNG / ⤓ JPEG** export a picture as it stands (missing blocks grey); **Abandonner** forgets a picture under way and its packets.
+- **Importer des paquets…**: the packets of a missed pass from a file — raw SSDV packets one after the other, a KISS file, or SatMe's frame log (`telemesure/paquets/*.jsonl`, with its times). They join the pictures like received ones, as a pass of their own named after the file. (I/Q or WAV recordings replayed through the SDR are treated as tests and do not feed the pictures.)
+- In the demonstration (`--demo`), two made-up pictures put together over two passes: one complete, one still a few packets short.
 
 ### BPSK: FUNcube and the QO-100 beacon
 

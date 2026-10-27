@@ -87,6 +87,16 @@ Four tabs on the right:
 
 **+ Passage** (at the top): a pass made from nothing — the **Satellite**, the **Passage** (those of the last 7 days, or *autres heures…*, other times: start and end by hand), **Créer le passage** (create the pass); then its recording, its pictures and its contacts in *Ajouter*. A pass is deleted from the journal with **Supprimer** in its header (see above).
 
+### FT4 / FT8 decodes on the replay
+
+When a pass (or a session) has FT4 / FT8 decodes, **Options › Décodages FT4/FT8** shows them in a panel laid over the view: the messages received **up to the replay's time** — the slot's UTC time, dB, message, the country's flag; CQs in green, your callsign in red, the stations worked during the pass in pink.
+
+- **Drag it** to place it, its **corner** (or the wheel) for its size, the text follows; **Visibilité** (visibility) 0 to 100 %; newest **at the bottom** (as in WSJT-X) or **at the top**.
+- Kept with the pass (with each pass of a session), shown the same in the picture, the GIF and the video, in 16:9 as in 9:16 (the country written as a code there: FR, EA…).
+- **Where they come from**: what the FT8/FT4 tab decodes is noted as it goes (`ft8-journal/`, with the followed satellite) and kept beside the pass when it ends (`journal/<pass>.ft`); for an earlier pass, the test bench's slots (`ft8-tranches/`, when their recording is on) count too.
+- **Redécoder depuis l'enregistrement** (decode again from the recording; FT8 or FT4): the pass's sound read again slot by slot with SatMe's decoder (no Doppler correction); what is found is added.
+- In the demo, RS-44's last pass has made-up FT4 decodes.
+
 ### One pass or several: the same editor
 
 An opened pass is a session of **one** pass; a session groups several. **One editor** for both: the same preview, the same tabs (**Moments**, **Options**, **Fabriquer**, **Ajouter**), the same settings, the same files.
@@ -121,7 +131,7 @@ An opened pass is a session of **one** pass; a session groups several. **One edi
 
 <p align="center"><img src="images/pc-journal-globe.webp" width="100%" alt="Journal, Globe view: an ISS pass on the cartoon, Chase camera, the footprint over Europe, the SSTV picture beside the station F4IOZ JN18FS, the contacts with their callsigns; on the right the Moments"></p>
 
-- **At the top right**, its choices: the **look** (the six of the Orbites tab), the **camera** (*Vue d'ensemble*, overview; *Poursuite*, chase; *Depuis la station*, from the station), **Villes** (cities: *toutes*, all; *capitales*, capitals; *aucune*, none), the city's **nom** (name), its country's **drapeau** (flag) or both, **Détails** (details: *simples*, *normaux*, *riches*).
+- **At the top right**, its choices: the **look** (the six of the Orbites tab), the **camera** (*Vue d'ensemble*, overview; *Poursuite*, chase; *Depuis la station*, from the station; *Vue du satellite*, the Earth seen straight below the satellite — see [Orbites](SatMe-PC-Orbits#seen-from-the-satellite)), **Villes** (cities: *toutes*, all; *capitales*, capitals; *aucune*, none), the city's **nom** (name), its country's **drapeau** (flag) or both, **Détails** (details: *simples*, *normaux*, *riches*).
 - **Drag** moves the globe on the screen, to make room for the SSTV picture; **double-click** puts it back in the centre; the **wheel** sets the height. The video keeps it where it is.
 
 ### Session: several passes animated

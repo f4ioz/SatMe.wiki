@@ -87,7 +87,7 @@ La page a quatre parties fixes :
 | **1** | **Ciel** | Suivi, Agenda, Frise, Sked, Carrés, Carte, Avions, Navires, Météo spatiale, METEOR, Sondes |
 | **2** | **QO-100** | le cockpit QO-100 |
 | **3** | **DATV** | réception et émission DATV |
-| **4** | **Modes** | SSTV, APRS, FT8, Télémesure |
+| **4** | **Modes** | SSTV, APRS, FT8/FT4, Télémesure |
 | **5** | **Carnet** | Carnet, Journal, Planche |
 | **6** | **Station** | Montage, SDR, Son, SatMe-Node, Réglages |
 
@@ -102,7 +102,7 @@ De gauche à droite :
 - **Son** : la puce du son des décodeurs (voir plus bas).
 - **🤖 Auto-pilote** : l'interrupteur général des [campagnes SSTV](SatMe-PC-Passages-et-Agenda#campagnes-sstv--lauto-pilote) (« Auto-pilote coupé » d'origine).
 - Le **prochain passage** et son décompte (« ISS AOS 8 h 44 »), ou le LOS du passage en cours.
-- **TX** rouge-orange pendant une émission (DATV, SSTV, PTT de l'IC-9700, calibration I/Q, mire) : **un clic arrête tout**.
+- **TX** rouge-orange pendant une émission (DATV, SSTV, FT8 / FT4, PTT de l'IC-9700, calibration I/Q, mire) : **un clic arrête tout**.
 - Quand une version plus récente est publiée : le badge **⬆ 2026.10.NN** (voir [Une nouvelle version](#une-nouvelle-version)).
 - 🔍 **Commandes** (Ctrl K), **Distant** (le [mode distant](SatMe-PC-Reglages#mode-distant)), **🔈 Écouter ici** (le son de SatMe-PC joué dans ce navigateur), **?** (les raccourcis), l'heure locale et l'heure UTC.
 - Quand elles sont en service : la puce de la **molette USB** (cible et pas), le haut-parleur 🔊 des **annonces vocales** (un clic coupe tout de suite).
@@ -154,7 +154,7 @@ On y trouve :
 
 | Touche | Effet |
 |---|---|
-| **Échap** | arrêt de toute émission (DATV, SSTV, calibration I/Q, mire) et relâche le PTT de l'IC-9700 ; n'arrête que, ne démarre jamais rien. Aussi le voyant **TX** du bandeau, d'un clic |
+| **Échap** | arrêt de toute émission (DATV, SSTV, FT8 / FT4, calibration I/Q, mire) et relâche le PTT de l'IC-9700 ; n'arrête que, ne démarre jamais rien. Aussi le voyant **TX** du bandeau, d'un clic |
 | **Ctrl+K** | la palette de commandes |
 | **1** … **6** | les espaces : 1 Ciel · 2 QO-100 · 3 DATV · 4 Modes · 5 Carnet · 6 Station |
 | **?** · **F1** · **[** | cette aide · le manuel · déplier ou replier le rail |

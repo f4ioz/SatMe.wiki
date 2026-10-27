@@ -4,7 +4,7 @@
 
 ← [Guide SatMe-PC](SatMe-PC-fr) · *Octobre 2026*
 
-L'espace **Ciel** (touche **1**) : les passages, le satellite suivi et son Doppler, l'enregistrement, l'agenda et le mode automatique, les campagnes SSTV en auto-pilote, les activités à venir lues en ligne, la frise, les skeds et les carrés.
+L'espace **Ciel** (touche **1**) : les passages, le satellite suivi et son Doppler, l'enregistrement, l'agenda et le mode automatique, les campagnes SSTV en auto-pilote, les activités à venir lues en ligne, les diplômes, la frise, les skeds et les carrés.
 
 ## Suivi : les passages et le satellite suivi
 
@@ -121,14 +121,31 @@ Ce que les satellites vont émettre et que SatMe décode, d'après des sources p
 - **La liste**, par jour (et *Vu récemment* en tête) : satellite, type (SSTV, Contact ARISS, SSDV, LRPT), confiance (*annoncé*, *confirmé par écoutes · N*, *vu récemment*), *en cours*, période en heure locale et UTC, fréquence, mode, rythme, **tes passages** pendant l'activité avec leur élévation maximale, sources et liens. Deux sources qui disent la même chose font une seule activité.
 - **Prévenir** : *Une nouvelle activité annoncée (une fois)* (un contact ARISS seulement s'il passe ici), *Avant chaque passage utile pendant une activité : N min avant l'AOS* (10), *« Ça émet maintenant »* quand des écoutes AMSAT arrivent. Une bulle en bas à droite de la page (📡, ⏰, 🛰), dite à voix haute si les [annonces](SatMe-PC-Reglages#annonces-vocales) parlent ; les dix dernières dans **Dernières alertes**. Les alertes de [diapo manquante](SatMe-PC-SSTV-fr#options-sstv) passent par le même chemin.
 - **Préparer la campagne SSTV** (sur une SSTV annoncée) : ouvre *SSTV · auto-pilote* avec le formulaire rempli (satellite, fréquence, mode, période, rythme, lien) ; **rien n'est enregistré** avant « Enregistrer la campagne ».
+- **Activer l'auto-pilote** (sur chaque activité SSTV) : la campagne en un clic. Une confirmation montre le satellite, la fréquence (sans fréquence annoncée : l'émetteur SSTV du satellite), le mode, la période (des jours entiers de 00:00 à 23:59 quand l'horaire est à confirmer ; « dates non annoncées » pour une simple nouvelle), les passages utiles avec l'**Élévation minimale** à partir de laquelle ils comptent — d'origine l'élévation la plus basse du rotor (*Réglages › Poste et rotor*) ou l'élévation minimale de la station, la plus haute des deux ; modifiable, la liste suit — et la chaîne par défaut (sans profil, son du poste, poste et rotor suivis, enregistré, décodé, annoncé). **Réception seulement : rien n'est émis.**
+  - **Confirmer** crée la campagne, l'active et **allume l'auto-pilote** s'il était coupé (la confirmation le dit) ; **Modifier avant…** ouvre le formulaire rempli. Un second clic ne crée pas de doublon (il ne reprend que l'élévation confirmée).
+  - La carte affiche ensuite **Auto-pilote actif ✓**, le prochain passage reçu, **Suspendre** et **Voir la campagne**. Si l'activité change de dates à une lecture suivante, la campagne suit — sauf si sa période a été modifiée à la main dans *SSTV · auto-pilote* (une activité sans dates n'est jamais déplacée).
+  - Un satellite nommé sans son numéro (« UMKA-1 » = « UmKA 1 (RS40S) », « ERMINAZ-2U devient AO-129 ») est cherché dans le catalogue ; sinon la confirmation le fait choisir (les plus probables d'abord) et le choix est retenu (`activites-satellites.json`). Le SSDV, les contacts ARISS et METEOR n'ont pas d'auto-pilote.
+
+## Diplômes
+
+**Où** : Ciel › **Agenda** › sous-onglet **Diplômes**. Les diplômes que la station peut demander — le diplôme ARISS SSTV de chaque session, les certificats annoncés par AMSAT, AMSAT-UK et AMSAT-F, les diplômes permanents (VUCC, DXCC, WAS satellite, AMSAT…) — et où elle en est pour chacun, d'après la galerie SSTV et le carnet. SatMe prépare la demande ; **rien n'est jamais envoyé**. Tout est sur sa page : [Diplômes](SatMe-PC-Diplomes).
 
 ## Frise, Sked et Carrés
 
 - **Frise** (Ciel › Frise) : les passages des ★ favoris, du satellite suivi et de l'agenda sur une frise de **6 h, 12 h, 24 h ou 48 h** ; 🤖 les passages de l'auto-pilote ; un clic suit le satellite.
-- **Sked** (Ciel › Sked) : *Son carré* (IN80, FN31…), le **satellite**, *Il voit au-dessus de N°*, **Chercher** : les fenêtres des 48 h où vous voyez tous deux le satellite (une minute au moins), avec l'élévation maximale de chaque côté. **▶** rejoue une fenêtre sur la carte et les deux ciels (⏸, le curseur), **Vidéo** en fait un MP4 à envoyer à l'autre station. *Réglages › Services en ligne › Skeds annoncés (hams.at)* montre aussi les skeds annoncés sur hams.at.
+- **Sked** (Ciel › Sked) : *Son carré* (IN80, FN31…), le **satellite**, *Il voit au-dessus de N°*, **Chercher** : les fenêtres des 48 h où vous voyez tous deux le satellite (une minute au moins), avec l'élévation maximale de chaque côté. **▶** rejoue une fenêtre sur la carte ou le globe et les deux ciels (⏸, le curseur), **Vidéo** en fait un MP4 à envoyer à l'autre station — voir [Sked](#sked--une-fenêtre-commune-sur-la-carte-ou-le-globe). *Réglages › Services en ligne › Skeds annoncés (hams.at)* montre aussi les skeds annoncés sur hams.at.
 - **Carrés** (Ciel › Carrés) : les carrés contactés sur une carte (glisser, molette ; double-clic : recadrer), la liste filtrable (carré, QSO, km, stations).
 
 <p align="center">
 <img src="images/pc-sked.webp" width="49%" alt="Sked : les fenêtres communes avec une autre station, rejouées sur la carte">
 <img src="images/pc-carres.webp" width="49%" alt="Carrés contactés sur la carte">
 </p>
+
+## Sked : une fenêtre commune, sur la carte ou le globe
+
+**Où** : Ciel › **Sked**. Le carré de l'autre station (IN80, FN31…), le satellite, l'élévation au-dessus de laquelle elle le voit, **Chercher** : les fenêtres des 48 h où vous voyez tous deux le satellite (une minute au moins), avec l'élévation maximale de chaque côté. **▶** en rejoue une, avec les deux ciels (*Moi*, *Lui*) ; le curseur et ⏸ la pilotent.
+
+- **Carte** ou **Globe** : la fenêtre rejouée sur la carte (d'origine) ou sur le globe de l'onglet [Orbites](SatMe-PC-Orbites) — les deux stations nommées, la trace du satellite avec en vert la partie où vous le voyez tous deux, son empreinte. Glisser pour tourner, molette pour zoomer, double-clic pour recadrer. Le choix est gardé.
+- **Réglages du globe** : le rendu (les six de l'onglet Orbites), la caméra (*les deux stations*, *poursuite du satellite*, *depuis ma station*, *vue du satellite* : la Terre vue à la verticale du satellite — voir [Vue du satellite](SatMe-PC-Orbites#vue-du-satellite)), les détails, les villes et leurs noms, les monuments (leur taille et leurs familles) et les **Traces**.
+- **Vidéo** : un MP4 de la fenêtre telle qu'affichée, au format choisi à côté du bouton — **16:9** (1920×1080), **16:9 · 720p** ou **9:16** (téléphone debout) —, sur la carte ou sur le globe avec son rendu, sa caméra et ses réglages : les deux stations nommées (toi en ambre avec indicatif · locator, l'autre avec son locator), le satellite et son empreinte, la trace avec la fenêtre commune en vert, le trait vers chaque station qui le voit, les deux ciels et un bandeau (satellite, date et heures UTC, élévations max, « vous le voyez tous deux », SatMe). Le globe fixe (*les deux stations*, *depuis ma station*) se fait en une dizaine de secondes sur un PC, une à deux minutes sur un Raspberry Pi 4 ; une caméra qui bouge redessine la Terre à chaque image : 30 s à 1 min 30 sur un PC, 5 à 15 min sur un Pi (*Carte ancienne* la plus lente). Il faut ffmpeg.
+- **Globe animé (comme à l'écran)** (en Globe) : la vidéo est filmée par le navigateur sur le vrai globe de la page — relief, nuages, monuments, décor animé du dessin animé, le rendu et la caméra des *Réglages du globe* : 24 s du passage puis 3 s de la fenêtre, avec la même bande et les deux ciels. Un panneau montre l'image et l'avancement (**Annuler**) ; **garde l'onglet visible** (≈ 30 s), sinon le navigateur met l'enregistrement en pause. SatMe-PC en fait ensuite un MP4 (H.264) rangé avec les autres ; s'il n'y arrive pas, la vidéo telle qu'enregistrée (WebM ou MP4) se télécharge. Il faut un navigateur récent (Chrome, Edge, Firefox) avec WebGL ; sinon la case est grisée et **Vidéo** fait celle de SatMe.

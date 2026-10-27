@@ -23,6 +23,12 @@ Above the spectrum: **Largeur vue** (width shown; 12 to 176 kHz), **Caler sur le
 
 The **SDR** tab: listening (the followed satellite, Doppler corrected, or a frequency), demodulation (NFM, USB, LSB, AM; width, squelch, de-emphasis), the spectrum and waterfall, the vernier and magnifier. On the spectrum a click tunes, the wheel zooms, dragging moves the view within the 176 kHz the receiver sees, the passband's edges can be pulled; on the waterfall the wheel tunes; on the keyboard ← → one step, ↑ ↓ ten steps. **Reception only.**
 
+### The satellite scale
+
+**The satellite scale** (between the spectrum and the waterfall): every known downlink in the view, where your station hears it now (Doppler and the satellite's manual correction included). **Green**: above the horizon; **white**: rising within 5 min; **grey**: below (its trace may still show). A linear transponder is a band whose edges follow the Doppler (**blue** when up). The followed transmitter is highlighted, favourites in bold; hovering gives name, mode, Doppler, elevation/azimuth, time to AOS or LOS. A click on a name follows that transmitter; inside a band it tunes there and keeps the place in the band as the Doppler moves it; elsewhere a plain fixed frequency. The orange rectangle is the passband: the wheel on it fine-tunes (**Alt**: ten times faster); elsewhere the wheel zooms, dragging pans, a pinch zooms on a phone. **Ctrl + wheel** or **Ctrl + drag** on a satellite sets its *correction manuelle* (kept for it, the same as the satellite panel's RX calibration). The demonstration (`--demo`) puts its test generator's signals on the satellites up in view.
+
+**Calibrer la clé SDR…** (calibrate the dongle; beside the ppm error, or in the converter table): on a QO-100 beacon, a GSM base station's FCCH tone or a known frequency, SatMe finds the peak and gives the dongle's error in ppm, saved in one click, and behind an LNB its real oscillator. The details: [Converters, transverters and calibration](SatMe-PC-Settings#converters-transverters-and-calibration).
+
 ### CTCSS
 
 - **CTCSS**: in NFM the sub-tone heard (the 50 tones from 67.0 to 254.1 Hz) is read under the voice in less than a second and shown beside the level (« CTCSS 67,0 Hz », its deviation on hover). **Sous-ton** (Démodulation card, *aucun* (none) by default): the tone squelch — the sound (speaker, decoders, voice to text) passes only while that tone is heard. Reception only; the test generator can put one under its FM signal.

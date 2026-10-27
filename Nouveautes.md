@@ -8,6 +8,31 @@ Les versions publiées sur Google Play, de la plus récente à la plus ancienne.
 
 Chaque version sur [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases) : `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows), `SHA256SUMS`. SatMe-PC montre lui-même ces notes (fenêtre **Quoi de neuf**) et dit quand une version plus récente est publiée.
 
+### SatMe-PC 2026.10.33 (à paraître)
+
+*Brouillon : la version n'est pas encore publiée ; la liste suit la section « Prochaine version » de `pc/NOUVEAUTES.md`.*
+
+- **[FT8 / FT4 en émission](SatMe-PC-FT8-FT4-fr)** (onglet **FT8/FT4**, carte **Émission FT8/FT4**) : par l'IC-9700 que SatMe tient déjà, en terrestre ou par un transpondeur linéaire (RS-44, QO-100) avec le Doppler. **Double-clic sur une ligne** pour répondre, **📣 Appeler CQ**, Tx1–Tx6 modifiables, séquence automatique jusqu'à RR73/73, **✓ Noter le QSO**. **Pas de QSO sans opérateur** : un QSO ne commence que par ton geste, un chien de garde de présence (3 min) arrête l'émission, **■ Arrêter l'émission** et **Échap** toujours là ; refus si l'horloge dérive. **Mode données (USB-D)** mis tout seul pendant l'émission armée, le mode d'avant remis à l'arrêt. L'onglet tient sur une page ; en réception, « R-12 », les reports sur deux chiffres et le texte libre sont lus.
+- **Journal › décodages FT4 / FT8 sur le rejeu** (*Options › Décodages FT4/FT8*) : un cadre posé sur la vue, à placer et dimensionner, repris par la vidéo (16:9 et 9:16) ; **Redécoder depuis l'enregistrement**.
+- **Sked sur le globe** : la fenêtre commune rejouée aussi sur le globe d'Orbites (rendus, caméras, **Réglages du globe**), sa **vidéo** sur la carte ou le globe en **16:9 ou 9:16**, et **Globe animé (comme à l'écran)** filmé par le navigateur.
+- **Orbites** : la caméra **Vue du satellite** (aussi dans le Sked et le Journal), le curseur **Traces**, **📺 ISS en direct** (vidéo NASA, source trouvée toute seule), le logo en plein écran ; le **Tableau** : fiches jamais coupées, en *Vitrine* le globe à côté de l'encart (taille et côté réglables) et plus de « venez écouter » d'office, le globe déplaçable.
+- **[Agenda › Diplômes](SatMe-PC-Diplomes)** : les diplômes à obtenir (ARISS SSTV, certificats AMSAT, VUCC, DXCC, WAS…) comparés aux images et au carnet, alertes, **Préparer la demande** — rien n'est envoyé.
+- **Agenda › Activités à venir › Activer l'auto-pilote** : une campagne SSTV créée et activée en un clic, à partir de l'élévation la plus basse du rotor (ou l'élévation minimale de la station), modifiable dans la confirmation ; réception seulement.
+- **DATV, réception** : **Pointage** (MER en très gros, tendance, maximum, son), **historique** de qualité, **niveau** d'après les AGC, **calage auto sur la balise**, **Mon spectre** (un SDR sur la même tête), réglages LongMynd et décodage tolérant ; sous-titres : **traduction parlée**, **affichage** réglable, **résumé** de la station reçue.
+- **DATV, émission** : **créneaux** libres ou occupés, **résumé du signal**, **Tester l'encodeur**, source **Horloge en direct**, **rampe** du gain et **puissance calibrée** par débit.
+- **SDR** : l'**échelle des satellites** entre le spectre et la cascade (Doppler compris, clic pour suivre, Ctrl + molette pour la correction). **Convertisseurs et transverters** : une table par bande et par appareil ; **Calibrer la clé SDR…** et **Aligner…** un transpondeur.
+- **Télémesure › Images SSDV** complétées sur **plusieurs passages**, gardées sur le disque, **Importer des paquets…**.
+
+### SatMe-PC 2026.10.32
+
+[La page de la version](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.32) — QO-100 en émission bande étroite, la polarisation d'antenne, la démonstration, la légende compacte des vidéos, la DATV plus sûre.
+
+- **[QO-100, émission bande étroite](SatMe-PC-QO-100-fr)** (cockpit › sous-onglet **Émission**) : l'ADALM-PLUTO en direct sur 2,4 GHz en BLU (micro du navigateur, ou une carte son pour FT8 depuis WSJT-X) et en CW, son oscillateur garé sous le transpondeur, le plan de bande AMSAT-DL par mode, PTT avec chien de garde 2 s et minuterie, essai sur charge à chaque démarrage, coupure si LEILA est entendue ; profils **Fixe / Portable** (PIRE estimée, puissance conseillée) ; l'**IC-9700 + convertisseur** avec son OL mesuré sur sa propre descente.
+- **[Polarisation d'antenne](SatMe-PC-Polarisation-fr)** (nouveau module) : un boîtier ESP32 en USB commande un commutateur WiMo (V, H, droite, gauche) ; **Suivi › Polarisation**, le profil à l'AOS, **Sonder H/V** et ce que ça apprend ; un **ESP32 virtuel** pour tout essayer.
+- **[Démonstration](SatMe-PC-Demo-fr)** : `satme --demo`, une station fictive (QF4DMO) ; l'archive `satme-demo.tar.gz` pour une VM ou un Raspberry Pi.
+- **Journal, vidéo 16:9** : la légende ne prend plus que 19 % de l'image, en trois colonnes.
+- **DATV** : sous-titres comme à la télé, rien de coupé ; les indicatifs lus dans l'image suivent la station (**Vus avant**) ; les listes le plus récent en haut ; **Essayer aussi** d'autres débits, **Relance automatique**, la **Marge (D)**.
+
 ### SatMe-PC 2026.10.31
 
 [La page de la version](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.31) — un seul éditeur dans le Journal (16:9 ou 9:16), Orbites en direct, le tableau et sa Vitrine, les fiches des satellites avec photo, les modules.

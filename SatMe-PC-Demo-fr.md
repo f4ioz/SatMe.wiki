@@ -11,7 +11,7 @@ Une **station SatMe-PC fictive** qui a l'air d'avoir vécu : pour montrer SatMe-
 ## Ce que c'est
 
 - **Une station inventée** : l'indicatif **QF4DMO**, à Clermont-Ferrand (JN15MS). Tous les indicatifs de la démonstration commencent par **Q**, une série que l'UIT garde pour les codes Q et n'attribue à aucun pays : aucun ne peut appartenir à quelqu'un. Les correspondants n'ont qu'un prénom.
-- **Des données qui ont l'air vraies** : favoris (ISS, SO-50, AO-91, RS-44, AO-7, FO-29, QO-100, AO-123, PO-101), un carnet d'environ deux cents contacts sur quarante jours, un journal d'une vingtaine de passages des dix derniers jours (la plupart suivis avec le poste et le rotor virtuels : Doppler, S-mètre), une campagne SSTV en cours et ses images (une série de douze dessinée par SatMe, aucune photo de personne), le Montage de la station.
+- **Des données qui ont l'air vraies** : favoris (ISS, SO-50, AO-91, RS-44, AO-7, FO-29, QO-100, AO-123, PO-101), un carnet d'environ deux cents contacts sur quarante jours, un journal d'une vingtaine de passages des dix derniers jours (la plupart suivis avec le poste et le rotor virtuels : Doppler, S-mètre), une campagne SSTV en cours et ses images (une série de douze dessinée par SatMe, aucune photo de personne), deux images SSDV assemblées sur deux passages (l'une complète, l'autre à quelques paquets près), des décodages FT4 fictifs sur le dernier passage de RS-44 (Journal › Options › Décodages FT4/FT8), le Montage de la station.
 - **Toujours récentes** : les vrais passages des jours précédents, calculés au premier lancement ; passages, carnet et images sont refaits quand ils ont plus de deux jours (au démarrage et chaque heure). Les éléments orbitaux sont dans le programme : **pas besoin d'Internet** ; avec, ils sont mis à jour.
 - **Du matériel virtuel branché** : un IC-9700 simulé (Doppler, PTT sans rien ouvrir), un rotor qui suit, le récepteur SDR sur son **générateur d'essai** (le cockpit QO-100 nomme ses signaux fabriqués), des avions et des navires d'essai, un boîtier de polarisation virtuel, et comme carte son une **mire SSTV** : une image de la série toutes les quarante secondes environ, décodée en direct dans l'onglet SSTV.
 - **Un bandeau « DÉMO — données fictives »** sur chaque page, avec **Remettre à neuf**.
@@ -20,6 +20,7 @@ Une **station SatMe-PC fictive** qui a l'air d'avoir vécu : pour montrer SatMe-
 
 - Aucun port série, aucune carte son (entrée ni sortie), aucun SDR, MiniTiouner, SatMe-Node ni IC-9700 par le réseau n'est ouvert.
 - DATV, SSTV, correction I/Q, APRS et bande étroite QO-100 **n'émettent pas**.
+- **FT8 / FT4** : l'émission est simulée (le son fabriqué puis jeté) et des stations fictives (indicatifs en Q) appellent CQ et répondent : on essaie la carte **Émission FT8/FT4** sans radio.
 - **Rien n'est envoyé sous l'indicatif fictif** : ni PSK Reporter, ni écoute AMSAT, ni carnet en ligne, ni SatNOGS, ni salon.
 - Son propre dossier (`~/.satme-demo`, ou `--dossier`), jamais `~/.satme` ; un dossier qui contient déjà d'autres données est refusé.
 - Ouverte au réseau (`--reseau`), la page garde son mot de passe : il ne peut pas être retiré.

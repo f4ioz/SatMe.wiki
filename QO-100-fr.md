@@ -29,7 +29,7 @@ Chaque site a ses convertisseurs, et chaque oscillateur son erreur propre. Décr
 | **Convertisseur de montée** (transverter) | un 2400 piloté en 432 a un oscillateur de 1968 MHz |
 | **Poste de la station** | le même réglage que dans Radio (CAT) |
 
-En face de chaque choix, SatMe affiche la fréquence que le poste montrerait pour l'endroit où tu es. **Prise directe (aucun convertisseur)** le retire. Les convertisseurs apparaissent aussi, en lecture seule, dans **Paramètres › Convertisseurs**.
+En face de chaque choix, SatMe affiche la fréquence que le poste montrerait pour l'endroit où tu es. **Prise directe (aucun convertisseur)** le retire. Les convertisseurs apparaissent aussi, en lecture seule, dans **Paramètres › Convertisseurs**. Sur SatMe-PC, ils vivent dans une table par bande (clé SDR, réception et émission du poste), avec la calibration de la clé : voir [le cockpit QO-100 de SatMe-PC](SatMe-PC-QO-100-fr#convertisseurs-calibration-et-alignement).
 
 ### Mesurer un oscillateur
 Écoute un même signal sur une référence (un WebSDR sur GPSDO) et sur ton poste, et recopie les deux fréquences : l'écart est l'oscillateur, il n'y a rien à calculer. Le résultat est rangé dans la chaîne. Chaque **Appareil de réception** (poste, clé) peut aussi porter son propre écart.

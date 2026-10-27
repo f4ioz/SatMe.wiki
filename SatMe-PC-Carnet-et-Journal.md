@@ -87,6 +87,16 @@ Quatre onglets à droite :
 
 **+ Passage** (en haut) : un passage fait de rien — le **Satellite**, le **Passage** (ceux des 7 derniers jours, ou *autres heures…* : début et fin à la main), **Créer le passage** ; puis son enregistrement, ses images et ses contacts dans *Ajouter*. Un passage se supprime du journal par **Supprimer** dans son en-tête (voir plus haut).
 
+### Décodages FT4 / FT8 sur le rejeu
+
+Quand un passage (ou une session) a des décodages FT4 / FT8, **Options › Décodages FT4/FT8** les montre dans un cadre posé sur la vue : les messages reçus **jusqu'à l'instant du rejeu** — heure UTC du créneau, dB, message, drapeau du pays ; les CQ en vert, ton indicatif en rouge, les stations contactées pendant le passage en rose.
+
+- **Le glisser** pour le placer, son **coin** (ou la molette) pour sa taille, le texte suit ; **Visibilité** de 0 à 100 % ; les plus récents **en bas** (comme WSJT-X) ou **en haut**.
+- Gardé avec le passage (avec chacun des passages d'une session), repris tel quel par l'image, le GIF et la vidéo, en 16:9 comme en 9:16 (le pays y est écrit en code : FR, EA…).
+- **D'où ils viennent** : ce que décode l'onglet FT8/FT4 est noté au fil de l'eau (`ft8-journal/`, avec le satellite suivi) et gardé à côté du passage à sa fin (`journal/<passage>.ft`) ; pour un passage d'avant, les créneaux du banc d'essai (`ft8-tranches/`, quand leur enregistrement est activé) comptent aussi.
+- **Redécoder depuis l'enregistrement** (FT8 ou FT4) : le son du passage relu créneau par créneau avec le décodeur de SatMe (sans correction Doppler) ; ce qui est trouvé s'ajoute.
+- En démonstration, le dernier passage de RS-44 a des décodages FT4 fictifs.
+
 ### Un passage ou plusieurs : le même éditeur
 
 Un passage ouvert, c'est une session d'**un** passage ; une session en regroupe plusieurs. **Un seul éditeur** pour les deux : même aperçu, mêmes onglets (**Moments**, **Options**, **Fabriquer**, **Ajouter**), mêmes réglages, mêmes fichiers.
@@ -121,7 +131,7 @@ Un passage ouvert, c'est une session d'**un** passage ; une session en regroupe 
 
 <p align="center"><img src="images/pc-journal-globe.webp" width="100%" alt="Journal, vue Globe : un passage de l'ISS sur le dessin animé, caméra Poursuite, l'empreinte sur l'Europe, l'image SSTV posée près de la station F4IOZ JN18FS, les contacts avec leur indicatif ; à droite les Moments"></p>
 
-- **En haut à droite**, ses choix : le **rendu** (les six de l'onglet Orbites), la **caméra** (*Vue d'ensemble*, *Poursuite*, *Depuis la station*), **Villes** (*toutes*, *capitales*, *aucune*), le **nom** de la ville, le **drapeau** de son pays ou les deux, **Détails** (*simples*, *normaux*, *riches*).
+- **En haut à droite**, ses choix : le **rendu** (les six de l'onglet Orbites), la **caméra** (*Vue d'ensemble*, *Poursuite*, *Depuis la station*, *Vue du satellite* — la Terre vue à la verticale du satellite, voir [Orbites](SatMe-PC-Orbites#vue-du-satellite)), **Villes** (*toutes*, *capitales*, *aucune*), le **nom** de la ville, le **drapeau** de son pays ou les deux, **Détails** (*simples*, *normaux*, *riches*).
 - **Glisser** déplace le globe sur l'écran, pour laisser de la place à l'image SSTV ; **double-clic** le remet au centre ; la **molette** règle la hauteur. La vidéo le garde où il est.
 
 ### Session : plusieurs passages animés

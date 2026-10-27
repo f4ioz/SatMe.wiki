@@ -52,11 +52,17 @@ Sous le récepteur, **Décodeur** : **Auto** (celui du signal cliqué), **Phonie
 - **Qualité** : balise sur le bruit, écart, erreur et dérive du LNB sur l'heure, plancher de bruit ; **Stations entendues** (un clic : s'y accorder).
 - **Balise** : la télémesure de la balise médiane (BPSK 400 bit/s, trames codées de 256 octets à la manière d'AO-40, blocs non codés de 512 octets). **Décoder la balise** pose un canal des *Décodeurs multiples* sur elle, **Retirer le canal**, **Essai** (un signal fabriqué), *octets bruts*. Les trames sont gardées dans `telemesure/`.
 - **Mémoires** : les fréquences mémorisées ici (étiquette « QO-100 »), *Nom* puis **Mémoriser ici**, **Oublier**.
-- **Poste & chaîne** : **Appliquer au poste** (le poste en CAT suit le cockpit ; le Doppler du satellite suivi est en pause et le carnet note sur QO-100) et **Appliquer à la clé SDR** ; le **Transpondeur** et *Balayer tout QO-100* (écoute) ; la **Chaîne de station** (une ou plusieurs, *Nouvelle chaîne…* puis **Ajouter**), l'**OL descente** et l'**OL montée** des convertisseurs ; *Mesurer un oscillateur* (une référence WebSDR et votre poste sur un même signal).
+- **Poste & chaîne** : **Appliquer au poste** (le poste en CAT suit le cockpit ; le Doppler du satellite suivi est en pause et le carnet note sur QO-100) et **Appliquer à la clé SDR** ; le **Transpondeur** et *Balayer tout QO-100* (écoute) ; la **Chaîne de station** (une ou plusieurs, *Nouvelle chaîne…* puis **Ajouter**), l'**OL descente** et l'**OL montée** des convertisseurs — liés dans les deux sens aux lignes « Chaîne QO-100 » de la [table des convertisseurs et transverters](#convertisseurs-calibration-et-alignement) ; *Mesurer un oscillateur* (une référence WebSDR et votre poste sur un même signal).
 - **Émission** : le profil de montée (Fixe, Portable…), la PIRE estimée et la puissance conseillée, les réglages du Pluto ; voir [Émettre sur QO-100](#émettre-sur-qo-100).
 - **Pointage** : réglage initial, pointage de la parabole et Soleil.
 
 <p align="center"><img src="images/pc-qo100-calage.webp" width="40%" alt="Cockpit QO-100, sous-onglet Calage : le calage automatique et le verrouillage sur la balise cochés, « balise cherchée » tant que le récepteur ne tourne pas, l'écart mémorisé"></p>
+
+## Convertisseurs, calibration et alignement
+
+- **La table des convertisseurs et transverters** (*Réglages › Poste et rotor › Convertisseurs et transverters*) : une ligne par boîte entre l'antenne et un appareil — bande RF (côté ciel), OL, *Inversé*, et devant quoi : **Clé SDR**, **CAT RX**, **CAT TX**. La première ligne active qui couvre la fréquence gagne ; préréglages QO-100 (LNB 9750 vers la clé, LNB + convertisseur vers 2 m ou 70 cm, montée 2400 depuis 432 ou 144). L'ancien réglage du cockpit y devient les lignes « Chaîne QO-100 », liées à *Poste & chaîne*. **Sans ligne qui convertit, rien n'est envoyé au poste** (10 489 MHz n'est pas une fréquence d'IC-9700) : la pastille *Poste* passe en jaune. Au survol des fréquences RX / TX du cockpit : « FI envoyée au poste : … MHz ». Détails : [Réglages](SatMe-PC-Reglages).
+- **Calibrer la clé SDR…** (bouton de la table, ou à côté de l'erreur en ppm de l'onglet SDR) : sur une balise CW ou PSK de QO-100, le ton FCCH d'un relais GSM ou une fréquence connue, SatMe trouve le pic, donne l'erreur de la clé en ppm (**Enregistrer**) et, derrière un LNB, son **oscillateur réel** (**Corriger l'OL de cette ligne**). Une seule mesure ne sépare pas les deux erreurs : calibrer d'abord la clé sur une référence terrestre, puis la balise. Ensuite, remettre à zéro le calage du cockpit.
+- **Aligner…** (onglet **Suivi**, carte **Fréquences (Doppler)**) : pour un transpondeur linéaire, pas à pas et gardé par satellite — la descente sur la balise (calage RX), puis la montée avec tes points (décalage TX ; **tu passes toi-même en émission**, l'assistant jamais), **Mémoriser pour ce satellite**.
 
 ## Un LNB qui dérive
 
@@ -70,9 +76,10 @@ Cela **atténue** le problème sans le régler : **la vraie réponse est un LNB 
 
 ## Émettre sur QO-100
 
-Trois façons de monter au satellite :
+Quatre façons de monter au satellite :
 
 - **Bande étroite en BLU, CW ou FT8** — depuis le sous-onglet **Émission** du cockpit, par l'**ADALM-PLUTO en direct sur 2,4 GHz** ou l'**IC-9700 avec un convertisseur** : ci-dessous.
+- **FT8 / FT4 par l'IC-9700** — depuis l'onglet **FT8/FT4** (carte **Émission FT8/FT4**), le poste mis en USB-D tout seul, jamais sans opérateur : [FT8 / FT4 en émission](SatMe-PC-FT8-FT4-fr). Dans le segment numérique, plus faible que la balise.
 - **SSTV** (BLU haute, segments numérique ou mixte) avec un Pluto ou un bladeRF : [SSTV › Émettre une image](SatMe-PC-SSTV-fr#émettre-une-image).
 - **DATV** (bande large) : [DATV : émission](SatMe-PC-DATV-fr#émission).
 
@@ -86,7 +93,7 @@ Trois façons de monter au satellite :
 ### Deux chaînes
 
 - **ADALM-PLUTO en direct sur 2,4 GHz** — le panneau **Émission Pluto** (colonne de droite) tient le PTT. **BLU** (bande latérale haute) depuis le **micro du navigateur** ou une **carte son de ce PC** : pour **FT8**, la sortie son de WSJT-X vers une carte son virtuelle ou une boucle, source « carte son du PC ». **CW** : un texte envoyé à la vitesse choisie (le PTT pris et rendu tout seul), ou **Touche** maintenue : une porteuse 700 Hz au-dessus du cadran, manipulée sans clics. La montée suit le cockpit (**liée**, pendant l'émission aussi) ou se tape à la main.
-- **IC-9700 + convertisseur** — le panneau **Émission IC-9700** ([L'IC-9700 en émission](SatMe-PC-Reglages#lic-9700-en-émission)). Montée = fréquence du poste + OL du convertisseur (mesuré, *Poste & chaîne*), affichée à l'écran ; montée et descente liées sans inversion ; le calage sur la balise ne corrige que la descente. *Appliquer au poste* coché, **le PTT est refusé sur une balise** ou hors du plan, et **LEILA entendue le relâche**. **Mesurer l'OL sur ma descente** : SatMe passe l'IC-9700 en CW (une porteuse), la retrouve sur la descente et garde l'oscillateur réel du convertisseur dans la chaîne.
+- **IC-9700 + convertisseur** — le panneau **Émission IC-9700** ([L'IC-9700 en émission](SatMe-PC-Reglages#lic-9700-en-émission)). Montée = fréquence du poste + OL du convertisseur (la ligne *CAT TX* de la [table des convertisseurs](#convertisseurs-calibration-et-alignement), liée à *Poste & chaîne* ; mesuré), affichée à l'écran ; montée et descente liées sans inversion ; le calage sur la balise ne corrige que la descente. *Appliquer au poste* coché, **le PTT est refusé sur une balise** ou hors du plan, et **LEILA entendue le relâche**. **Mesurer l'OL sur ma descente** : SatMe passe l'IC-9700 en CW (une porteuse), la retrouve sur la descente et garde l'oscillateur réel du convertisseur dans la chaîne.
 
 ### Le plan de bande
 

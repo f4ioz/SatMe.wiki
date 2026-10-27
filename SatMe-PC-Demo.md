@@ -11,7 +11,7 @@ A **made-up SatMe-PC station** that looks lived-in: to show SatMe-PC on a club s
 ## What it is
 
 - **A made-up station**: callsign **QF4DMO**, in Clermont-Ferrand (JN15MS). Every callsign of the demonstration starts with **Q**, a series the ITU keeps for the Q code and gives to no country: none can be anybody's. Correspondents have a first name only.
-- **Data that look real**: favourites (ISS, SO-50, AO-91, RS-44, AO-7, FO-29, QO-100, AO-123, PO-101), a log of about two hundred contacts over forty days, a journal of some twenty passes of the last ten days (most followed with the virtual rig and rotator: Doppler, S-meter), an SSTV campaign under way and its pictures (a series of twelve drawn by SatMe, nobody's photo), the station's Montage.
+- **Data that look real**: favourites (ISS, SO-50, AO-91, RS-44, AO-7, FO-29, QO-100, AO-123, PO-101), a log of about two hundred contacts over forty days, a journal of some twenty passes of the last ten days (most followed with the virtual rig and rotator: Doppler, S-meter), an SSTV campaign under way and its pictures (a series of twelve drawn by SatMe, nobody's photo), two SSDV pictures put together over two passes (one complete, one a few packets short), made-up FT4 decodes on RS-44's last pass (Journal › Options › Décodages FT4/FT8), the station's Montage.
 - **Always recent**: the real passes of the days before, computed at the first start; passes, log and pictures are made again when older than two days (at start and every hour). The orbital elements are carried in the program: **no Internet needed**; with it, they are refreshed.
 - **Virtual hardware plugged in**: a simulated IC-9700 (Doppler, PTT with nothing opened), a rotator that follows, the SDR receiver on its **test generator** (the QO-100 cockpit names its made-up signals), trial aircraft and ships, a virtual polarisation box, and as the sound card an **SSTV test card**: a picture of the series about every forty seconds, decoded live in the SSTV tab.
 - **A « DÉMO — données fictives » band** on every page, with **Remettre à neuf** (make it new again).
@@ -20,6 +20,7 @@ A **made-up SatMe-PC station** that looks lived-in: to show SatMe-PC on a club s
 
 - No serial port, no sound card (in or out), no SDR, MiniTiouner, SatMe-Node or IC-9700 over the network is opened.
 - DATV, SSTV, the I/Q correction, APRS and QO-100 narrow band **do not transmit**.
+- **FT8 / FT4**: transmitting is simulated (the audio made then dropped) and made-up stations (Q callsigns) call CQ and answer: the **Émission FT8/FT4** card can be tried without a radio.
 - **Nothing is sent under the made-up callsign**: no PSK Reporter, AMSAT report, online log, SatNOGS or chat.
 - Its own folder (`~/.satme-demo`, or `--dossier`), never `~/.satme`; a folder already holding other data is refused.
 - Open to the network (`--reseau`), the page keeps its password: it cannot be removed.
