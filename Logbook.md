@@ -17,9 +17,9 @@ Open it from **Settings › Contact log**.
 
 1. On the pass page, **tap the compass twice** (or three times: **Settings › Contact log › Configuration › Taps to open entry**).
 2. The callsign keypad opens: three characters and a suggestion from the memory of past correspondents usually replace a full entry.
-3. Fill in the square if needed, then save. Nothing is logged until you save.
+3. Fill in the locator if needed, then save. Nothing is logged until you save.
 
-The contact is stored with the satellite, the time, azimuth and elevation, your square, the mode and the rest frequencies of the transponder in use. A running recording gets a marker at the contact's time.
+The contact is stored with the satellite, the time, azimuth and elevation, your locator, the mode and the rest frequencies of the transponder in use. A running recording gets a marker at the contact's time.
 
 No time to log, or a callsign half heard? The **flag ⚑** at the top of the entry marks the moment for the [pass journal](Pass-journal#bookmarks-from-2079), nothing written to the log: listen to it again afterwards (from 20.79).
 
@@ -29,14 +29,14 @@ From the [pass journal](Pass-journal#a-contact-from-the-journal-from-2079), **+ 
 
 ## Correspondents' memory
 
-**Settings › Express log**: the callsign keypad suggests stations already worked, from your log, from Wavelog, and from an ADIF file you import (only satellite contacts, and only callsign, square, date, satellite are kept). **QRZ.com** (username and password) fills in the missing squares.
+**Settings › Express log**: the callsign keypad suggests stations already worked, from your log, from Wavelog, and from an ADIF file you import (only satellite contacts, and only callsign, locator, date, satellite are kept). **QRZ.com** (username and password) fills in the missing locators.
 
-## Squares worked
+## Locators worked
 
-- **Online logbook (Wavelog / Cloudlog)** marks neighbouring squares already worked on satellite. A read key is enough for that.
-- **Logbook of the World**: fetches squares worked and confirmed on satellite (full download, on demand). The LoTW password is your ARRL account password.
+- **Online logbook (Wavelog / Cloudlog)** marks neighbouring locators already worked on satellite. A read key is enough for that.
+- **Logbook of the World**: fetches locators worked and confirmed on satellite (full download, on demand). The LoTW password is your ARRL account password.
 
-These squares appear on the [grid squares map](Grid-squares-and-skeds).
+These locators appear on the [locator map](Grid-squares-and-skeds).
 
 ## Export and upload
 
@@ -54,7 +54,7 @@ At home, enter your contacts in Wavelog choosing the **SatMe** radio: satellite,
 
 ## Control desk on a PC
 
-**Settings › Share and listen**: open the address shown in a PC browser on the same network and type the code. Nothing to install. From the PC you can log contacts on a real keyboard, follow the pass, record and switch satellite. While typing, the desk flags a **new square**, a square already worked or confirmed, and a duplicate on the same satellite within 24 h. The desk also lists the last 24 h of contacts, where you can fix, hold back or delete one, and the coming passes.
+**Settings › Share and listen**: open the address shown in a PC browser on the same network and type the code. Nothing to install. From the PC you can log contacts on a real keyboard, follow the pass, record and switch satellite. While typing, the desk flags a **new locator**, a locator already worked or confirmed, and a duplicate on the same satellite within 24 h. The desk also lists the last 24 h of contacts, where you can fix, hold back or delete one, and the coming passes.
 
 From 20.80, two more pages under the same code, linked at the top of the desk: the [SSTV sheet](SSTV#the-sheet-on-the-pc-from-2080) laid out with the mouse, and the [pass journal](Pass-journal#the-journal-on-the-pc-from-2080) replayed large, on the sky or a map, with its sound. The phone can be plugged into the PC by its USB cable (**USB tethering**): no Wi-Fi needed.
 

@@ -1,6 +1,6 @@
 # Installing SatMe-PC on Linux
 
-*[Version française](Installer-SatMe-PC) · What SatMe-PC does: [SatMe-PC](SatMe-PC)*
+*[Version française](Installer-SatMe-PC) · On Windows: [below](#on-windows-your-data-kept-safe) · What SatMe-PC does: [SatMe-PC](SatMe-PC)*
 
 SatMe-PC is the whole station in a browser. It is one package, `satme-pc.tar`, for Debian, Ubuntu, Linux Mint, Raspberry Pi OS… Nothing to compile.
 
@@ -116,6 +116,17 @@ The options come from the startup file (*Réglages › Démarrage*): no need for
 - **Update**: run `bash installe-satme.sh` again, or the same commands as in step 2 (stop SatMe-PC first). Settings, log, journal and recordings stay in `~/.satme`. SatMe-PC itself says when a newer version is published: a **⬆ 2026.10.NN** badge in the header (see [A new version](SatMe-PC-Getting-around#a-new-version)); it downloads and installs nothing by itself.
 - **Remove**: `rm -rf ~/satme` (and `~/.satme` to remove your data too).
 
+## On Windows: your data kept safe
+
+On Windows, SatMe-PC comes all in one (Java, ffmpeg, rtl_tcp): **`satme-pc-windows.msi`**, the installer (for your account, no administrator rights), or **`satme-pc-windows.zip`**, the same without installing. The steps: [Installing SatMe-PC on Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.md).
+
+- **Installed by the MSI, SatMe-PC keeps its data in `%APPDATA%\SatMe`** (settings, log, journal, recordings, `satme-pc.log`) — **never in the program's folder**, which the installer replaces at each update.
+- **An update no longer deletes any of your files** (since 2026.10.34): the installer removes only its own files. Quit SatMe-PC (icon by the clock → Quit), then install the new `.msi`.
+- **Before installing 2026.10.34 over 2026.10.33 or older**: if you had put a `donnees` folder inside the program's folder, **copy it elsewhere first** — the old installer still empties it one last time as it goes.
+- A `donnees` folder found in the program's folder is copied at start into `%APPDATA%\SatMe` (or `%APPDATA%\SatMe-portable-<date>` if that one is already in use), checked, then used; the original is kept and a window says where your data is. *Réglages › Démarrage* refuses a data folder inside the program's.
+- **Portable mode is the ZIP's** (a USB stick), not the installer's: see below.
+- **Uninstall**: *Settings → Apps → SatMe-PC → Uninstall*; also delete `%APPDATA%\SatMe` to erase your data.
+
 ## Portable SatMe-PC (on a USB stick)
 
 A **`donnees`** folder beside the program, and SatMe-PC keeps **all its settings and files** there (log, journal, recordings, pictures, startup options); **nothing is written elsewhere** on the PC. Ideal on a USB stick. The page's header then shows **Portable** (hover: the data folder).
@@ -126,7 +137,7 @@ A **`donnees`** folder beside the program, and SatMe-PC keeps **all its settings
   mkdir /media/$USER/MYSTICK/satme/donnees
   /media/$USER/MYSTICK/satme/bin/satme
   ```
-- **Windows**: unzip `satme-pc-windows.zip` (Java and ffmpeg inside), make the `donnees` folder in `SatMe-PC`, beside `SatMe-PC.exe`, and start `SatMe-PC.exe`. See [on Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.md).
+- **Windows**: unzip `satme-pc-windows.zip` (Java and ffmpeg inside), make the `donnees` folder in `SatMe-PC`, beside `SatMe-PC.exe`, and start `SatMe-PC.exe` — the ZIP only: the MSI installation keeps its data in `%APPDATA%\SatMe` (see [above](#on-windows-your-data-kept-safe)). See [on Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.md).
 
 Without a `donnees` folder, SatMe-PC does as usual (`~/.satme`, `%APPDATA%\SatMe`).
 

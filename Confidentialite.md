@@ -6,7 +6,7 @@ SatMe n'a ni compte, ni publicité, ni pistage. Tout se calcule sur le télépho
 
 ## Ce qui reste sur le téléphone
 
-- Ta position et ton carré, les satellites suivis, les réglages.
+- Ta position et ton locator, les satellites suivis, les réglages.
 - Les enregistrements de passage (MP3), les images SSTV, les trames APRS (gardées 7 jours), le carnet de contacts.
 - Les mots de passe et clés API (QRZ.com, LoTW, Wavelog / Cloudlog, hams.at) : gardés sur le téléphone et envoyés seulement au service concerné.
 
@@ -17,7 +17,7 @@ SatMe n'a ni compte, ni publicité, ni pistage. Tout se calcule sur le télépho
 | **Serveur GP SatMe** (gp.f4ioz.fr par défaut) ou les sources (AMSAT, CelesTrak, SatNOGS) | Rafraîchissement des éléments orbitaux | La requête, avec l'en-tête `User-Agent: SatMe/<version> (Android <n>)`. **Ni indicatif, ni identifiant.** |
 | SatNOGS, page de statut AMSAT, hams.at | Transpondeurs, état des satellites, skeds | Requêtes simples qui nomment SatMe dans le User-Agent, sans identifiant |
 | Serveurs de tuiles (OpenStreetMap, Topo, Sombre) | Affichage d'une carte | Les tuiles affichées |
-| **AMSAT** | Seulement quand tu envoies un rapport « entendu / pas entendu » | Ton indicatif, ton carré et le satellite, comme le demande le formulaire |
+| **AMSAT** | Seulement quand tu envoies un rapport « entendu / pas entendu » | Ton indicatif, ton locator et le satellite, comme le demande le formulaire |
 | **Ton** Wavelog / Cloudlog | Seulement si tu l'as réglé | Tes contacts, et SatMe comme radio |
 | **Tes** comptes QRZ.com, LoTW, hams.at | Seulement si tu les as réglés | Des recherches avec tes propres identifiants |
 | Ton propre réseau | Seulement quand tu t'en sers | Le poste de commande sur PC et la démonstration en direct sont servis par le téléphone sur ton réseau local |
@@ -37,7 +37,7 @@ Pour s'en passer complètement, vide son adresse dans **Paramètres › Sources 
 
 | Autorisation | Pourquoi |
 |---|---|
-| Position | Les passages au-dessus de ta position, ton carré |
+| Position | Les passages au-dessus de ta position, ton locator |
 | Micro | L'enregistrement d'un passage (MP3, décodage SSTV et APRS) |
 | Notifications | Alertes de passage, enregistrement en cours, fêtes APRS |
 | Appareils USB | Poste (CAT), rotor, poste KISS, clé SDR, demandé au branchement |

@@ -6,14 +6,30 @@ The versions published on Google Play, newest first. **SatMe-PC** has versions o
 
 ## SatMe-PC: the versions published on GitHub
 
-Each version on [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases): `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows), `SHA256SUMS`. SatMe-PC shows these notes itself (the **Quoi de neuf** window) and says when a newer version is published.
+Each version on [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases): `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows installer), `satme-pc-windows.zip` (Windows, portable), the PDF manual (`SatMe-manuel-en.pdf`, `SatMe-manuel-fr.pdf`), `SHA256SUMS`. SatMe-PC shows these notes itself (the **Quoi de neuf** window) and says when a newer version is published.
 
-### SatMe-PC 2026.10.33 (upcoming)
+### SatMe-PC 2026.10.34
 
-*Draft: this version is not published yet; the list follows the « Prochaine version » section of `pc/NOUVEAUTES.md`.*
+[The release page](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.34) — web publishing to your own site, SSDV from SO-127, IO-86 and the Geoscan satellites, a Journal whose video follows the preview (sped-up sound, closing summary), Windows data kept safe, the manual as a PDF.
+
+- **[Web publishing](SatMe-PC-Web-publishing)** (an optional module, **off by default**, which no profile switches on): SatMe-PC sends what you choose — SSTV and SSDV pictures, planches, reports, contacts, the journal's videos, FT8/FT4 passes — to **an address of your site** (PHP, WordPress, a small Python server…) or **into a folder** on this PC (static site, Nextcloud, Syncthing, an rsync or FTP mirror). **Tester** (test) first, then each kind **Sur clic** (at a click, the default), **Automatique** or **Jamais** (never). A **documented, versioned API** (v1), ready-to-use receivers in PHP and Python. **En direct** (live), optional and part by part: auto-pilot, QO-100 spectrum, DATV picture, FT8/FT4, favourite satellites, awards; the site never connects to the station.
+- **[SSDV](SatMe-PC-SSDV)**: **SO-127 (HADES-SA)**'s decoded in USB (*Télémesure › SSDV en BLU*, the IC-9700 in USB-D; **Capturer les bits**, **Relire** a WAV, **Essai**), **IO-86**'s through its repeater's AFSK 1200, the **Geoscan** satellites' pictures; the last three days' SSDV pictures in *SSTV › Images*; **SSDV campaigns** for the auto-pilot. Checked on made-up signals: to be confirmed on a real pass.
+- **Fréquences (Doppler)**: [every live transmitter](SatMe-PC-Passes-and-Agenda#suivi-the-passes-and-the-followed-satellite) with its frequency and the rig's mode for it (SSDV, slow FSK, GENESIS FSK: **USB-D**); **Autre fréquence…** (another frequency) to type your own, Doppler-corrected and kept for that satellite.
+- **[Journal](SatMe-PC-Logbook-and-Journal#one-pass-or-several-the-same-editor)**: **the video follows the preview exactly**, and its **length is announced**; three paces named for where they apply — **Hors passage** (outside the pass: before the AOS and after the LOS, even for a single pass), **Pendant le passage** (during the pass), **Image ou contact** (picture or contact); *Options › Son*: **Son accéléré** (sped-up sound, up to ×4, pitch kept, only where something is heard) and **Sauter les silences** (skip the silences); a **closing summary** card (figures, track, pictures in a grid at their own size) and its **Durée du bilan** (summary length).
+- **[SSTV](SatMe-PC-SSTV)**: the **series 33** slide numbers read (« SLIDE 6/12 », yellow and thin), the series' number too; **Relancer l'analyse** on the sheet's event pictures only or on all; the **satellite followed inset** beside the live picture (sky, small globe, AOS/TCA/LOS).
+- **[FT8/FT4](SatMe-PC-FT8-FT4)**: the **Passages FT8/FT4 sur le site** card (with web publishing).
+- **[Windows](Install-SatMe-PC#on-windows-your-data-kept-safe)**: an MSI update **no longer deletes anything**; installed, SatMe-PC keeps its data in `%APPDATA%\SatMe`, never in the program folder. **Before installing this one** over 2026.10.33 or older, copy a `donnees` folder kept in the program folder elsewhere.
+- **« Locator »** instead of « grid square » (French: instead of « carré »; the **Locators** tab, « 37/100 locators »…), and in French **« pylône »** instead of « mât ».
+- **[The manual as a PDF](SatMe-PC#the-pdf-manual)** attached to every release ([English](https://github.com/f4ioz/SatMe/releases/latest/download/SatMe-manuel-en.pdf), [French](https://github.com/f4ioz/SatMe/releases/latest/download/SatMe-manuel-fr.pdf)); **⤓ Télécharger le manuel (PDF)** at the top of the built-in manual (F1).
+
+### SatMe-PC 2026.10.33
+
+[The release page](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.33) — FT8 / FT4 transmit, the awards, the Sked on the globe, the view from the satellite, DATV pointing, the SDR's satellite scale.
 
 - **[FT8 / FT4 transmit](SatMe-PC-FT8-FT4)** (**FT8/FT4** tab, **Émission FT8/FT4** card): through the IC-9700 SatMe already keys, terrestrial or through a linear transponder (RS-44, QO-100) with the Doppler. **Double-click a line** to answer, **📣 Appeler CQ**, editable Tx1–Tx6, automatic sequence up to RR73/73, **✓ Noter le QSO**. **No unattended QSO**: a QSO only starts from your action, an attendance watchdog (3 min) stops transmitting, **■ Arrêter l'émission** and **Esc** always there; refused when the clock drifts. **Data mode (USB-D)** set by itself while transmitting is armed, the previous mode put back when it stops. The tab fits on one page; receiving reads « R-12 », two-digit reports and free text.
-- **Journal › FT4 / FT8 decodes on the replay** (*Options › Décodages FT4/FT8*): a panel over the view, placed and sized, kept in the video (16:9 and 9:16); **Redécoder depuis l'enregistrement** (re-decode from the recording).
+- **SSTV**: the **countdown to the next picture** (a ring, « Prochaine image dans 1:24 », 🔔 a beep 5 s before); a picture is **no longer cut in two** when its sync is lost in the middle, **⧉ Réunir** / **↶ Séparer** for older ones.
+- **🤖 Auto-pilot in the lists**: a pass an SSTV campaign will receive carries a 🤖 next to its time (Suivi, header, Agenda, Orbites).
+- **Journal › FT4 / FT8 decodes on the replay** (*Options › Décodages FT4/FT8*): a panel over the view, placed and sized, kept in the video (16:9 and 9:16) with the real flags; **Redécoder depuis l'enregistrement** (re-decode from the recording).
 - **Sked on the globe**: the common window also replayed on the Orbites globe (looks, cameras, **Réglages du globe**), its **video** on the map or the globe in **16:9 or 9:16**, and **Globe animé (comme à l'écran)** filmed by the browser.
 - **Orbites**: the **Vue du satellite** camera (also in the Sked and the Journal), the **Traces** slider, **📺 ISS en direct** (NASA video, source found by itself), the logo in full screen; the **Tableau**: cards never cut off, in *Vitrine* the globe beside the card (size and side adjustable) and no "come and listen" by default, the globe movable.
 - **[Agenda › Diplômes](SatMe-PC-Awards)** (awards): the awards to claim (ARISS SSTV, AMSAT certificates, VUCC, DXCC, WAS…) matched with the pictures and the log, alerts, **Préparer la demande** — nothing is sent.
@@ -22,6 +38,7 @@ Each version on [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe
 - **DATV, transmission**: free or busy **slots**, **signal summary**, **Tester l'encodeur** (encoder test), **Horloge en direct** (live clock) source, gain **ramp** and **calibrated power** per rate.
 - **SDR**: the **satellite scale** between the spectrum and the waterfall (Doppler included, click to follow, Ctrl + wheel for the correction). **Converters and transverters**: one table per band and device; **Calibrer la clé SDR…** and **Aligner…** a transponder.
 - **Télémesure › SSDV pictures** completed over **several passes**, kept on disk, **Importer des paquets…** (import packets).
+- **Réglages › Services en ligne › Site web**: the first way to send pictures, planches, reports, contacts and videos to your site; it became [web publishing](SatMe-PC-Web-publishing) in 2026.10.34.
 
 ### SatMe-PC 2026.10.32
 

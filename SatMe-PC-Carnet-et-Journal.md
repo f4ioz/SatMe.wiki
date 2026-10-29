@@ -20,13 +20,13 @@ L'espace **Carnet** (touche **5**) : le carnet de trafic avec la station en dire
 Carte **Nouveau contact** :
 
 1. **INDICATIF** : prédit d'après le carnet et QRZ (**Tab** passe d'une prédiction à l'autre). La fiche de la station s'affiche à côté.
-2. **Carré**, **RS ↑** et **↓** (59 / 59 d'origine), **Note**.
-3. **Enregistrer (Entrée)**. Le contact est daté de l'enregistrement, avec l'azimut et l'élévation du satellite, votre carré, le mode et les fréquences.
+2. **Locator**, **RS ↑** et **↓** (59 / 59 d'origine), **Note**.
+3. **Enregistrer (Entrée)**. Le contact est daté de l'enregistrement, avec l'azimut et l'élévation du satellite, votre locator, le mode et les fréquences.
 
 - **Sur quel satellite** : la ligne **Noté sur** le dit et pourquoi. Le contact est noté sur le **Satellite** choisi dans la liste (pour ce contact), sinon sur celui du poste (le satellite suivi, Doppler par CAT), sur QO-100 quand *Appliquer au poste* est coché dans le cockpit QO-100 ou que le contact est saisi dans le cockpit ; **auto** revient à la règle. Un récepteur SDR qui écoute QO-100 en fond ne change pas le carnet.
 - **Après le passage** : cocher *Après le passage : un passage déjà fini, à son heure*, choisir le satellite, le mode, le passage et l'heure.
 - **● Enregistrer le son** et *couper à la fin du passage*, comme dans Suivi.
-- **Indicatifs composés** (`EA3/M5JFS`, `DL1ABC/P`, `F/ON4ABC/P`) : le pays est celui du préfixe d'opération, avec son **drapeau**. Quand QRZ n'a pas la forme composée, la fiche est celle de l'opérateur, identité seulement. Le carré pris d'une fiche est celui de l'indicatif tel qu'il est tapé.
+- **Indicatifs composés** (`EA3/M5JFS`, `DL1ABC/P`, `F/ON4ABC/P`) : le pays est celui du préfixe d'opération, avec son **drapeau**. Quand QRZ n'a pas la forme composée, la fiche est celle de l'opérateur, identité seulement. Le locator pris d'une fiche est celui de l'indicatif tel qu'il est tapé.
 - **Décodeur CW** (carte sous la saisie, coupé tant qu'on ne coche pas *Décodeur CW*) : la note trouvée seule (ou 500 à 900 Hz), la vitesse et le Doppler suivis ; un indicatif décodé se met dans la saisie d'un clic.
 - **Phonie → texte** (carte sous la saisie) : voir [Phonie → texte](SatMe-PC-Modes-numeriques#phonie--texte).
 
@@ -35,10 +35,10 @@ Carte **Nouveau contact** :
 Trois vues à droite : **Station en direct**, **Contacts**, **🏆 Records**.
 
 - **Station en direct** : le satellite suivi, azimut et élévation, distance, AOS / LOS, le profil d'élévation et le ciel, l'émetteur et ses fréquences, le poste (RX, TX, mode, Doppler), où l'on est dans un transpondeur linéaire, le rotor, l'enregistrement, la clé SDR. Quand on tape un indicatif : sa **fiche** (photo QRZ, nom, lieu, distance, carte, QSL) et **tous vos contacts passés** avec leurs notes.
-- **Contacts** : *Filtrer* (indicatif, carré, satellite…), **⤓ ADIF**, **⤓ Lot pour le téléphone**, et sur chaque ligne :
+- **Contacts** : *Filtrer* (indicatif, locator, satellite…), **⤓ ADIF**, **⤓ Lot pour le téléphone**, et sur chaque ligne :
   - l'état d'envoi au carnet en ligne : ✓ déposé, « ⏱ 25 s » (part à la fin du décompte) et **⏸** (le mettre en pause), **▶** (reprendre ; ou refusé, avec la raison), **⬆** (déposer à la main) ;
   - **⌖** : son passage sur le ciel et le chemin du rotor tel qu'il est allé, tirés du journal (cyan : le satellite, jaune : le moment du contact) ;
-  - **✎** : **Modifier le contact** — indicatif, carré, **Satellite** (la liste, QO-100, un nom libre, « terrestre »), **Date** et heure **UTC** (**maintenant**), mode, reports, nom, QTH, note, **QRZ** ; **Enregistrer**, **Annuler**, **Supprimer**. Azimut, élévation, fréquences et ordre du carnet suivent ; un doublon (même indicatif, même satellite, 10 min) est signalé. Un contact déjà déposé en ligne n'y est pas corrigé : à faire aussi là-bas ;
+  - **✎** : **Modifier le contact** — indicatif, locator, **Satellite** (la liste, QO-100, un nom libre, « terrestre »), **Date** et heure **UTC** (**maintenant**), mode, reports, nom, QTH, note, **QRZ** ; **Enregistrer**, **Annuler**, **Supprimer**. Azimut, élévation, fréquences et ordre du carnet suivent ; un doublon (même indicatif, même satellite, 10 min) est signalé. Un contact déjà déposé en ligne n'y est pas corrigé : à faire aussi là-bas ;
   - **🗑** : supprimer (ceux déjà déposés en ligne y restent).
   - Cocher plusieurs lignes : ADIF, lot, ou **Supprimer** d'un coup.
 - **🏆 Records** : le contact le plus lointain de tous, de chaque satellite, mode et pays ; les continents (WAC) ; les distances franchies.
@@ -65,15 +65,15 @@ Trois vues à droite : **Station en direct**, **Contacts**, **🏆 Records**.
 
 **Où** : Carnet › **Journal** (une page à part, `http://localhost:8090/journal`). Chaque passage suivi par SatMe-PC y est gardé : sa trace, son son, ses contacts, ses images SSTV, ses trames APRS, son S-mètre.
 
-<p align="center"><img src="images/pc-journal-carte.webp" width="100%" alt="Journal : RS-44 rejoué sur la carte, la trace prévue en pointillés, l'empreinte, F5RRO à sa place sur la trace et à son carré"></p>
+<p align="center"><img src="images/pc-journal-carte.webp" width="100%" alt="Journal : RS-44 rejoué sur la carte, la trace prévue en pointillés, l'empreinte, F5RRO à sa place sur la trace et à son locator"></p>
 
 **La liste** (à gauche, la plus récente d'abord ; **Tous les satellites** ou un seul) : chaque passage avec sa date, sa durée, son élévation max, et ce qu'il contient — **♪** un enregistrement, *N QSO*, *N SSTV*, *N APRS*, *S-mètre*, *reconstitué*. Un clic l'ouvre. (La liste se lit à l'ouverture de la page : la recharger pour voir un passage tout juste fini.)
 
 **Le rejeu** :
 
-- **Ciel** | **Carte** : le passage sur le ciel (prévu en pointillés, fait en cyan, les images SSTV en orange), ou sur la carte (trace prévue en pointillés, partie suivie en plein, empreinte, chaque contact sur la trace à son moment et à son carré ; glisser, molette, double-clic : tout le passage). La carte charge les tuiles OpenStreetMap (gardées 30 jours). **Globe** : le passage autour de la Terre, voir [La vue Globe](#la-vue-globe).
+- **Ciel** | **Carte** : le passage sur le ciel (prévu en pointillés, fait en cyan, les images SSTV en orange), ou sur la carte (trace prévue en pointillés, partie suivie en plein, empreinte, chaque contact sur la trace à son moment et à son locator ; glisser, molette, double-clic : tout le passage). La carte charge les tuiles OpenStreetMap (gardées 30 jours). **Globe** : le passage autour de la Terre, voir [La vue Globe](#la-vue-globe).
 - **Le moment** (à droite) : l'heure, Az / El, la fréquence RX, le **S-mètre** lu par le CAT (IC-9700, IC-9100, IC-910H, TS-2000), l'image SSTV qui arrive, la fiche de la station contactée.
-- **▶ Lecture** / **⏸ Pause**, **−10 s**, **+10 s**, **Vitesse** ×1 / ×2 / ×4, *Lecture accélérée* (rapide et muette là où rien n'est consigné ni entendu). Le rejeu suit le rythme réglé dans *Options* : ×20 dans le passage, temps réel avec le son là où un contact est entendu (voir [Un passage ou plusieurs](#un-passage-ou-plusieurs--le-même-éditeur)).
+- **▶ Lecture** / **⏸ Pause**, **−10 s**, **+10 s**, **Vitesse** ×1 / ×2 / ×4 (multiplie toutes les vitesses ; au-delà de ×1, rien ne passe en temps réel). Le rejeu suit les vitesses et le son réglés dans *Options*, sur la chronologie même de la vidéo (voir [Un passage ou plusieurs](#un-passage-ou-plusieurs--le-même-éditeur)).
 - **La frise** sous le rejeu : clic = aller à ce moment, **glisser** = choisir un morceau, molette = zoomer, double-clic = tout le passage ; **Espace** lecture / pause, **← →** ±5 s (**Maj** : ±30 s).
 - **Rapport du passage** (lien dans l'en-tête du passage) : voir plus bas.
 - **Supprimer** (en rose, dans l'en-tête du passage) : après confirmation (« Supprimer du journal le passage ISS · … ? Ses enregistrements, ses images SSTV et ses contacts du carnet restent. »), **seule l'entrée du journal** est retirée ; les enregistrements, les images SSTV et les contacts du carnet restent où ils sont.
@@ -81,9 +81,9 @@ Trois vues à droite : **Station en direct**, **Contacts**, **🏆 Records**.
 Quatre onglets à droite :
 
 - **Moments** : chaque contact, trame APRS, image SSTV, à son heure (un clic y va) ; **Choisir ce morceau** prend le moment entier ; puis les **Enregistrements** (⤓) et le **Journal Doppler / CAT (CSV)** du passage.
-- **Options** : avant et après le passage, les vitesses, la lecture accélérée (commencer N s avant un contact, continuer N s après, ralentir sur l'activité entendue), le globe (zooms, satellites en plus) ; voir [Un passage ou plusieurs](#un-passage-ou-plusieurs--le-même-éditeur). **Afficher** : l'image SSTV qui arrive, la fiche de la station, le S-mètre, la fréquence RX, mon indicatif et mon locator sur la carte. **Ce que tu changes ici est gardé dans ce navigateur** ; le reste suit les réglages du journal de la station (qui, eux, ne changent pas) : une option jamais touchée prend la valeur de la station, même si celle-ci change ensuite.
+- **Options** : avant et après le passage, les vitesses (*Hors passage*, *Pendant le passage*, *Image ou contact*), le bloc **Son** (*Avec le son de l'enregistrement*, *Son accéléré*, *Sauter les silences* et sa vitesse), le globe (zooms, caméra, satellites en plus) ; voir [Un passage ou plusieurs](#un-passage-ou-plusieurs--le-même-éditeur). **Afficher** : l'image SSTV qui arrive, la fiche de la station, le S-mètre, la fréquence RX, mon indicatif et mon locator sur la carte. **Ce que tu changes ici est gardé dans ce navigateur** ; le reste suit les réglages du journal de la station (qui, eux, ne changent pas) : une option jamais touchée prend la valeur de la station, même si celle-ci change ensuite.
 - **Fabriquer** (voir plus bas).
-- **Ajouter** : **un contact, à son heure** (indicatif prédit et QRZ, carré, mode — *auto (selon le passage)* —, RS, commentaire, l'heure du rejeu en pause ; **Ajouter** ou Entrée : il va au carnet ; s'il est refusé, la vraie raison est dite — « Pas ajouté (il faut un indicatif). », « (satellite absent du catalogue actuel…) », « (le carnet n'a pas pris ce contact) ») ; **un son** (WAV ou MP3, son début ; 400 Mo au plus) ; **des images** (PNG ou JPEG, reçues à…, leur mode).
+- **Ajouter** : **un contact, à son heure** (indicatif prédit et QRZ, locator, mode — *auto (selon le passage)* —, RS, commentaire, l'heure du rejeu en pause ; **Ajouter** ou Entrée : il va au carnet ; s'il est refusé, la vraie raison est dite — « Pas ajouté (il faut un indicatif). », « (satellite absent du catalogue actuel…) », « (le carnet n'a pas pris ce contact) ») ; **un son** (WAV ou MP3, son début ; 400 Mo au plus) ; **des images** (PNG ou JPEG, reçues à…, leur mode).
 
 **+ Passage** (en haut) : un passage fait de rien — le **Satellite**, le **Passage** (ceux des 7 derniers jours, ou *autres heures…* : début et fin à la main), **Créer le passage** ; puis son enregistrement, ses images et ses contacts dans *Ajouter*. Un passage se supprime du journal par **Supprimer** dans son en-tête (voir plus haut).
 
@@ -112,11 +112,20 @@ Un passage ouvert, c'est une session d'**un** passage ; une session en regroupe 
 **Options** (gardé dans ce navigateur) :
 
 - **Avant et après le passage** : **Commencer avant l'AOS** et **Finir après le LOS** (0 à 30 min ; 30 s d'origine). Avec quelques minutes, on voit le satellite arriver sur le globe, puis repartir. Sur la page comme dans les fichiers.
-- **Vitesses**, le rythme : **Pendant le passage** (×20 d'origine), **Image ou contact** (lent : l'image SSTV se dessine), **Enchaînement** (passages enchaînés avec une pause, ou temps continu à la vitesse **Hors passage** ; ne sert qu'à plusieurs passages). On passe de l'une à l'autre en douceur ; la lecture ralentit à l'approche d'un passage ou d'une image.
-- **Avec le son** : là où un contact est entendu, le temps passe **en temps réel**, avec l'enregistrement. Pour écouter **tout** le passage : *Pendant le passage* à **×1**.
-- **Lecture accélérée** : normale autour de ce qui est consigné ou entendu, rapide et muette ailleurs. Elle remplace ces vitesses dans les passages.
+- **Vitesses**, nommées par où elles s'appliquent :
+  - **Hors passage** : avant l'AOS et après le LOS — les marges, **même pour un seul passage** — et, en temps continu, entre deux passages. La vitesse y monte vite (de ×20 à ×1000 en une centaine de secondes) : quelques minutes de marge ne rallongent plus la vidéo. Le curseur est toujours affiché.
+  - **Pendant le passage** : de l'AOS au LOS. À **×1**, en temps réel avec le son normal ; le ralentissement y reste doux, rien n'y est sauté.
+  - **Image ou contact** : ralenti pendant une image SSTV (on la voit se dessiner) ou un contact.
+  - *Enchaînement* : passages à la suite avec une pause, ou temps continu (d'un seul passage, la page dit que cela ne sert qu'à plusieurs).
+- **Son** :
+  - **Avec le son de l'enregistrement** : là où le temps passe en temps réel (×1), l'enregistrement s'entend normalement, sur la page comme dans la vidéo — jamais accéléré ni ralenti.
+  - **Son accéléré (jusqu'à ×4)** (cochée d'origine) : de l'AOS au LOS, **là où l'enregistrement fait entendre quelque chose** (avec 2 s autour), le passage défile à ×4 au plus et le son est joué accéléré **sans changer sa hauteur** ; ailleurs, les vitesses choisies s'appliquent, sans son ; dans les marges, *Hors passage* l'emporte. Plus vite que ×4 : pas de son.
+  - **Sauter les silences** (l'ancienne « Lecture accélérée ») : ce qui n'a ni QSO, ni image, ni son entendu file à la vitesse **Silences**, sans son ; autour d'un QSO, d'une image ou d'un son entendu, le temps réel avec le son (sans enregistrement, la vitesse *Image ou contact*) — plus jamais un passage muet joué à ×1. Les marges gardent *Hors passage*.
+  - Sur la frise : **hachuré**, les silences sautés ; **trait vert**, le temps réel avec le son ; **vert clair**, le son accéléré.
 - **Deux zooms** pour le globe : **Zoom hors passage** (de loin) et **Zoom passage** (de près). La caméra passe de l'un à l'autre en douceur avant l'AOS et après le LOS.
 - **Satellites en plus** : des favoris qui tournent aussi autour du globe, avec *leurs taches au sol* en option.
+
+**La vidéo suit exactement l'aperçu** : l'aperçu se joue sur la chronologie même de la vidéo — vitesses, « Vitesse » sous l'aperçu, marges, silences sautés et caméra du globe (*Poursuite*, *Depuis la station*, *Vue du satellite*, *Vue d'ensemble*) passent tels quels dans le fichier. *Fabriquer* **annonce la durée de la vidéo** avant de la lancer (cartes de titre et de bilan comprises, son accéléré compris). Les réglages déjà gardés restent valables.
 
 **Fabriquer** :
 
@@ -124,6 +133,7 @@ Un passage ouvert, c'est une session d'**un** passage ; une session en regroupe 
 - L'**image SSTV** et les **incrustations** du rapport se placent dans le cadre **à la souris ou au doigt** : glisser pour déplacer, le coin ou la molette pour la taille. La vidéo, le GIF et l'image les reprennent à la même place, dans les deux formats.
 - **Exports**, d'un passage ou de plusieurs : **vidéo MP4** avec le son des contacts (il faut ffmpeg), **GIF animé**, **image du moment** (PNG), **son WAV** (les enregistrements des passages bout à bout, une seconde entre deux), **fichiers des passages** (à plusieurs : un par passage, réunis dans un **ZIP**).
 - Le tout, ou **le morceau choisi** sur la frise (en temps réel, avec son son).
+- **Le bilan de fin** : la vidéo (et l'aperçu, identique) se termine sur une **carte de bilan** — le satellite (ou le titre donné), la date et les heures, la station ; les chiffres du passage ou de la session (passages, durée, élévation max., images SSTV, contacts, stations entendues, locators, décodages FT8/FT4, distances) ; la trajectoire dans le ciel ; les images **en grille**, avec un cadre fin et leur légende (heure, mode, numéro de diapo). Les images SSTV gardent à peu près **leur taille** : jamais agrandies plus de 1,5× (plus d'image floue en plein écran), jamais déformées. **Durée du bilan** (de 3 à 30 s, 7 s d'origine), comptée dans la durée annoncée. En 16:9 comme en 9:16.
 
 ### La vue Globe
 
@@ -145,7 +155,7 @@ Un passage ouvert, c'est une session d'**un** passage ; une session en regroupe 
 3. **▶ Lecture** / **⏸ Pause**, et le déroulé :
    - **Passages enchaînés** : un passage, une courte **pause** (le globe tourne vers le suivant), le passage suivant ;
    - **Temps continu** : le temps court sans s'arrêter, plus vite entre les passages.
-4. **Trois vitesses**, chacune avec son curseur : **Hors passage** (temps continu ; ×1000 d'origine), **Pendant le passage** (×20), **Image ou contact** (×3 : on ralentit sur une image SSTV qui arrive ou un contact). On passe de l'une à l'autre en douceur, sans à-coup. En passages enchaînés, **Pause entre passages** (de 0,5 à 6 s ; 1,6 s d'origine) remplace *Hors passage*.
+4. **Trois vitesses**, chacune avec son curseur : **Hors passage** (les marges et, en temps continu, entre deux passages ; ×1000 d'origine, atteinte vite), **Pendant le passage** (de l'AOS au LOS ; ×20), **Image ou contact** (×3 : on ralentit sur une image SSTV qui arrive ou un contact). On passe de l'une à l'autre en douceur, sans à-coup. En passages enchaînés, **Pause entre passages** (de 0,5 à 6 s ; 1,6 s d'origine) remplace *Hors passage*.
 5. *l'image SSTV qui arrive* : l'image en grand sur le globe, à l'opposé du satellite, qui se dessine pendant qu'elle est reçue. *vignettes des images* : les images reçues, en petit, sous la frise.
 6. **La frise** : les passages bout à bout (les heures entre eux retirées), les images en orange ; un clic va à ce moment de la session.
 7. **Deux zooms** : **Zoom hors passage** (de loin, ×0,9 d'origine) et **Zoom passage** (de près, ×1,8). La caméra se rapproche en douceur avant l'AOS et s'éloigne après le LOS, à toutes les vitesses ; en passages enchaînés, elle s'éloigne pendant la pause et revient. La **molette** sur le globe règle le zoom du moment.
@@ -163,7 +173,7 @@ Un passage ouvert, c'est une session d'**un** passage ; une session en regroupe 
 - **Son (WAV)** : les enregistrements des passages bout à bout ;
 - **Fichier du passage** : un par passage, réunis dans un ZIP.
 
-**Avec le son** : un contact entendu (son passage a un enregistrement) passe **en temps réel**, sur la page comme dans la vidéo, et la vidéo a son son ; le reste est muet. La vidéo : la **carte d'ouverture** (le titre, ou le satellite et les dates, les passages et les images, la station), les passages un à un sur le globe tel qu'il est cadré, entre deux une **carte du passage suivant** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») pendant que le globe tourne, et pour finir la **mosaïque** des images de la session avec leur heure de réception. La vidéo suit les **trois vitesses** de la session : vite hors des passages, moins vite pendant un passage, lentement sur une image (on la voit se dessiner) ou un contact enregistré.
+**Avec le son** : un contact entendu (son passage a un enregistrement) passe **en temps réel**, sur la page comme dans la vidéo, et la vidéo a son son ; avec **Son accéléré**, ce qui est entendu de l'AOS au LOS passe à ×4 au plus, le son accéléré sans changer sa hauteur ; le reste est muet. La vidéo : la **carte d'ouverture** (le titre, ou le satellite et les dates, les passages et les images, la station), les passages un à un sur le globe tel qu'il est cadré, entre deux une **carte du passage suivant** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») pendant que le globe tourne, et pour finir la **carte de bilan** (les chiffres de la session, les images en grille avec leur heure de réception). La vidéo suit les **trois vitesses** de la session : vite hors des passages, moins vite pendant un passage, lentement sur une image (on la voit se dessiner) ou un contact enregistré.
 
 <p align="center">
 <img src="images/pc-video-globe.webp" width="49%" alt="Une image de la vidéo d'une session en vue Globe : l'ISS au-dessus de l'Europe, le contact F5XYZ, les capitales en rouge ; la légende : 17:44:02 CEST, AOS + 4:02, AOS 17:40:00, TCA 17:45 (max 65°), LOS 17:50:00, Passage 12 / 150, 37 images reçues, le S-mètre">
@@ -181,8 +191,8 @@ Un passage ouvert, c'est une session d'**un** passage ; une session en regroupe 
 
 1. **Le morceau choisi** (glissé sur la frise, ou *Choisir ce morceau* ; avec un **titre** : « QSO EA4XYZ ») ou **Le passage entier**.
 2. **Taille de la vidéo** (480, 720 ou 1080 px), **Vue** *Ciel*, *Carte* ou *Globe*, **Format** *écran (16:9)* ou *téléphone (9:16)* (le téléphone lui-même fait ses fichiers en 3:4). **Le cadre du fichier est dessiné sur le rejeu** : ce qui est dans le cadre est ce que montre le fichier, la légende en bas. En *Globe*, l'image, le GIF et la vidéo montrent le globe là où il est placé, avec ses choix.
-3. Options : *Ouvrir sur un titre*, *Finir sur un bilan (passage entier)*, *Avec le son de l'enregistrement*, *Lecture accélérée, comme l'aperçu*, *Fichier du passage avec ses contacts* (cochée ou non d'après le réglage du journal de la station ; **décochée, le fichier du passage part sans les contacts**).
-4. **Son (WAV)**, **Image de ce moment**, **Vidéo**, **GIF animé** ou **Fichier du passage (.zip)** (à plusieurs passages : un par passage, dans un ZIP) ; puis **⤓ Télécharger** (fichiers `SatMe_<SAT>_<date>Z_<titre>.mp4`… dans `exports/` ; l'**Image de ce moment** porte l'heure du moment montré et, sans titre, finit en `…_moment.png`). La vidéo demande **ffmpeg**.
+3. Options : *Ouvrir sur un titre*, *Finir sur un bilan (passage entier)* et sa **Durée du bilan**, *Fichier du passage avec ses contacts* (cochée ou non d'après le réglage du journal de la station ; **décochée, le fichier du passage part sans les contacts**).
+4. **Son (WAV)**, **Image de ce moment**, **Vidéo**, **GIF animé** ou **Fichier du passage (.zip)** (à plusieurs passages : un par passage, dans un ZIP) ; puis **⤓ Télécharger** (fichiers `SatMe_<SAT>_<date>Z_<titre>.mp4`… dans `exports/` ; l'**Image de ce moment** porte l'heure du moment montré et, sans titre, finit en `…_moment.png`). La vidéo demande **ffmpeg** ; sa **durée** est annoncée avant de la lancer. Le son et les vitesses se règlent dans *Options* : *Fabriquer* ne garde que les fichiers.
 
 **La légende des vidéos** : la **Taille des textes de la vidéo** se règle d'un curseur (×0,6 à ×2,5) ; elle donne l'AOS, la TCA et le LOS du passage et l'heure par rapport à lui (« AOS + 4:02 »), à l'heure locale ou en UTC comme le journal (le réglage d'heure de *Réglages › Ma station*).
 

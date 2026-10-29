@@ -122,7 +122,7 @@ With a KISS radio, SatMe cannot read the frequency once in KISS: when it tuned t
 ## Map and hunt
 
 - **Today / 7 days**, **Around / World**, base map **OpenStreetMap, Topo, Dark, Offline**. Pinch to zoom, drag to pan.
-- Each station heard through the ISS is linked to where the ISS was at that moment; squares heard are tinted; weather stations in orange.
+- Each station heard through the ISS is linked to where the ISS was at that moment; locators heard are tinted; weather stations in orange.
 - Tap a station (map or list) to **hunt** it: distance, course, and an arrow that follows the phone held flat.
 - Weather reports are decoded: temperature, wind and gusts, rain, humidity, pressure.
 
@@ -136,9 +136,9 @@ With a KISS radio, SatMe cannot read the frequency once in KISS: when it tuned t
 *Tally of the day and APRS contacts · records and badges.*
 
 - **When the ISS repeats your own frame**, SatMe cheers: banner, buzz, notification, and who else was on that pass (switch *Cheer the good moments* in Settings).
-- The **day's tally** (stations, countries, squares, frames via the ISS, sent, repeated, acked, contacts) can be shared as a picture.
+- The **day's tally** (stations, countries, locators, frames via the ISS, sent, repeated, acked, contacts) can be shared as a picture.
 - **APRS contacts**: a message acknowledged one way or the other. Those made through the ISS go to the log with **To the log** (mode PKT, 145.825 MHz). See [Logbook](Logbook).
-- **Since the start**: squares, countries, distance record, and 14 badges. Kept apart from the 7-day history: clearing the list does not take them away.
+- **Since the start**: locators, countries, distance record, and 14 badges. Kept apart from the 7-day history: clearing the list does not take them away.
 
 ## My station
 

@@ -122,7 +122,7 @@ Avec un poste KISS, SatMe ne peut pas lire la fréquence une fois en KISS : s'il
 ## Carte et chasse
 
 - **Aujourd'hui / 7 jours**, **Autour / Monde**, fond **OpenStreetMap, Topo, Sombre, Hors-ligne**. Pince pour zoomer, glisse pour déplacer.
-- Chaque station entendue par l'ISS est reliée à l'endroit où était l'ISS à ce moment ; les carrés entendus sont teintés ; les stations météo en orange.
+- Chaque station entendue par l'ISS est reliée à l'endroit où était l'ISS à ce moment ; les locators entendus sont teintés ; les stations météo en orange.
 - Touche une station (carte ou liste) pour la **chasser** : distance, cap, et une flèche qui suit le téléphone tenu à plat.
 - La météo est décodée : température, vent et rafales, pluie, humidité, pression.
 
@@ -136,9 +136,9 @@ Avec un poste KISS, SatMe ne peut pas lire la fréquence une fois en KISS : s'il
 *Bilan du jour et contacts APRS · records et badges.*
 
 - **Quand l'ISS répète ta propre trame**, SatMe le fête : bannière, vibration, notification, et qui d'autre était sur le passage (interrupteur *Fêter les beaux moments* dans Réglages).
-- Le **bilan du jour** (stations, pays, carrés, trames par l'ISS, émises, répétées, accusées, contacts) se partage en image.
+- Le **bilan du jour** (stations, pays, locators, trames par l'ISS, émises, répétées, accusées, contacts) se partage en image.
 - **Contacts APRS** : un message accusé dans un sens ou dans l'autre. Ceux faits par l'ISS rejoignent le carnet avec **Au carnet** (mode PKT, 145,825 MHz). Voir [Carnet de trafic](Carnet-de-trafic).
-- **Depuis le début** : carrés, pays, record de distance, et 14 badges. Gardés à part de l'historique de 7 jours : effacer la liste ne les fait pas perdre.
+- **Depuis le début** : locators, pays, record de distance, et 14 badges. Gardés à part de l'historique de 7 jours : effacer la liste ne les fait pas perdre.
 
 ## Ma station
 

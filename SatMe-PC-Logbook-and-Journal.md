@@ -20,13 +20,13 @@ The **Carnet** workspace (key **5**): the logbook with the station live, the pas
 **Nouveau contact** card (new contact):
 
 1. **INDICATIF** (callsign): predicted from the log and QRZ (**Tab** goes from one prediction to the next). The station's record shows beside it.
-2. **Carré** (square), **RS ↑** and **↓** (59 / 59 by default), **Note**.
-3. **Enregistrer (Entrée)** (save, Enter). The contact is timed at saving, with the satellite's azimuth and elevation, your square, the mode and the frequencies.
+2. **Locator**, **RS ↑** and **↓** (59 / 59 by default), **Note**.
+3. **Enregistrer (Entrée)** (save, Enter). The contact is timed at saving, with the satellite's azimuth and elevation, your locator, the mode and the frequencies.
 
 - **Which satellite**: the **Noté sur** (logged on) line says it, and why. The contact is logged on the **Satellite** chosen in the list (for this contact), otherwise on the rig's (the followed satellite, Doppler by CAT), on QO-100 when *Appliquer au poste* (apply to the rig) is ticked in the QO-100 cockpit or when the contact is typed in the cockpit; **auto** goes back to the rule. An SDR receiver listening to QO-100 in the background does not change the log.
 - **After the pass**: tick *Après le passage : un passage déjà fini, à son heure* (after the pass: a pass already over, at its time), choose the satellite, the mode, the pass and the time.
 - **● Enregistrer le son** and *couper à la fin du passage*, as in Suivi.
-- **Compound callsigns** (`EA3/M5JFS`, `DL1ABC/P`, `F/ON4ABC/P`): the country is that of the operating prefix, with its **flag**. When QRZ does not have the compound form, the record is the operator's, identity only. A square taken from a record belongs to the callsign as typed.
+- **Compound callsigns** (`EA3/M5JFS`, `DL1ABC/P`, `F/ON4ABC/P`): the country is that of the operating prefix, with its **flag**. When QRZ does not have the compound form, the record is the operator's, identity only. A locator taken from a record belongs to the callsign as typed.
 - **CW decoder** (a card under the entry, off as long as *Décodeur CW* is not ticked): the tone found by itself (or 500 to 900 Hz), the speed and the Doppler followed; a decoded callsign goes into the entry with one click.
 - **Voice to text** (a card under the entry): see [Voice to text](SatMe-PC-Digital-modes#voice-to-text-phonie--texte).
 
@@ -35,10 +35,10 @@ The **Carnet** workspace (key **5**): the logbook with the station live, the pas
 Three views on the right: **Station en direct** (station live), **Contacts**, **🏆 Records**.
 
 - **Station en direct**: the followed satellite, azimuth and elevation, range, AOS / LOS, the elevation profile and the sky, the transmitter and its frequencies, the rig (RX, TX, mode, Doppler), where you are in a linear transponder, the rotator, the recording, the SDR dongle. When you type a callsign: its **record** (QRZ photo, name, location, distance, map, QSL) and **all your past contacts** with their notes.
-- **Contacts**: *Filtrer* (filter: callsign, square, satellite…), **⤓ ADIF**, **⤓ Lot pour le téléphone** (batch for the phone), and on each row:
+- **Contacts**: *Filtrer* (filter: callsign, locator, satellite…), **⤓ ADIF**, **⤓ Lot pour le téléphone** (batch for the phone), and on each row:
   - the upload state to the online log: ✓ uploaded, « ⏱ 25 s » (goes at the end of the countdown) and **⏸** (pause it), **▶** (resume; or refused, with the reason), **⬆** (upload by hand);
   - **⌖**: its pass on the sky and the rotator's path as it went, taken from the journal (cyan: the satellite, yellow: the moment of the contact);
-  - **✎**: **Modifier le contact** (edit the contact) — callsign, square, **Satellite** (the list, QO-100, a free name, « terrestre »), **Date** and **UTC** time (**maintenant**, now), mode, reports, name, QTH, note, **QRZ**; **Enregistrer**, **Annuler**, **Supprimer** (save, cancel, delete). Azimuth, elevation, frequencies and the log's order follow; a duplicate (same callsign, same satellite, 10 min) is reported. A contact already uploaded online is not corrected there: do it there too;
+  - **✎**: **Modifier le contact** (edit the contact) — callsign, locator, **Satellite** (the list, QO-100, a free name, « terrestre »), **Date** and **UTC** time (**maintenant**, now), mode, reports, name, QTH, note, **QRZ**; **Enregistrer**, **Annuler**, **Supprimer** (save, cancel, delete). Azimuth, elevation, frequencies and the log's order follow; a duplicate (same callsign, same satellite, 10 min) is reported. A contact already uploaded online is not corrected there: do it there too;
   - **🗑**: delete (those already uploaded online stay there).
   - Tick several rows: ADIF, batch, or **Supprimer** in one go.
 - **🏆 Records**: the farthest contact of all, of each satellite, mode and country; the continents (WAC); the distances passed.
@@ -65,15 +65,15 @@ Three views on the right: **Station en direct** (station live), **Contacts**, **
 
 **Where**: Carnet › **Journal** (a separate page, `http://localhost:8090/journal`). Every pass followed by SatMe-PC is kept there: its track, its sound, its contacts, its SSTV pictures, its APRS frames, its S-meter.
 
-<p align="center"><img src="images/pc-journal-carte.webp" width="100%" alt="Journal: RS-44 replayed on the map, the planned track dashed, the footprint, F5RRO in its place on the track and at its square"></p>
+<p align="center"><img src="images/pc-journal-carte.webp" width="100%" alt="Journal: RS-44 replayed on the map, the planned track dashed, the footprint, F5RRO in its place on the track and at its locator"></p>
 
 **The list** (on the left, the most recent first; **Tous les satellites**, all satellites, or a single one): each pass with its date, its duration, its max elevation, and what it holds — **♪** a recording, *N QSO*, *N SSTV*, *N APRS*, *S-mètre*, *reconstitué* (rebuilt). A click opens it. (The list is read when the page opens: reload it to see a pass that has just ended.)
 
 **The replay**:
 
-- **Ciel** | **Carte**: the pass on the sky (planned dashed, done in cyan, the SSTV pictures in orange), or on the map (planned track dashed, followed part solid, footprint, each contact on the track at its moment and at its square; drag, wheel, double-click: the whole pass). The map loads the OpenStreetMap tiles (kept 30 days). **Globe**: the pass round the Earth, see [The globe view](#the-globe-view).
+- **Ciel** | **Carte**: the pass on the sky (planned dashed, done in cyan, the SSTV pictures in orange), or on the map (planned track dashed, followed part solid, footprint, each contact on the track at its moment and at its locator; drag, wheel, double-click: the whole pass). The map loads the OpenStreetMap tiles (kept 30 days). **Globe**: the pass round the Earth, see [The globe view](#the-globe-view).
 - **The moment** (on the right): the time, Az / El, the RX frequency, the **S-meter** read over CAT (IC-9700, IC-9100, IC-910H, TS-2000), the SSTV picture coming in, the record of the station worked.
-- **▶ Lecture** / **⏸ Pause** (play / pause), **−10 s**, **+10 s**, **Vitesse** (speed) ×1 / ×2 / ×4, *Lecture accélérée* (fast playback: quick and silent where nothing is logged or heard). The replay follows the pace set in *Options*: ×20 in the pass, real time with the sound where a contact is heard (see [One pass or several](#one-pass-or-several-the-same-editor)).
+- **▶ Lecture** / **⏸ Pause** (play / pause), **−10 s**, **+10 s**, **Vitesse** (speed) ×1 / ×2 / ×4 (multiplies every pace; above ×1 nothing runs in real time). The replay follows the paces and the sound set in *Options*, on the video's own timeline (see [One pass or several](#one-pass-or-several-the-same-editor)).
 - **The timeline** under the replay: click = go to that moment, **drag** = choose a section, wheel = zoom, double-click = the whole pass; **Space** play / pause, **← →** ±5 s (**Shift**: ±30 s).
 - **Rapport du passage** (pass report; a link in the pass's header): see below.
 - **Supprimer** (delete; in pink, in the pass's header): after confirmation (« Supprimer du journal le passage ISS · … ? Ses enregistrements, ses images SSTV et ses contacts du carnet restent. », delete the pass from the journal? Its recordings, SSTV pictures and log contacts stay), **only the journal entry** is removed; the recordings, the SSTV pictures and the log contacts stay where they are.
@@ -81,9 +81,9 @@ Three views on the right: **Station en direct** (station live), **Contacts**, **
 Four tabs on the right:
 
 - **Moments**: each contact, APRS frame, SSTV picture, at its time (a click goes there); **Choisir ce morceau** (choose this section) takes the whole moment; then the **Enregistrements** (recordings, ⤓) and the pass's **Journal Doppler / CAT (CSV)**.
-- **Options**: before and after the pass, the speeds, fast playback (start N s before a contact, carry on N s after, slow down on the activity heard), the globe (zooms, more satellites); see [One pass or several](#one-pass-or-several-the-same-editor). **Afficher** (show): the SSTV picture coming in, the station's record, the S-meter, the RX frequency, my callsign and my locator on the map. **What you change here is kept in this browser**; the rest follows the station's journal settings (which do not change): an option never touched takes the station's value, even if that changes later.
+- **Options**: before and after the pass, the paces (*Hors passage*, *Pendant le passage*, *Image ou contact*), the **Son** (sound) block (*Avec le son de l'enregistrement*, *Son accéléré*, *Sauter les silences* and its pace), the globe (zooms, camera, more satellites); see [One pass or several](#one-pass-or-several-the-same-editor). **Afficher** (show): the SSTV picture coming in, the station's record, the S-meter, the RX frequency, my callsign and my locator on the map. **What you change here is kept in this browser**; the rest follows the station's journal settings (which do not change): an option never touched takes the station's value, even if that changes later.
 - **Fabriquer** (make; see below).
-- **Ajouter** (add): **a contact, at its time** (callsign predicted and QRZ, square, mode — *auto (selon le passage)* (according to the pass) —, RS, comment, the time of the paused replay; **Ajouter** or Enter: it goes to the log; if it is refused, the real reason is given — « Pas ajouté (il faut un indicatif). » (not added: a callsign is needed), « (satellite absent du catalogue actuel…) » (satellite not in the current catalogue), « (le carnet n'a pas pris ce contact) » (the log did not take this contact)); **a sound** (WAV or MP3, its start; 400 MB at most); **pictures** (PNG or JPEG, received at…, their mode).
+- **Ajouter** (add): **a contact, at its time** (callsign predicted and QRZ, locator, mode — *auto (selon le passage)* (according to the pass) —, RS, comment, the time of the paused replay; **Ajouter** or Enter: it goes to the log; if it is refused, the real reason is given — « Pas ajouté (il faut un indicatif). » (not added: a callsign is needed), « (satellite absent du catalogue actuel…) » (satellite not in the current catalogue), « (le carnet n'a pas pris ce contact) » (the log did not take this contact)); **a sound** (WAV or MP3, its start; 400 MB at most); **pictures** (PNG or JPEG, received at…, their mode).
 
 **+ Passage** (at the top): a pass made from nothing — the **Satellite**, the **Passage** (those of the last 7 days, or *autres heures…*, other times: start and end by hand), **Créer le passage** (create the pass); then its recording, its pictures and its contacts in *Ajouter*. A pass is deleted from the journal with **Supprimer** in its header (see above).
 
@@ -112,11 +112,20 @@ An opened pass is a session of **one** pass; a session groups several. **One edi
 **Options** (kept in this browser):
 
 - **Before and after the pass**: **Commencer avant l'AOS** (start before the AOS) and **Finir après le LOS** (end after the LOS), 0 to 30 min, 30 s by default. With a few minutes, you see the satellite coming on the globe, then leaving. On the page as in the files.
-- **Vitesses** (speeds), the pace: **Pendant le passage** (in the pass, ×20 by default), **Image ou contact** (slow: the SSTV picture is drawn), **Enchaînement** (passes in a row with a pause, or continuous time at the **Hors passage** speed; only useful with several passes). It goes from one to the next smoothly; the replay slows down as a pass or a picture comes near.
-- **With the sound**: where a contact is heard, the time runs **in real time**, with the recording. To hear the **whole** pass: *Pendant le passage* at **×1**.
-- **Lecture accélérée** (fast playback): normal around what was logged or heard, fast and silent elsewhere. It replaces these speeds in the passes.
+- **Paces**, named for where they apply:
+  - **Hors passage** (outside the pass): before the AOS and after the LOS — the margins, **even for a single pass** — and, in continuous time, between two passes. The pace climbs quickly there (×20 to ×1000 in about a hundred seconds): a few minutes of margin no longer make the video longer. Its slider is always shown.
+  - **Pendant le passage** (during the pass): from the AOS to the LOS. At **×1**, real time with the normal sound; the slowing down stays gentle there, nothing is skipped.
+  - **Image ou contact** (picture or contact): slowed during an SSTV picture (seen being drawn) or a contact.
+  - *Enchaînement*: passes in a row with a pause, or continuous time (with a single pass, the page says it only matters with several).
+- **Son** (sound):
+  - **Avec le son de l'enregistrement** (with the recording's sound): where time runs in real time (×1), the recording is heard normally, on the page as in the video — never sped up nor slowed down.
+  - **Son accéléré (jusqu'à ×4)** (sped-up sound, ticked by default): from the AOS to the LOS, **where the recording has something heard** (with 2 s around it), the pass runs at ×4 at most and the sound is played sped up **with its pitch kept**; elsewhere the chosen paces apply, silent; in the margins *Hors passage* wins. Faster than ×4: no sound.
+  - **Sauter les silences** (skip the silences; formerly « Lecture accélérée »): what has no QSO, no picture and no sound heard runs at the **Silences** pace, silent; around a QSO, a picture or a sound heard, real time with the sound (without a recording, the *Image ou contact* pace) — never again a silent pass played at ×1. The margins keep *Hors passage*.
+  - On the timeline: **hatched**, the silences skipped; **green line**, real time with sound; **light green**, sped-up sound.
 - **Two zooms** for the globe: **Zoom hors passage** (outside the pass, from afar) and **Zoom passage** (in the pass, near). The camera eases from one to the other before the AOS and after the LOS.
 - **Satellites en plus** (more satellites): favourites going round the globe too, with *leurs taches au sol* (their footprints) as an option.
+
+**The video follows the preview exactly**: the preview plays on the video's own timeline — paces, the « Vitesse » under the preview, margins, silences skipped and the globe's camera (*Poursuite*, *Depuis la station*, *Vue du satellite*, *Vue d'ensemble*) go into the file as they are. *Fabriquer* **announces the video's length** before making it (title and summary cards included, sped-up sound included). The settings already kept still apply.
 
 **Fabriquer** (make):
 
@@ -124,6 +133,7 @@ An opened pass is a session of **one** pass; a session groups several. **One edi
 - The **SSTV picture** and the report's **overlays** are placed in the frame **with the mouse or a finger**: drag to move, the corner or the wheel for the size. The video, the GIF and the picture keep them in the same place, in both formats.
 - **Exports**, of one pass or several: **MP4 video** with the contacts' sound (ffmpeg needed), **animated GIF**, **picture of the moment** (PNG), **WAV sound** (the passes' recordings end to end, a second between two), **the passes' files** (with several: one per pass, in a **ZIP**).
 - The whole, or **the stretch chosen** on the timeline (in real time, with its sound).
+- **The closing summary**: the video (and the preview, the same) ends on a **summary card** — the satellite (or the title given), the date and times, the station; the pass's or session's figures (passes, duration, max elevation, SSTV pictures, contacts, stations heard, locators, FT8/FT4 decodes, distances); the track in the sky; the pictures **in a grid**, thin-framed and captioned (time, mode, slide number). SSTV pictures stay near **their own size**: never enlarged more than 1.5× (no more blurred full-screen pictures), never stretched. **Durée du bilan** (summary length; 3 to 30 s, 7 s by default), counted in the announced length. In 16:9 as in 9:16.
 
 ### The globe view
 
@@ -145,7 +155,7 @@ An opened pass is a session of **one** pass; a session groups several. **One edi
 3. **▶ Lecture** / **⏸ Pause** (play / pause), and how it runs:
    - **Passages enchaînés** (passes in a row): a pass, a short **pause** (the globe turns to the next one), the next pass;
    - **Temps continu** (continuous time): time runs without stopping, faster between the passes.
-4. **Three speeds**, each with its slider: **Hors passage** (outside the passes; continuous time; ×1000 by default), **Pendant le passage** (during a pass; ×20), **Image ou contact** (on a picture or a contact; ×3: it slows down on an SSTV picture coming in or a contact). It goes from one to the next smoothly, without a jolt. With passes in a row, **Pause entre passages** (pause between passes; 0.5 to 6 s, 1.6 s by default) takes the place of *Hors passage*.
+4. **Three speeds**, each with its slider: **Hors passage** (outside the passes: the margins and, in continuous time, between two passes; ×1000 by default, reached quickly), **Pendant le passage** (from the AOS to the LOS; ×20), **Image ou contact** (on a picture or a contact; ×3: it slows down on an SSTV picture coming in or a contact). It goes from one to the next smoothly, without a jolt. With passes in a row, **Pause entre passages** (pause between passes; 0.5 to 6 s, 1.6 s by default) takes the place of *Hors passage*.
 5. *l'image SSTV qui arrive* (the SSTV picture coming in): the picture large over the globe, away from the satellite, drawn as it is received. *vignettes des images* (thumbnails): the pictures received, small, under the timeline.
 6. **The timeline**: the passes end to end (the hours between them left out), the pictures in orange; a click goes to that moment of the session.
 7. **Two zooms**: **Zoom hors passage** (outside the passes, from afar, ×0.9 by default) and **Zoom passage** (in a pass, near, ×1.8). The camera comes near smoothly before the AOS and goes away after the LOS, at any speed; with passes in a row, it goes away during the pause and comes back. The **wheel** on the globe sets the zoom of the moment.
@@ -163,7 +173,7 @@ An opened pass is a session of **one** pass; a session groups several. **One edi
 - **Son (WAV)**: the passes' recordings end to end;
 - **Fichier du passage** (pass file): one per pass, in a ZIP.
 
-**With the sound**: a contact heard (its pass has a recording) plays **in real time**, on the page as in the video, and the video has its sound; the rest is silent. The video: the **opening card** (the title, or the satellite and the dates, the passes and the pictures, the station), the passes one by one on the globe as it is framed, between two a **card of the next pass** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») while the globe turns, and to finish the **mosaic** of the session's pictures with the time each was received. The video follows the session's **three speeds**: fast outside the passes, slower in a pass, slowly on a picture (seen being drawn) or a recorded contact.
+**With the sound**: a contact heard (its pass has a recording) plays **in real time**, on the page as in the video, and the video has its sound; with **Son accéléré**, what is heard from the AOS to the LOS plays at ×4 at most, the sound sped up with its pitch kept; the rest is silent. The video: the **opening card** (the title, or the satellite and the dates, the passes and the pictures, the station), the passes one by one on the globe as it is framed, between two a **card of the next pass** (« Passage 3 / 9 · ven. 24 oct. 07:19 ») while the globe turns, and to finish the **summary card** (the session's figures, the pictures in a grid with the time each was received). The video follows the session's **three speeds**: fast outside the passes, slower in a pass, slowly on a picture (seen being drawn) or a recorded contact.
 
 <p align="center">
 <img src="images/pc-video-globe.webp" width="49%" alt="A frame of a session's video in the globe view: the ISS above Europe, the contact F5XYZ, the capitals in red; the caption: 17:44:02 CEST, AOS + 4:02, AOS 17:40:00, TCA 17:45 (max 65°), LOS 17:50:00, Passage 12 / 150, 37 images reçues, the S-meter">
@@ -181,8 +191,8 @@ An opened pass is a session of **one** pass; a session groups several. **One edi
 
 1. **Le morceau choisi** (the chosen section: dragged on the timeline, or *Choisir ce morceau*; with a **title**: « QSO EA4XYZ ») or **Le passage entier** (the whole pass).
 2. **Taille de la vidéo** (video size: 480, 720 or 1080 px), **Vue** (view) *Ciel*, *Carte* or *Globe*, **Format** *écran (16:9)* (screen) or *téléphone (9:16)* (phone; the phone itself makes its files in 3:4). **The file's frame is drawn on the replay**: what is inside the frame is what the file shows, the caption at the bottom. In *Globe*, the picture, the GIF and the video show the globe where it is placed, with its choices.
-3. Options: *Ouvrir sur un titre* (open on a title), *Finir sur un bilan (passage entier)* (end on a summary, whole pass), *Avec le son de l'enregistrement* (with the recording's sound), *Lecture accélérée, comme l'aperçu* (fast playback, like the preview), *Fichier du passage avec ses contacts* (pass file with its contacts; ticked or not from the station's journal setting; **unticked, the pass file goes without the contacts**).
-4. **Son (WAV)**, **Image de ce moment** (picture of this moment), **Vidéo**, **GIF animé** or **Fichier du passage (.zip)** (with several passes: one per pass, in a ZIP); then **⤓ Télécharger** (download; files `SatMe_<SAT>_<date>Z_<titre>.mp4`… in `exports/`; the **Image de ce moment** carries the time of the moment shown and, without a title, ends in `…_moment.png`). The video needs **ffmpeg**.
+3. Options: *Ouvrir sur un titre* (open on a title), *Finir sur un bilan (passage entier)* (end on a summary, whole pass) and its **Durée du bilan** (summary length), *Fichier du passage avec ses contacts* (pass file with its contacts; ticked or not from the station's journal setting; **unticked, the pass file goes without the contacts**).
+4. **Son (WAV)**, **Image de ce moment** (picture of this moment), **Vidéo**, **GIF animé** or **Fichier du passage (.zip)** (with several passes: one per pass, in a ZIP); then **⤓ Télécharger** (download; files `SatMe_<SAT>_<date>Z_<titre>.mp4`… in `exports/`; the **Image de ce moment** carries the time of the moment shown and, without a title, ends in `…_moment.png`). The video needs **ffmpeg**; its **length** is announced before it is made. The sound and the paces are set in *Options*: *Fabriquer* keeps only the files.
 
 **The videos' caption**: the **Taille des textes de la vidéo** (the video's text size) is set with a slider (×0.6 to ×2.5); it gives the pass's AOS, TCA and LOS and the time relative to it (« AOS + 4:02 »), in local time or UTC like the journal (the time setting of *Réglages › Ma station*).
 

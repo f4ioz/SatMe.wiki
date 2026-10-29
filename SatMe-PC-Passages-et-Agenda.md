@@ -4,7 +4,7 @@
 
 ← [Guide SatMe-PC](SatMe-PC-fr) · *Octobre 2026*
 
-L'espace **Ciel** (touche **1**) : les passages, le satellite suivi et son Doppler, l'enregistrement, l'agenda et le mode automatique, les campagnes SSTV en auto-pilote, les activités à venir lues en ligne, les diplômes, la frise, les skeds et les carrés.
+L'espace **Ciel** (touche **1**) : les passages, le satellite suivi et son Doppler, l'enregistrement, l'agenda et le mode automatique, les campagnes SSTV en auto-pilote, les activités à venir lues en ligne, les diplômes, la frise, les skeds et les locators.
 
 ## Suivi : les passages et le satellite suivi
 
@@ -17,7 +17,7 @@ L'espace **Ciel** (touche **1**) : les passages, le satellite suivi et son Doppl
 **Au centre, Satellite suivi** :
 
 - *Suivre un satellite* (QO-100, AO-7…) puis **Suivre** ; **☆** le met en favori.
-- **L'encart AMSAT** à côté du nom : ce que les stations ont signalé ; **Entendu** / **Pas entendu** le disent à amsat.org en un clic (votre indicatif et votre carré).
+- **L'encart AMSAT** à côté du nom : ce que les stations ont signalé ; **Entendu** / **Pas entendu** le disent à amsat.org en un clic (votre indicatif et votre locator).
 - Azimut, élévation, distance, vitesse radiale ; « AOS dans 8 h 44 » ; **Ciel** ou **Carte** : le passage sur le ciel (et le **plan du rotor**, plus bas) ou sur la carte.
 - **● Enregistrer le son** (un WAV au nom du satellite : `SatMe_RS-44_20261013_203051Z.wav`) et *couper à la fin du passage* (même lancé à la main, il s'arrête 30 s après le LOS du passage qu'il a pris).
 - **⚡ Préparer le passage** (touche **P**) : pour ce satellite, la source son qui l'entend, les décodeurs de son émetteur (SSTV, APRS, FT8, CW…), l'enregistrement armé pour l'AOS. Réception seulement.
@@ -25,7 +25,8 @@ L'espace **Ciel** (touche **1**) : les passages, le satellite suivi et son Doppl
 
 **À droite, Fréquences (Doppler)** :
 
-- l'**émetteur** du satellite (liste) ; **RX** et **TX** corrigés du Doppler ;
+- l'**émetteur** du satellite (liste) : **tous les émetteurs actifs** du satellite (SatNOGS DB), quel que soit leur mode (« SSDV », « GENESIS FSK »…), chacun avec sa fréquence et le mode que prend le poste — la FSK lente (moins de 1200 bit/s), le SSDV et la « GENESIS FSK » de SO-127 mettent l'IC-9700 en **USB-D** (USB en mode données), plus en FM ; **RX** et **TX** corrigés du Doppler ;
+- **Autre fréquence…**, en bas de la liste : une descente en MHz, une montée facultative (SatMe n'émet jamais de lui-même) et le mode du poste (USB, USB-D, LSB, LSB-D, FM, FM-D, CW) ; corrigée du Doppler comme les autres et gardée pour ce satellite, **Oublier** la retire. La page servie au téléphone fait de même (voir [SSDV](SatMe-PC-SSDV-fr#régler-le-poste--tous-les-émetteurs-ou--autre-fréquence-)) ;
 - **Calage RX** et **Décalage TX** (−50, −10, +10, +50 Hz) ; **Mémoriser** garde ces deux valeurs pour ce satellite, **Revenir à la référence** les reprend ;
 - **Doppler en pause** ;
 - pour un transpondeur linéaire, **Dans le transpondeur** (−5 k … +5 k) : où l'on est dans la bande passante ;
@@ -92,12 +93,12 @@ Un événement SSTV — une série ARISS, un satellite qui envoie ses images que
 **Créer une campagne** (carte *Campagne SSTV nouvelle*) :
 
 1. **Nom** (« ARISS SSTV Series 34 »), **Satellite** (ISS, UMKA-1…).
-2. **Émetteur** du satellite, ou *Fréquence personnalisée…* : la **Fréquence** en MHz (le Doppler est suivi), FM ou NFM, la largeur en kHz.
+2. **Émetteur** du satellite, ou *Fréquence personnalisée…* : la **Fréquence** en MHz (le Doppler est suivi), FM ou NFM (USB ou USB-D pour le SSDV), la largeur en kHz.
 3. **Mode SSTV** : *Auto (l'en-tête VIS le dit)* ou un mode.
 4. **Début** et **Fin** ; *horaire à confirmer* prend les journées entières.
 5. **Élévation** : N° au moins, *préparer N min avant l'AOS* (10° et 2 min d'origine).
 6. **Rythme** (« 36 s on / 2 min off », pour mémoire), **Lien** (la galerie, rien n'est envoyé), **Notes**.
-7. **Chaîne de réception** : un **Profil** du [Montage](SatMe-PC-Montage-fr#les-fonctions-et-les-profils), ou case par case — **Son** (*Le son du poste (IC-9700 réseau ou carte USB)*, *Le récepteur SDR*, une carte son, *Ne pas toucher au son*), **Poste (CAT, Doppler)** et *le connecter tout seul*, **Rotor suit le satellite** et *le connecter tout seul*, **Enregistrer le son**, **Parquer le rotor après**, **Décodeur SSTV prêt**, **Annonce vocale**. *Le connecter tout seul* : le poste seulement par la liaison réseau de l'IC-9700 ou le port USB de l'Icom lui-même ; le rotor seulement par rotctld, ou le contrôleur GS-232 qui était connecté juste avant.
+7. **Chaîne de réception** : un **Profil** du [Montage](SatMe-PC-Montage-fr#les-fonctions-et-les-profils), ou case par case — **Son** (*Le son du poste (IC-9700 réseau ou carte USB)*, *Le récepteur SDR*, une carte son, *Ne pas toucher au son*), **Poste (CAT, Doppler)** et *le connecter tout seul*, **Rotor suit le satellite** et *le connecter tout seul*, **Enregistrer le son**, **Parquer le rotor après**, **Décodeur SSTV prêt**, **Décodeur SSDV en BLU (SO-127)** (coché de lui-même pour un satellite qui envoie ainsi du SSDV : voir [SSDV](SatMe-PC-SSDV-fr#avec-lauto-pilote--les-campagnes-ssdv) ; le compte rendu du passage dit alors combien de paquets sont arrivés), **Annonce vocale**. *Le connecter tout seul* : le poste seulement par la liaison réseau de l'IC-9700 ou le port USB de l'Icom lui-même ; le rotor seulement par rotctld, ou le contrôleur GS-232 qui était connecté juste avant.
 8. **Enregistrer la campagne** (ou **Effacer** le formulaire).
 
 **Importer une affiche** : **🖼 Choisir une image…** (JPEG, PNG, 10 Mo au plus) ou son adresse `https://…` puis **Lire** : l'affiche est lue sur ce PC par **tesseract** (`sudo apt install tesseract-ocr`) ; fréquence, mode, dates, satellite, rythme et lien remplissent le formulaire, **à vérifier** avant d'enregistrer (*Texte lu sur l'affiche* montre ce qui a été lu).
@@ -130,20 +131,20 @@ Ce que les satellites vont émettre et que SatMe décode, d'après des sources p
 
 **Où** : Ciel › **Agenda** › sous-onglet **Diplômes**. Les diplômes que la station peut demander — le diplôme ARISS SSTV de chaque session, les certificats annoncés par AMSAT, AMSAT-UK et AMSAT-F, les diplômes permanents (VUCC, DXCC, WAS satellite, AMSAT…) — et où elle en est pour chacun, d'après la galerie SSTV et le carnet. SatMe prépare la demande ; **rien n'est jamais envoyé**. Tout est sur sa page : [Diplômes](SatMe-PC-Diplomes).
 
-## Frise, Sked et Carrés
+## Frise, Sked et Locators
 
 - **Frise** (Ciel › Frise) : les passages des ★ favoris, du satellite suivi et de l'agenda sur une frise de **6 h, 12 h, 24 h ou 48 h** ; 🤖 les passages de l'auto-pilote ; un clic suit le satellite.
-- **Sked** (Ciel › Sked) : *Son carré* (IN80, FN31…), le **satellite**, *Il voit au-dessus de N°*, **Chercher** : les fenêtres des 48 h où vous voyez tous deux le satellite (une minute au moins), avec l'élévation maximale de chaque côté. **▶** rejoue une fenêtre sur la carte ou le globe et les deux ciels (⏸, le curseur), **Vidéo** en fait un MP4 à envoyer à l'autre station — voir [Sked](#sked--une-fenêtre-commune-sur-la-carte-ou-le-globe). *Réglages › Services en ligne › Skeds annoncés (hams.at)* montre aussi les skeds annoncés sur hams.at.
-- **Carrés** (Ciel › Carrés) : les carrés contactés sur une carte (glisser, molette ; double-clic : recadrer), la liste filtrable (carré, QSO, km, stations).
+- **Sked** (Ciel › Sked) : *Son locator* (IN80, FN31…), le **satellite**, *Il voit au-dessus de N°*, **Chercher** : les fenêtres des 48 h où vous voyez tous deux le satellite (une minute au moins), avec l'élévation maximale de chaque côté. **▶** rejoue une fenêtre sur la carte ou le globe et les deux ciels (⏸, le curseur), **Vidéo** en fait un MP4 à envoyer à l'autre station — voir [Sked](#sked--une-fenêtre-commune-sur-la-carte-ou-le-globe). *Réglages › Services en ligne › Skeds annoncés (hams.at)* montre aussi les skeds annoncés sur hams.at.
+- **Locators** (Ciel › Locators) : les locators contactés sur une carte (glisser, molette ; double-clic : recadrer), la liste filtrable (locator, QSO, km, stations), le nombre de locators et de locators à 2 lettres.
 
 <p align="center">
 <img src="images/pc-sked.webp" width="49%" alt="Sked : les fenêtres communes avec une autre station, rejouées sur la carte">
-<img src="images/pc-carres.webp" width="49%" alt="Carrés contactés sur la carte">
+<img src="images/pc-carres.webp" width="49%" alt="Locators contactés sur la carte">
 </p>
 
 ## Sked : une fenêtre commune, sur la carte ou le globe
 
-**Où** : Ciel › **Sked**. Le carré de l'autre station (IN80, FN31…), le satellite, l'élévation au-dessus de laquelle elle le voit, **Chercher** : les fenêtres des 48 h où vous voyez tous deux le satellite (une minute au moins), avec l'élévation maximale de chaque côté. **▶** en rejoue une, avec les deux ciels (*Moi*, *Lui*) ; le curseur et ⏸ la pilotent.
+**Où** : Ciel › **Sked**. Le locator de l'autre station (IN80, FN31…), le satellite, l'élévation au-dessus de laquelle elle le voit, **Chercher** : les fenêtres des 48 h où vous voyez tous deux le satellite (une minute au moins), avec l'élévation maximale de chaque côté. **▶** en rejoue une, avec les deux ciels (*Moi*, *Lui*) ; le curseur et ⏸ la pilotent.
 
 - **Carte** ou **Globe** : la fenêtre rejouée sur la carte (d'origine) ou sur le globe de l'onglet [Orbites](SatMe-PC-Orbites) — les deux stations nommées, la trace du satellite avec en vert la partie où vous le voyez tous deux, son empreinte. Glisser pour tourner, molette pour zoomer, double-clic pour recadrer. Le choix est gardé.
 - **Réglages du globe** : le rendu (les six de l'onglet Orbites), la caméra (*les deux stations*, *poursuite du satellite*, *depuis ma station*, *vue du satellite* : la Terre vue à la verticale du satellite — voir [Vue du satellite](SatMe-PC-Orbites#vue-du-satellite)), les détails, les villes et leurs noms, les monuments (leur taille et leurs familles) et les **Traces**.

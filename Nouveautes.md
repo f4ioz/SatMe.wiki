@@ -6,14 +6,30 @@ Les versions publiées sur Google Play, de la plus récente à la plus ancienne.
 
 ## SatMe-PC : les versions publiées sur GitHub
 
-Chaque version sur [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases) : `satme-pc.tar` (Linux), `satme-pc-windows.msi` (Windows), `SHA256SUMS`. SatMe-PC montre lui-même ces notes (fenêtre **Quoi de neuf**) et dit quand une version plus récente est publiée.
+Chaque version sur [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/SatMe/releases) : `satme-pc.tar` (Linux), `satme-pc-windows.msi` (installateur Windows), `satme-pc-windows.zip` (Windows, portable), le manuel en PDF (`SatMe-manuel-fr.pdf`, `SatMe-manuel-en.pdf`), `SHA256SUMS`. SatMe-PC montre lui-même ces notes (fenêtre **Quoi de neuf**) et dit quand une version plus récente est publiée.
 
-### SatMe-PC 2026.10.33 (à paraître)
+### SatMe-PC 2026.10.34
 
-*Brouillon : la version n'est pas encore publiée ; la liste suit la section « Prochaine version » de `pc/NOUVEAUTES.md`.*
+[La page de la version](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.34) — la publication web vers votre propre site, le SSDV de SO-127, d'IO-86 et des Geoscan, un Journal dont la vidéo suit l'aperçu (son accéléré, bilan de fin), les données de Windows à l'abri, le manuel en PDF.
+
+- **[Publication web](SatMe-PC-Publication-web)** (module facultatif, **décoché d'origine**, qu'aucun profil n'active) : SatMe-PC envoie ce que vous choisissez — images SSTV et SSDV, planches, rapports, contacts, vidéos du journal, passages FT8/FT4 — à **une adresse de votre site** (PHP, WordPress, un petit serveur Python…) ou **dans un dossier** de ce PC (site statique, Nextcloud, Syncthing, miroir rsync ou FTP). **Tester** d'abord, puis chaque genre **Sur clic** (d'origine), **Automatique** ou **Jamais**. Une **API documentée et versionnée** (v1), des récepteurs prêts à l'emploi en PHP et en Python. **En direct**, en option et partie par partie : auto-pilote, spectre QO-100, image DATV, FT8/FT4, satellites favoris, diplômes ; le site ne se connecte jamais à la station.
+- **[SSDV](SatMe-PC-SSDV-fr)** : celui de **SO-127 (HADES-SA)** décodé en BLU (*Télémesure › SSDV en BLU*, l'IC-9700 en USB-D ; **Capturer les bits**, **Relire** un WAV, **Essai**), celui d'**IO-86** par l'AFSK 1200 de son répéteur, les images des satellites **Geoscan** ; les images SSDV des trois derniers jours dans *SSTV › Images* ; les **campagnes SSDV** de l'auto-pilote. Vérifié sur des signaux fabriqués : à confirmer sur un vrai passage.
+- **Fréquences (Doppler)** : [tous les émetteurs actifs](SatMe-PC-Passages-et-Agenda#suivi--les-passages-et-le-satellite-suivi) avec leur fréquence et le mode que prend le poste (SSDV, FSK lente, GENESIS FSK : **USB-D**) ; **Autre fréquence…** pour taper la sienne, corrigée du Doppler et gardée pour ce satellite.
+- **[Journal](SatMe-PC-Carnet-et-Journal#un-passage-ou-plusieurs--le-même-éditeur)** : **la vidéo suit exactement l'aperçu**, et sa **durée est annoncée** ; trois vitesses nommées par où elles s'appliquent — **Hors passage** (avant l'AOS et après le LOS, même pour un seul passage), **Pendant le passage**, **Image ou contact** ; *Options › Son* : **Son accéléré** (jusqu'à ×4, la hauteur gardée, seulement là où quelque chose est entendu) et **Sauter les silences** ; un **bilan de fin** (chiffres, trajectoire, images en grille à leur taille) et sa **Durée du bilan**.
+- **[SSTV](SatMe-PC-SSTV-fr)** : les numéros des diapos de la **série 33** lus (« SLIDE 6/12 », jaune et fin), le numéro de série aussi ; **Relancer l'analyse** sur les seules images de l'événement de la planche ou sur toutes ; l'**encart du satellite suivi** à côté de l'image en direct (ciel, petit globe, AOS/TCA/LOS).
+- **[FT8/FT4](SatMe-PC-FT8-FT4-fr)** : la carte **Passages FT8/FT4 sur le site** (avec la Publication web).
+- **[Windows](Installer-SatMe-PC#sous-windows--les-données-à-labri)** : une mise à jour par le MSI **n'efface plus rien** ; installé, SatMe-PC garde ses données dans `%APPDATA%\SatMe`, jamais dans le dossier du programme. **Avant d'installer celle-ci** par-dessus la 2026.10.33 ou plus ancienne, copiez ailleurs un dossier `donnees` posé dans le dossier du programme.
+- **« Locator »** au lieu de « carré » (l'onglet **Locators**, « 37/100 locators »…) et **« pylône »** au lieu de « mât », partout.
+- **[Le manuel en PDF](SatMe-PC-fr#le-manuel-en-pdf)** joint à chaque version ([français](https://github.com/f4ioz/SatMe/releases/latest/download/SatMe-manuel-fr.pdf), [anglais](https://github.com/f4ioz/SatMe/releases/latest/download/SatMe-manuel-en.pdf)) ; **⤓ Télécharger le manuel (PDF)** en haut du manuel intégré (F1).
+
+### SatMe-PC 2026.10.33
+
+[La page de la version](https://github.com/f4ioz/SatMe/releases/tag/satme-pc-2026.10.33) — FT8 / FT4 en émission, les diplômes, le Sked sur le globe, la vue du satellite, la DATV pour pointer, l'échelle des satellites du SDR.
 
 - **[FT8 / FT4 en émission](SatMe-PC-FT8-FT4-fr)** (onglet **FT8/FT4**, carte **Émission FT8/FT4**) : par l'IC-9700 que SatMe tient déjà, en terrestre ou par un transpondeur linéaire (RS-44, QO-100) avec le Doppler. **Double-clic sur une ligne** pour répondre, **📣 Appeler CQ**, Tx1–Tx6 modifiables, séquence automatique jusqu'à RR73/73, **✓ Noter le QSO**. **Pas de QSO sans opérateur** : un QSO ne commence que par ton geste, un chien de garde de présence (3 min) arrête l'émission, **■ Arrêter l'émission** et **Échap** toujours là ; refus si l'horloge dérive. **Mode données (USB-D)** mis tout seul pendant l'émission armée, le mode d'avant remis à l'arrêt. L'onglet tient sur une page ; en réception, « R-12 », les reports sur deux chiffres et le texte libre sont lus.
-- **Journal › décodages FT4 / FT8 sur le rejeu** (*Options › Décodages FT4/FT8*) : un cadre posé sur la vue, à placer et dimensionner, repris par la vidéo (16:9 et 9:16) ; **Redécoder depuis l'enregistrement**.
+- **SSTV** : le **compte à rebours de la prochaine image** (anneau, « Prochaine image dans 1:24 », 🔔 bip 5 s avant) ; une image **n'est plus coupée en deux** quand la synchro se perd au milieu, **⧉ Réunir** / **↶ Séparer** pour celles d'avant.
+- **🤖 Auto-pilote dans les listes** : un passage qu'une campagne SSTV va recevoir porte un 🤖 à côté de son heure (Suivi, bandeau, Agenda, Orbites).
+- **Journal › décodages FT4 / FT8 sur le rejeu** (*Options › Décodages FT4/FT8*) : un cadre posé sur la vue, à placer et dimensionner, repris par la vidéo (16:9 et 9:16) avec les vrais drapeaux ; **Redécoder depuis l'enregistrement**.
 - **Sked sur le globe** : la fenêtre commune rejouée aussi sur le globe d'Orbites (rendus, caméras, **Réglages du globe**), sa **vidéo** sur la carte ou le globe en **16:9 ou 9:16**, et **Globe animé (comme à l'écran)** filmé par le navigateur.
 - **Orbites** : la caméra **Vue du satellite** (aussi dans le Sked et le Journal), le curseur **Traces**, **📺 ISS en direct** (vidéo NASA, source trouvée toute seule), le logo en plein écran ; le **Tableau** : fiches jamais coupées, en *Vitrine* le globe à côté de l'encart (taille et côté réglables) et plus de « venez écouter » d'office, le globe déplaçable.
 - **[Agenda › Diplômes](SatMe-PC-Diplomes)** : les diplômes à obtenir (ARISS SSTV, certificats AMSAT, VUCC, DXCC, WAS…) comparés aux images et au carnet, alertes, **Préparer la demande** — rien n'est envoyé.
@@ -22,6 +38,7 @@ Chaque version sur [github.com/f4ioz/SatMe/releases](https://github.com/f4ioz/Sa
 - **DATV, émission** : **créneaux** libres ou occupés, **résumé du signal**, **Tester l'encodeur**, source **Horloge en direct**, **rampe** du gain et **puissance calibrée** par débit.
 - **SDR** : l'**échelle des satellites** entre le spectre et la cascade (Doppler compris, clic pour suivre, Ctrl + molette pour la correction). **Convertisseurs et transverters** : une table par bande et par appareil ; **Calibrer la clé SDR…** et **Aligner…** un transpondeur.
 - **Télémesure › Images SSDV** complétées sur **plusieurs passages**, gardées sur le disque, **Importer des paquets…**.
+- **Réglages › Services en ligne › Site web** : la première façon d'envoyer images, planches, rapports, contacts et vidéos à son site ; devenue la [Publication web](SatMe-PC-Publication-web) dans la 2026.10.34.
 
 ### SatMe-PC 2026.10.32
 

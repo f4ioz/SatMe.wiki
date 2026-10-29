@@ -12,7 +12,7 @@ L'onglet **Orbites** (espace **Ciel**, touche **1**) : la Terre en 3D avec tes s
 
 ## La page
 
-- **À gauche** : la liste **Satellites**. **Favoris** (d'origine : tes satellites ★) ou **Tous (filtre)** (taper un nom : ISS, RS-44, AO-…). Cocher pour afficher ; un clic sur un nom le **choisit** (le globe le suit, la vue Passage montre ses passages). Chaque ligne donne la distance, ou l'élévation et l'azimut quand le satellite est levé. **Suivre le satellite choisi** en fait le satellite de l'onglet Suivi (Doppler, rotor).
+- **À gauche** : la liste **Satellites**. **Favoris** (d'origine : tes satellites ★) ou **Tous (filtre)** (taper un nom : ISS, RS-44, AO-…). Cocher pour afficher ; un clic sur un nom le **choisit** (le globe le suit, la vue Passage montre ses passages). Chaque ligne donne la distance, ou l'élévation et l'azimut quand le satellite est levé. **Suivre le satellite choisi** en fait le satellite de l'onglet Suivi (Doppler, rotor). L'aide de la liste se déplie sous un petit **?**, pour laisser la place aux satellites.
 - **Sous la liste** : la **fiche** du satellite choisi (voir plus bas).
 - **En haut** : la vue (**Globe 3D**, **Carte 2D**, **Passage**), **⛶ Tableau**, **📺 ISS en direct**, le rendu (six, voir plus bas), **Détails**, **Villes**, **Noms**, **Contacts**, **Monuments**, **Taille**, **Types ▾**, le curseur **Traces**.
 - **À droite** : le temps. **⏸** (pause), la vitesse (**×1 réel** à ×1200), **Maintenant** (revenir à l'heure présente), l'heure montrée.
@@ -48,7 +48,7 @@ La même fiche est un panneau du [tableau](#-tableau--le-plein-écran).
 
 - **Détails** : *simples*, *normaux*, *riches*. Des **villes** sur le globe et la carte ; le **relief** de la Terre ombré et, sur le dessin animé, des **montagnes** posées sur les vrais sommets (relief ETOPO1 de la NOAA), des **bateaux** qui naviguent, et en *riches* des baleines, des forêts et des manchots. **Approcher avec la molette** pour les voir.
 - **Villes** : *toutes*, seulement les *capitales*, ou *aucune*. **Noms** : le *nom* de la ville, le *drapeau* de son pays (capitales), ou *nom et drapeau*.
-- **Contacts** : les contacts du carnet qui ont un locator, en *points*, en *points et indicatifs*, ou en *carrés locators* ; *aucun* d'origine.
+- **Contacts** : les contacts du carnet qui ont un locator, en *points*, en *points et indicatifs*, ou en *locators* ; *aucun* d'origine.
 - **Monuments** (près de 250, dessinés selon leur famille) : *aucun*, les *principaux* (une soixantaine, d'origine) ou *tous* (un à quelques-uns par pays). La tour Eiffel, la statue de la Liberté, les pyramides… ont leur propre dessin ; leur nom apparaît en approchant.
   - **Types ▾** : les familles à montrer — tours et phares, ponts, châteaux et palais, temples et églises, sites antiques, statues, merveilles naturelles, architecture moderne, bases spatiales et observatoires.
   - **Taille** : *petite*, *normale*, *grande*, *très grande* (lisibles de loin). Sur le globe comme sur la carte, gardée dans ce navigateur.
@@ -120,7 +120,7 @@ Pour un **forum des associations**, une journée portes ouvertes, un stand de cl
 
 L'heure et le club en haut, le bandeau en bas. Le texte rapetisse pour tenir dans l'encart, jamais coupé. Toutes les 90 s, le globe passe 30 s en [vue du satellite](#vue-du-satellite). La barre et le curseur disparaissent après quelques secondes.
 
-<p align="center"><img src="images/pc-orbites-vitrine.webp" width="100%" alt="Le tableau en thème Vitrine : en haut « Radio-club de l'Essonne · F6KXX » (un exemple) et l'heure ; une grande carte « Bientôt ici — RS-44 passe au-dessus de nous dans 17 min 53, jusqu'à 58° au-dessus de l'horizon · venez écouter ! » (avec « Réception sur le stand » coché ; capture d'une version précédente, où le globe était derrière l'encart) ; le globe en dessin animé derrière, le bandeau des prochains passages en bas"></p>
+<p align="center"><img src="images/pc-orbites-vitrine.webp" width="100%" alt="Le tableau en thème Vitrine (démonstration) : en haut « Radio-club de démonstration · QF4DMO » et l'heure ; à gauche une grande carte « Bientôt ici — FO-29 passe au-dessus de nous à 18:52 (dans 20 min 34), jusqu'à 39° au-dessus de l'horizon » ; à côté le globe en dessin animé, l'ISS choisie et les favoris ; le bandeau défilant en bas"></p>
 
 **La régler** :
 

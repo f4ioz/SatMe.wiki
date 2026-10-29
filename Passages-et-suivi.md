@@ -16,7 +16,7 @@ Touche un passage sur l'écran d'accueil. La barre du haut contient :
 
 | Icône | Action |
 |---|---|
-| 📷 | photo QRV : une image avec le satellite, ton carré et ton indicatif |
+| 📷 | photo QRV : une image avec le satellite, ton locator et ton indicatif |
 | ★ | suivre / ne plus suivre le satellite |
 | 🔒 | verrouiller l'écran contre les touches involontaires sur le terrain |
 | ● (rouge) | enregistrer le passage — voir [Enregistrement audio](Enregistrement-audio) |
@@ -56,11 +56,11 @@ Avec un rotor, la carte suit les antennes à la place — voir [Rotor](#rotor) p
 
 **Un passage par la butée** (à partir de la 20.81). Avant le passage, SatMe calcule tout le trajet des antennes, à la vitesse réelle du rotor (mesurée quand il tourne), pour manquer le satellite le moins possible **sur le ciel** :
 - près du zénith, un grand écart d'azimut est un petit écart : les antennes passent **de l'autre côté du zénith**, levées, plutôt que de repartir à la butée ;
-- avec **180° d'élévation**, elles **basculent par-dessus** : le mât vise à l'opposé et la butée tombe là où le mât ne va pas. Avec 360° en azimut et 180° en élévation, aucun passage ne demande de tour ;
+- avec **180° d'élévation**, elles **basculent par-dessus** : le pylône vise à l'opposé et la butée tombe là où le pylône ne va pas. Avec 360° en azimut et 180° en élévation, aucun passage ne demande de tour ;
 - un tour complet (environ une minute à balayer le ciel) seulement s'il vaut vraiment la peine — un passage bas qui reste longtemps derrière la butée — et **jamais pendant une image SSTV** : les images attendues se déduisent du rythme des dernières (l'ISS les envoie à intervalle régulier) ;
 - **jamais en émission** : le tour attend, et un message le dit.
 
-**Moins de claquements de relais** (à partir de la version qui suit la 20.81). Chaque consigne démarre un moteur et l'arrête. En deçà de l'**Écart avant de bouger** (4° par défaut ; 4 à 6° suffisent pour le lobe d'une antenne de satellite) rien ne part ; au-delà, seul l'axe qui doit bouger reçoit une nouvelle valeur, le mât part un peu **en avance** du satellite sur sa trajectoire pour être rattrapé puis dépassé avant le mouvement suivant, et au plus une consigne part toutes les 6 s, sauf si l'écart dépasse le double (un tour, un nouveau passage).
+**Moins de claquements de relais** (à partir de la version qui suit la 20.81). Chaque consigne démarre un moteur et l'arrête. En deçà de l'**Écart avant de bouger** (4° par défaut ; 4 à 6° suffisent pour le lobe d'une antenne de satellite) rien ne part ; au-delà, seul l'axe qui doit bouger reçoit une nouvelle valeur, le pylône part un peu **en avance** du satellite sur sa trajectoire pour être rattrapé puis dépassé avant le mouvement suivant, et au plus une consigne part toutes les 6 s, sauf si l'écart dépasse le double (un tour, un nouveau passage).
 
 **Le trajet sur la boussole** : rotor connecté, l'**icône trajet** à côté du calendrier, sur la page du satellite, dessine en blanc le trajet des antennes sur le passage (désactivée par défaut ; grise : masqué).
 

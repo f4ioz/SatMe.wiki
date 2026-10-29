@@ -70,7 +70,7 @@ Pendant le rejeu, un **bandeau en bas du ciel ou de la carte** montre la **fréq
 
 *RS-44, 6 octobre : S5 à 21 h 35, RX 435,6375 MHz au repos.*
 
-Sur la carte, votre station est un point noir, et (option) **« F4IOZ · JN18FT »** est écrit à sa gauche. Une station sur une ligne ou un coin de carrés (**« JN06,JN16 »**, comme Wavelog le donne) a son point au milieu de ses carrés. Les trois se règlent dans l'onglet **Rejeu**, **Afficher aussi** : S-mètre, fréquence RX, mon locator sur la carte — pour le rejeu comme pour la vidéo, où le S-mètre apparaît aux moments de réception.
+Sur la carte, votre station est un point noir, et (option) **« F4IOZ · JN18FT »** est écrit à sa gauche. Une station sur une ligne ou un coin de locators (**« JN06,JN16 »**, comme Wavelog le donne) a son point au milieu de ses locators. Les trois se règlent dans l'onglet **Rejeu**, **Afficher aussi** : S-mètre, fréquence RX, mon locator sur la carte — pour le rejeu comme pour la vidéo, où le S-mètre apparaît aux moments de réception.
 
 ### Un contact depuis le journal (à partir de la 20.79)
 

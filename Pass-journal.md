@@ -59,7 +59,7 @@ On both, a contact or an APRS frame is a point with its callsign; an **SSTV pict
 - **Log contacts** can be put back a few seconds (up to two minutes): logged after the contact ended, they then fall where they are heard.
 - Pictures: **received live**, **decoded again** or all; and one by one, ✓ or ✕ (the small mark in their corner).
 
-### RX frequency, S-meter, my square (from 20.79)
+### RX frequency, S-meter, my locator (from 20.79)
 
 During the replay, a **band at the bottom of the sky or the map** shows the **RX frequency** — at rest, where the rig was in the passband, as the log has it — and the **S-meter** as on the IC-9700 (S1 to 9 white, +20 to +60 red, the peak in yellow). Without a frequency read over CAT (a pass rebuilt, imported, or followed without CAT), the RX frequency is each log contact's own, from its time on. The S-meter exists only for passes followed with the IC-9700 under CAT.
 
@@ -70,11 +70,11 @@ During the replay, a **band at the bottom of the sky or the map** shows the **RX
 
 *RS-44, 6 October: S5 at 21:35, RX 435.6375 MHz at rest.*
 
-On the map, your station is a black point, and (option) **"F4IOZ · JN18FT"** is written on its left. A station on a line or a corner between squares (**"JN06,JN16"**, as Wavelog gives it) has its point in the middle of its squares. All three are set in the **Replay** tab, **Also show**: S-meter, RX frequency, my square on the map — for the replay and for the video, where the S-meter shows at the moments of reception.
+On the map, your station is a black point, and (option) **"F4IOZ · JN18FT"** is written on its left. A station on a line or a corner between locators (**"JN06,JN16"**, as Wavelog gives it) has its point in the middle of its locators. All three are set in the **Replay** tab, **Also show**: S-meter, RX frequency, my locator on the map — for the replay and for the video, where the S-meter shows at the moments of reception.
 
 ### A contact from the journal (from 20.79)
 
-**+ Contact here**, next to the replay's time (or **To the log** from a bookmark): a contact for the log at that moment, already filled with what the pass knew — satellite, mode, ↓ and ↑ frequencies at rest (read over CAT with that second's Doppler taken off, else the transmitter's), azimuth and elevation, the pass's square. Callsigns already worked are offered as you type; **Look up** fills name, QTH and square from the log, then QRZ.com. Left to fill: square, reports, name, QTH, a note.
+**+ Contact here**, next to the replay's time (or **To the log** from a bookmark): a contact for the log at that moment, already filled with what the pass knew — satellite, mode, ↓ and ↑ frequencies at rest (read over CAT with that second's Doppler taken off, else the transmitter's), azimuth and elevation, the pass's locator. Callsigns already worked are offered as you type; **Look up** fills name, QTH and locator from the log, then QRZ.com. Left to fill: locator, reports, name, QTH, a note.
 
 ### Go straight to a moment (from 20.79)
 
@@ -124,7 +124,7 @@ The page's **Summary** tab: the totals (passes, contacts and callsigns, SSTV pic
 
 ### From the online log (from 20.79)
 
-**Find** tab, **From the online log (Wavelog / Cloudlog)**: your **station locations** listed (each with its square), to tick; their satellite contacts are read (read only — a read key is enough), then kept by **period**, **satellite** and **station square**; **Find the passes** rebuilds them, to tick too. Contacts missing from the phone go into its log with everything (mode, frequencies, reports, squares, azimuth recomputed), **marked as already online: never sent back**.
+**Find** tab, **From the online log (Wavelog / Cloudlog)**: your **station locations** listed (each with its locator), to tick; their satellite contacts are read (read only — a read key is enough), then kept by **period**, **satellite** and **station locator**; **Find the passes** rebuilds them, to tick too. Contacts missing from the phone go into its log with everything (mode, frequencies, reports, locators, azimuth recomputed), **marked as already online: never sent back**.
 
 Recordings made before 20.76 did not keep the length of their spoken header: it is estimated (the file's length less the time between its name and its last write), so the sound and the pictures decoded again from them come back to the time they were received.
 
@@ -148,10 +148,10 @@ The same passes, replayed on a big screen. Turn on the **control desk** (**Setti
 
 - **The passes** on the left (one satellite, or all), with what each holds: sound, contacts, SSTV pictures, APRS, bookmarks, S-meter.
 - **Sky** or **Map**: the sky with the trajectory followed up to the moment and the predicted one dashed; or an OpenStreetMap map (drag, wheel to zoom) with the ground track, the satellite's footprint, your station ("F4IOZ · JN18FT") and the stations worked or heard, linked to the satellite at their moment. The map's tiles are fetched by the phone and kept on it: the PC fetches nothing outside.
-- **The moment**, beside it: time, azimuth and elevation, RX frequency, the IC-9700's **S-meter**, the SSTV picture drawn as it arrives, the station just worked or heard with its card (name, town, square — from the log, APRS or QRZ.com).
+- **The moment**, beside it: time, azimuth and elevation, RX frequency, the IC-9700's **S-meter**, the SSTV picture drawn as it arrives, the station just worked or heard with its card (name, town, locator — from the log, APRS or QRZ.com).
 - **The timeline**: contacts, pictures, frames and bookmarks, the activity heard, the S-meter as a curve. **Click** to go there, **drag** to pick a stretch (a whole QSO), the **wheel** zooms, a **double-click** shows the whole pass. **Space** plays and pauses, the **arrow keys** move 5 s (Shift: 30 s); the speed goes to ×2 or ×4.
 - **Moments** tab: a click replays from just before; **Pick this stretch** selects it, with a title ("QSO EA4XYZ").
-- **Replay** tab: **accelerated replay** (×5 to ×50, fast and silent where nothing was logged or heard, normal speed with the sound around each item), start before a contact, go on after it, slow down on activity heard; what shows (SSTV picture, station card, S-meter, RX frequency, your callsign and square on the map). Kept on the PC; the phone's own settings do not change.
+- **Replay** tab: **accelerated replay** (×5 to ×50, fast and silent where nothing was logged or heard, normal speed with the sound around each item), start before a contact, go on after it, slow down on activity heard; what shows (SSTV picture, station card, S-meter, RX frequency, your callsign and locator on the map). Kept on the PC; the phone's own settings do not change.
 - **Make** tab, from the stretch picked or the whole pass (video size, opening title, closing summary, with the sound, accelerated as the replay): a **sound** (WAV), a **picture of the moment**, a **video** with its sound, an animated **GIF** (sky or map), or the **pass file** (.zip). The phone makes them, as from its Share tab; they arrive on the PC with a **Download** button. The recordings themselves download too.
 - In **Make**, the **SSTV pictures** (the pass's version, then picture by picture, **Make the fusion**) and the **report elements**, as overlays placed with the mouse or as cards — as in [SatMe-PC](SatMe-PC-Logbook-and-Journal#sstv-pictures-and-report-elements).
 

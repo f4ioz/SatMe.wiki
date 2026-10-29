@@ -46,7 +46,7 @@ Starting SatMe-PC, the first start (quick setup, « Quoi de neuf », a new versi
 At the **first install** (no settings yet), the **Configuration rapide** window (quick setup) opens by itself. Five steps, **Suivant ›** / **‹ Précédent** (next, previous), **Terminer** (finish) at the last:
 
 1. **Ta station** (your station): the *Indicatif* (callsign, checked: letters, digits, « / ») and the *Nom* (name, written under the callsign on SSTV sheets, optional).
-2. **Où est la station** (where the station is): the *Locator (carré Maidenhead)*, checked (« ✓ carré reconnu », square recognised); or, under *ou le calculer depuis la latitude et la longitude (plus précis)* (or compute it from latitude and longitude, more precise), the latitude and longitude in decimal degrees — the six-character square is computed on the spot, without the Internet, and the passes start from that exact point. Then *Passages au-dessus de (° d'élévation)* (passes above, degrees of elevation).
+2. **Où est la station** (where the station is): the *Locator (Maidenhead)*, checked (« ✓ locator reconnu », locator recognised); or, under *ou le calculer depuis la latitude et la longitude (plus précis)* (or compute it from latitude and longitude, more precise), the latitude and longitude in decimal degrees — the six-character locator is computed on the spot, without the Internet, and the passes start from that exact point. Then *Passages au-dessus de (° d'élévation)* (passes above, degrees of elevation).
 3. **Affichage** (display): the *Heures* (times: *heure locale de ce PC*, this PC's local time, or *UTC*, like the log) and the *Langue des rapports PDF, des messages et des notes de version* (language of PDF reports, messages and release notes: *celle du système*, the system's, *français*, *anglais*; the page itself is in French). **Le poste et le rotor** (rig and rotator) are not set here: a link, *Terminer et y aller* (finish and go there), leads to *Réglages › Poste et rotor*.
 4. **Ce qui t'intéresse** (what interests you): a profile of the modules (*Satellites FM/SSB*, *SSTV ARISS*, *Parabole QO-100 / DATV* (dish), *Météo et non-sat* (weather and non-sat), *Tout* (everything), the default); fine-tune later in *Réglages › Modules*.
 5. **Démarrage** (start-up): **Accès depuis le réseau** (the page open to the other machines, with the same warning as in the settings) and the *Port de la page* (the page's port) — taken into account at the next start; from this PC only, or a session opened with the password. And *Me prévenir quand une nouvelle version de SatMe-PC est publiée* (tell me when a new version is published, ticked).
@@ -84,7 +84,7 @@ The page has four fixed parts:
 
 | Key | Workspace | Tabs |
 |---|---|---|
-| **1** | **Ciel** | Suivi, Agenda, Frise, Sked, Carrés, Carte, Avions, Navires, Météo spatiale, METEOR, Sondes |
+| **1** | **Ciel** | Suivi, Agenda, Frise, Sked, Locators, Carte, Avions, Navires, Météo spatiale, METEOR, Sondes |
 | **2** | **QO-100** | the QO-100 cockpit |
 | **3** | **DATV** | DATV reception and transmission |
 | **4** | **Modes** | SSTV, APRS, FT8/FT4, Télémesure |
@@ -145,6 +145,8 @@ In it you will find:
 ## The built-in manual (F1) and the « ? »
 
 **F1** opens the SatMe-PC manual at the current tab's chapter (the full guide, in French); it can be searched for words (all the words, **↑ ↓** in the results, **Enter** the next occurrence). **Esc** closes it. The **?** beside a card's title gives its short explanation (hover, click or Enter), with **En savoir plus** (learn more) leading to the manual.
+
+**⤓ Télécharger le manuel (PDF)** (download the manual), at the top of the manual: this guide laid out for printing — cover, contents with page numbers, the chapter at the top of each page, the screenshots. Also attached to every release on GitHub, in [French](https://github.com/f4ioz/SatMe/releases/latest/download/SatMe-manuel-fr.pdf) and [English](https://github.com/f4ioz/SatMe/releases/latest/download/SatMe-manuel-en.pdf).
 
 <p align="center"><img src="images/pc-manuel.png" width="100%" alt="The built-in manual (F1) open at the SDR receiver's chapter: the outline on the left, the search on top"></p>
 

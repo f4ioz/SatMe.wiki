@@ -17,9 +17,9 @@ On l'ouvre par **Paramètres › Journal de contacts**.
 
 1. Sur la page du passage, **tape deux fois sur la boussole** (ou trois : **Journal de contacts › Configuration › Taps pour ouvrir la saisie**).
 2. Le clavier des indicatifs s'ouvre : trois caractères et une proposition tirée de la mémoire des correspondants remplacent le plus souvent une saisie complète.
-3. Complète le carré si besoin, puis enregistre. Rien n'est noté tant que tu n'as pas validé.
+3. Complète le locator si besoin, puis enregistre. Rien n'est noté tant que tu n'as pas validé.
 
-Le contact garde le satellite, l'heure, l'azimut et l'élévation, ton carré, le mode et les fréquences de repos du transpondeur en service. Un enregistrement en cours reçoit un repère à l'heure du contact.
+Le contact garde le satellite, l'heure, l'azimut et l'élévation, ton locator, le mode et les fréquences de repos du transpondeur en service. Un enregistrement en cours reçoit un repère à l'heure du contact.
 
 Pas le temps de noter, ou indicatif mal entendu ? Le **drapeau ⚑** en haut de la saisie marque le moment pour le [journal des passages](Journal-des-passages#signets-à-partir-de-la-2079), sans rien écrire au carnet : on le réécoute après (à partir de la 20.79).
 
@@ -29,14 +29,14 @@ Depuis le [journal des passages](Journal-des-passages#un-contact-depuis-le-journ
 
 ## Mémoire des correspondants
 
-**Paramètres › Carnet express** : le clavier propose les stations déjà contactées, d'après ton carnet, Wavelog, et un fichier ADIF que tu importes (seuls les contacts satellite, et seulement indicatif, carré, date, satellite). **QRZ.com** (identifiant et mot de passe) complète les carrés manquants.
+**Paramètres › Carnet express** : le clavier propose les stations déjà contactées, d'après ton carnet, Wavelog, et un fichier ADIF que tu importes (seuls les contacts satellite, et seulement indicatif, locator, date, satellite). **QRZ.com** (identifiant et mot de passe) complète les locators manquants.
 
-## Carrés travaillés
+## Locators travaillés
 
-- **Carnet en ligne (Wavelog / Cloudlog)** marque les carrés voisins déjà travaillés en satellite. Une clé en lecture suffit pour cela.
-- **Logbook of the World** : récupère les carrés travaillés et confirmés en satellite (téléchargement complet, à la demande). Le mot de passe LoTW est celui du compte ARRL.
+- **Carnet en ligne (Wavelog / Cloudlog)** marque les locators voisins déjà travaillés en satellite. Une clé en lecture suffit pour cela.
+- **Logbook of the World** : récupère les locators travaillés et confirmés en satellite (téléchargement complet, à la demande). Le mot de passe LoTW est celui du compte ARRL.
 
-Ces carrés apparaissent sur la [carte des carrés](Carres-et-skeds).
+Ces locators apparaissent sur la [carte des locators](Carres-et-skeds).
 
 ## Export et envoi
 
@@ -54,7 +54,7 @@ Au QRA, saisis tes contacts dans Wavelog en choisissant la radio **SatMe** : sat
 
 ## Poste de commande sur PC
 
-**Paramètres › Partage et écoute** : ouvre l'adresse affichée dans le navigateur d'un PC du même réseau, puis tape le code. Rien à installer. Depuis le PC, tu notes tes contacts sur un vrai clavier, tu suis le passage, tu enregistres et tu changes de satellite. Pendant la frappe, le pupitre signale un **nouveau carré**, un carré déjà travaillé ou confirmé, et un doublon sur le même satellite en 24 h. Il liste aussi les contacts des dernières 24 h, que l'on peut corriger, mettre en pause ou supprimer, et les prochains passages.
+**Paramètres › Partage et écoute** : ouvre l'adresse affichée dans le navigateur d'un PC du même réseau, puis tape le code. Rien à installer. Depuis le PC, tu notes tes contacts sur un vrai clavier, tu suis le passage, tu enregistres et tu changes de satellite. Pendant la frappe, le pupitre signale un **nouveau locator**, un locator déjà travaillé ou confirmé, et un doublon sur le même satellite en 24 h. Il liste aussi les contacts des dernières 24 h, que l'on peut corriger, mettre en pause ou supprimer, et les prochains passages.
 
 À partir de la 20.80, deux pages de plus sous le même code, en lien en haut du pupitre : la [planche SSTV](Images-SSTV#la-planche-sur-le-pc-à-partir-de-la-2080) faite à la souris, et le [journal des passages](Journal-des-passages#le-journal-sur-le-pc-à-partir-de-la-2080) rejoué en grand, sur le ciel ou une carte, avec son son. Le téléphone peut être branché au PC par son câble USB (**partage de connexion USB**) : pas besoin de Wi-Fi.
 

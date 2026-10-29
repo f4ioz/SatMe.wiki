@@ -32,15 +32,15 @@
 
 ## Modules
 
-**Où** : Réglages › **Modules**. Coche ce qui t'intéresse, une case par partie de SatMe-PC : SDR, QO-100, DATV, FT8 / FT4, CW, Phonie → texte, Annonces vocales, APRS / KISS, Télémesure, SSTV (avec la Planche et l'auto-pilote de l'Agenda), Orbites, Météo spatiale, Activités à venir, METEOR, Sondes, Avions, Navires, Montage, SatMe-Node, Téléphone.
+**Où** : Réglages › **Modules**. Coche ce qui t'intéresse, une case par partie de SatMe-PC : SDR, QO-100, DATV, FT8 / FT4, CW, Phonie → texte, Annonces vocales, APRS / KISS, Télémesure, SSTV (avec la Planche et l'auto-pilote de l'Agenda), Orbites, Météo spatiale, Activités à venir, METEOR, Sondes, Avions, Navires, Montage, SatMe-Node, Téléphone, Polarisation, et **Publication web** (décochée d'origine, voir plus bas).
 
-Le cœur est toujours là : Suivi, Agenda, Frise, Carrés, Sked, Carte, le poste, le rotor et le Doppler, le Carnet, le Journal, le Son, les Réglages, l'accès à distance, les mises à jour.
+Le cœur est toujours là : Suivi, Agenda, Frise, Locators, Sked, Carte, le poste, le rotor et le Doppler, le Carnet, le Journal, le Son, les Réglages, l'accès à distance, les mises à jour.
 
-- **Les profils**, en un clic : **Satellites FM/SSB**, **SSTV ARISS**, **Parabole QO-100 / DATV**, **Météo et non-sat**, **Tout**. Puis on coche ou décoche module par module.
+- **Les profils**, en un clic : **Satellites FM/SSB**, **SSTV ARISS**, **Parabole QO-100 / DATV**, **Météo et non-sat**, **Tout**. Aucun profil ne coche **Publication web**, ni ne la décoche quand elle est cochée. Puis on coche ou décoche module par module.
 - **Un module décoché** quitte le rail (et un espace vide aussi), la palette (Ctrl+K), les couches de la carte, ses cartes de réglages et ses voyants de la barre d'état. Son adresse affiche « Ce module est désactivé · Réglages › Modules ». Décoché pendant qu'il reçoit ou émet, il s'arrête après confirmation et rend son récepteur.
 - **À côté de chaque case**, ce qu'il lui faut : METEOR, Sondes, Avions et Navires passent par le SDR (ou un SatMe-Node).
 - Le choix est gardé par SatMe-PC : le même menu dans tous les navigateurs.
-- **À la mise à jour**, tout reste coché (sauf Avions, Navires et Sondes s'ils étaient décochés). Un module ajouté plus tard arrive coché. La [configuration rapide](#configuration-rapide) propose les profils.
+- **À la mise à jour**, tout reste coché (sauf Avions, Navires et Sondes s'ils étaient décochés). Un module ajouté plus tard arrive coché, sauf **Publication web** : décochée, à moins que la station ait déjà réglé son site (adresse et jeton). La [configuration rapide](#configuration-rapide) propose les profils.
 
 ## Le poste (CAT)
 
@@ -112,13 +112,13 @@ Le panneau **Émission IC-9700** (onglet Suivi, et cockpit QO-100 quand il est a
 
 **Où** : *Réglages › Poste et rotor*, carte **Rotor**.
 
-<p align="center"><img src="images/pc-reglages-rotor.webp" width="45%" alt="La carte Rotor (rotor simulé) : Déconnecter, Suivre le satellite, Parquer, Stop, Aller ; le mât à 0° / 0° ; Calibrer le rotor… ; les réglages du rotor ouverts : course 450°, butée au nord, 90° au plus, parking, élévation min, écart avant de bouger, attente avant AOS, zones cachées et le petit ciel du plan du prochain passage, la correction logicielle"></p>
+<p align="center"><img src="images/pc-reglages-rotor.webp" width="45%" alt="La carte Rotor (rotor simulé) : Déconnecter, Suivre le satellite, Parquer, Stop, Aller ; le pylône à 0° / 0° ; Calibrer le rotor… ; les réglages du rotor ouverts : course 450°, butée au nord, 90° au plus, parking, élévation min, écart avant de bouger, attente avant AOS, zones cachées et le petit ciel du plan du prochain passage, la correction logicielle"></p>
 
 1. La **liaison** : *GS-232 (port série)* (le port, la vitesse 9600 d'origine), *rotctld (réseau)* (hôte, port 4533) ou *Rotor simulé*.
-2. **Connecter** / **Déconnecter** ; **Suivre le satellite** ; **Parquer**, **Stop**, ou une position *az* / *el* puis **Aller**. La carte montre le **Mât** et la **Cible**.
+2. **Connecter** / **Déconnecter** ; **Suivre le satellite** ; **Parquer**, **Stop**, ou une position *az* / *el* puis **Aller**. La carte montre le **Pylône** et la **Cible**.
 3. **Réglages du rotor** (repli) : **Course en azimut** (*360° (un tour)*, *450° (recouvrement 90°)*, *540° (recouvrement 180°)*), **Butée** (*au nord*, *au sud*), **Monte à 180° ?** (*non : 90° au plus*, *oui : 180° (retournement)*), *compte depuis la butée*, *retournement (flip)*, *azimut seul*, **Parking az / el**, **Élévation min**, **Écart avant de bouger** (4° d'origine), **Attente avant AOS (min)**, **Zones cachées** (✕ les efface), puis **Appliquer**.
 
-**Le plan du passage** : la **course en azimut** (360°, ou 450° / 540° avec un recouvrement), **Monte à 180° ?** (seul un rotor qui monte à 180° peut se retourner), la butée nord ou sud, l'**attente avant l'AOS**, et les **zones cachées** (toit, arbre, colline : `170-190<20 ; 300-330<10`, ou tracées en glissant sur le petit ciel) — le plan n'y tient presque pas et y place ses déroulements. Il garde le plus de passage, compté selon l'élévation (une minute à 60° vaut bien plus qu'à 5°), puis la plus petite course, puis le moins de changements. Le petit ciel montre le plan du prochain passage avec les réglages appliqués. La vitesse du rotor est mesurée quand le mât court loin de sa consigne. Le plan est dessiné sur le ciel de Suivi (voir [Le plan du rotor](SatMe-PC-Passages-et-Agenda#le-plan-du-rotor)).
+**Le plan du passage** : la **course en azimut** (360°, ou 450° / 540° avec un recouvrement), **Monte à 180° ?** (seul un rotor qui monte à 180° peut se retourner), la butée nord ou sud, l'**attente avant l'AOS**, et les **zones cachées** (toit, arbre, colline : `170-190<20 ; 300-330<10`, ou tracées en glissant sur le petit ciel) — le plan n'y tient presque pas et y place ses déroulements. Il garde le plus de passage, compté selon l'élévation (une minute à 60° vaut bien plus qu'à 5°), puis la plus petite course, puis le moins de changements. Le petit ciel montre le plan du prochain passage avec les réglages appliqués. La vitesse du rotor est mesurée quand le pylône court loin de sa consigne. Le plan est dessiné sur le ciel de Suivi (voir [Le plan du rotor](SatMe-PC-Passages-et-Agenda#le-plan-du-rotor)).
 
 ### Calibrer le rotor
 
@@ -126,9 +126,9 @@ Le panneau **Émission IC-9700** (onglet Suivi, et cockpit QO-100 quand il est a
 
 <p align="center"><img src="images/pc-rotor-calibration.webp" width="80%" alt="L'assistant Calibrer le rotor, étape 2 « Élévation : le zéro » : la lecture brute du contrôleur (C2) et celle de SatMe, le gros bouton STOP, les six étapes, Envoyer O2 (ici = 0°) et Passer, les réponses du contrôleur"></p>
 
-- Tant qu'il est ouvert, **le suivi automatique est arrêté** (il reprend tel qu'il était à la fermeture). En haut : la lecture brute du contrôleur (`C2`) et celle de SatMe (corrigée), et **■ STOP** (commande `S`) toujours à l'écran. **Rien ne bouge sans un clic** : amener le mât aux butées avec le boîtier de commande, ou avec les boutons de la vérification.
+- Tant qu'il est ouvert, **le suivi automatique est arrêté** (il reprend tel qu'il était à la fermeture). En haut : la lecture brute du contrôleur (`C2`) et celle de SatMe (corrigée), et **■ STOP** (commande `S`) toujours à l'écran. **Rien ne bouge sans un clic** : amener le pylône aux butées avec le boîtier de commande, ou avec les boutons de la vérification.
 - **Étapes 1 à 3, les commandes de calibration du contrôleur** (celles du GS-232A reprises par le firmware K3NG ; la lettre O, pas le chiffre zéro) : **Envoyer O2 (ici = 0°)** le boom à 0° réels (inclinomètre posé sur le boom) ; en butée haute, taper l'**angle réel en haut** : à 180°, **Envoyer F2 (ici = 180°)** ; sinon, ne pas envoyer F2 (il prendrait cet angle pour 180°) : régler le firmware (`ELEVATION_MAXIMUM_DEGREES`…) ou **Appliquer cette correction logicielle** ; puis **Envoyer O (butée gauche, CCW)** et **Envoyer F (butée droite, CW)** selon la butée réglée. Chaque commande lit le potentiomètre et l'écrit dans l'EEPROM ; SatMe envoie la touche attendue et lit « Wrote to memory ». **Passer** saute une étape. Un autre firmware (`?>`) ou rotctld : seule la correction logicielle s'applique.
-- **5. Vérification** : chaque bouton envoie le mât à une position d'essai (él 45 / 90 / 135, az 90 / 180 / 270 ; l'autre axe ne bouge pas). Une fois immobile, noter l'inclinomètre (élévation) ou la boussole (azimut vrai) dans **Mesuré**, choisir l'axe, **Relever** : le tableau montre l'écart. *une droite (décalage + échelle)* ou *par points*, puis **Créer la correction depuis le tableau**, **Suivant**.
+- **5. Vérification** : chaque bouton envoie le pylône à une position d'essai (él 45 / 90 / 135, az 90 / 180 / 270 ; l'autre axe ne bouge pas). Une fois immobile, noter l'inclinomètre (élévation) ou la boussole (azimut vrai) dans **Mesuré**, choisir l'axe, **Relever** : le tableau montre l'écart. *une droite (décalage + échelle)* ou *par points*, puis **Créer la correction depuis le tableau**, **Suivant**.
 - **6. Correction** : la correction en place ; **Remettre l'élévation à zéro**, **Remettre l'azimut à zéro** ; **Terminer**. Éteindre puis rallumer le contrôleur, reconnecter, relire : l'EEPROM doit avoir gardé la calibration. *Réponses du contrôleur* (repli) montre ce qu'il a répondu.
 
 **Correction logicielle** (Réglages du rotor, ou tirée de l'assistant) : par axe, lecture du contrôleur ↔ angle réel (`lu:réel;…`, par ex. `0:0;180:160` ; un point : un décalage, deux : décalage et échelle, plus : par morceaux) ; **Appliquer la correction**, **Remettre à zéro**. Elle s'applique aux consignes envoyées et aux positions affichées ; les butées restent en degrés réels et le contrôleur ne reçoit jamais plus que sa course. La page servie par le téléphone a le même assistant ; l'écran Rotor du téléphone montre et modifie la correction.
@@ -141,7 +141,7 @@ Carte **Éléments orbitaux** (voir aussi [Éléments orbitaux](Elements-orbitau
 
 <p align="center"><img src="images/pc-reglages.webp" width="80%" alt="Réglages : éléments orbitaux (serveur, sources), QRZ.com, carnet en ligne avec l'envoi automatique"></p>
 
-- **AMSAT Live OSCAR Status** (*Services en ligne*) : *Signaler tout seul chaque passage où j'ai fait un contact* (« Heard » sur amsat.org, à mon indicatif et mon carré, une fois le passage fini).
+- **AMSAT Live OSCAR Status** (*Services en ligne*) : *Signaler tout seul chaque passage où j'ai fait un contact* (« Heard » sur amsat.org, à mon indicatif et mon locator, une fois le passage fini).
 - **QO-100 au démarrage** : *Reprendre la réception QO-100 au démarrage* (sinon un bandeau le propose dans le cockpit). Réception seulement.
 
 ## Interfaces
@@ -214,8 +214,9 @@ La session terminée sur la station (*Fermer les autres sessions*, ou au bout de
 
 - **QRZ.com** : identifiant et mot de passe (abonnement XML nécessaire ; le mot de passe reste sur ce PC et n'est jamais réaffiché), **Enregistrer**, **Essayer** ; *Fiche QRZ dans le carnet : photo, distance, carte*.
 - **AMSAT Live OSCAR Status** : voir plus haut.
-- **PSK Reporter** (coupé d'origine) : les stations FT8 / FT4 entendues envoyées toutes les 5 minutes avec leur carré, la fréquence et le satellite, avec votre indicatif et votre carré — seulement quand la fréquence est sûre (poste en CAT).
+- **PSK Reporter** (coupé d'origine) : les stations FT8 / FT4 entendues envoyées toutes les 5 minutes avec leur locator, la fréquence et le satellite, avec votre indicatif et votre locator — seulement quand la fréquence est sûre (poste en CAT).
 - **Carnet en ligne (Wavelog / Cloudlog)** : l'adresse, la clé d'API (lecture et écriture), **Enregistrer**, **Lire les profils** (« Ici → » le profil de station de l'endroit d'où l'on trafique ; s'il manque, le créer : DXCC, pays, zones CQ et ITU) ; *Envoyer chaque nouveau contact au carnet en ligne* **après** un délai (30 s à 30 min). Seuls les contacts saisis après l'activation partent. Voir [le carnet](SatMe-PC-Carnet-et-Journal#exporter-déposer-importer).
+- **Envoyer vers un site web** (seulement avec le module **Publication web** coché) : une adresse de votre site ou un dossier, un jeton facultatif, **Tester**, chaque genre *Sur clic* / *Automatique* / *Jamais*, les parties **En direct**, la file. Voir [Publication web](SatMe-PC-Publication-web).
 - **Skeds annoncés (hams.at)** : *Montrer les skeds annoncés sur hams.at* et une clé API facultative (la fenêtre commune avec vous) ; demandés toutes les 5 minutes.
 
 ## Phonie → texte, téléphone, accord fin
@@ -246,7 +247,7 @@ Les options de la ligne de commande, réglées dans la page : **Accès depuis le
 - **Le fichier de démarrage** : `~/.config/satme/satme-pc.properties` sous Linux et macOS (`$XDG_CONFIG_HOME/satme/` s'il est défini), `%APPDATA%\SatMe\satme-pc.properties` sous Windows ; son chemin est écrit sous la carte (*Fichier de démarrage : …*, « pas encore écrit » tant qu'on n'a rien enregistré). Hors du dossier des données, puisqu'il dit où il est. Des lignes `port=8090`, `reseau=true`, `dossier=/chemin`, modifiables à la main SatMe-PC arrêté. Voir aussi [Installer SatMe-PC](Installer-SatMe-PC#les-options-de-démarrage--ligne-de-commande-fichier-réglages).
 - **Pris en compte au prochain démarrage** (« Enregistré : pris en compte au prochain démarrage de SatMe-PC »). Le bouton **⟳ Redémarrer SatMe-PC** n'apparaît que si SatMe-PC peut se relancer lui-même sans risque : lancé par l'icône sous Windows ou par `lance-satme.sh` sous Linux. Sinon la page dit quoi faire : sous systemd, `systemctl --user restart satme-pc` ; dans un terminal, Ctrl+C puis le relancer. Refusé pendant une émission ; avant, une confirmation rappelle que l'émission, le poste, le rotor et les réceptions sont arrêtés comme à la fermeture. La page revient toute seule (au nouveau port s'il a changé).
 - **Accès depuis le réseau** sur *oui* : un avertissement rappelle le mot de passe des autres machines (s'il n'y en a pas encore, un mot de passe sera tiré au démarrage) et que, sans HTTPS, tout passe en clair — réseau de la maison seulement, jamais ouvert sur Internet ; voir [Accès à distance](#accès-à-distance-https-mode-distant). Une confirmation avant d'enregistrer.
-- **Dossier des données** : un chemin complet où SatMe-PC peut écrire, hors du dossier actuel. Deux choix apparaissent : *copier mes données dans le nouveau dossier au prochain démarrage* (il doit être vide ou nouveau) ou *commencer avec un dossier vide*. **L'ancien dossier n'est jamais effacé.**
+- **Dossier des données** : un chemin complet où SatMe-PC peut écrire, hors du dossier actuel. Deux choix apparaissent : *copier mes données dans le nouveau dossier au prochain démarrage* (il doit être vide ou nouveau) ou *commencer avec un dossier vide*. **L'ancien dossier n'est jamais effacé.** Un dossier **dans celui du programme** est refusé (sous Windows, l'installateur le remplace à chaque mise à jour : voir [Sous Windows](Installer-SatMe-PC#sous-windows--les-données-à-labri)).
 - **Seulement depuis ce PC** (127.0.0.1, ::1) ou une session ouverte avec le mot de passe de l'accès à distance ; ailleurs les champs sont grisés (« Seulement depuis le PC de la station, ou une session ouverte avec le mot de passe »). Une demande venue d'un autre site est refusée.
 
 ### Mise à jour

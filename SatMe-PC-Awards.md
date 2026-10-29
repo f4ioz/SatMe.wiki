@@ -30,13 +30,14 @@ Everything is checked in the form before **Ajouter le diplôme** (add the award)
 ## Matched with what the station has
 
 - **An event award**: the SSTV gallery's pictures received during the period (the right satellite, two hours' margin, corrected and fused versions left out), best marked first. An ARISS session's period widens to the ARISS calendar or the campaign overlapping it (two days at most).
-- **A log award**: grids, DXCC entities, states (Alaska and Hawaii by prefix, else the town noted « Dallas, TX »), stations or contacts by satellite — **worked, not confirmed**: the issuer checks the QSLs / LoTW.
+- **A log award**: locators, DXCC entities, states (Alaska and Hawaii by prefix, else the town noted « Dallas, TX »), stations or contacts by satellite — **worked, not confirmed**: the issuer checks the QSLs / LoTW.
 
 ## Each one's state
 
-« Obtenable — à demander avant le 30/10 » (obtainable — ask before 30/10), « En cours : 37/100 carrés » (under way: 37/100 grids), upcoming, event on, asked on…, received on…, expired, no picture received during the event.
+« Obtenable — à demander avant le 30/10 » (obtainable — ask before 30/10), « En cours : 37/100 locators » (under way: 37/100 locators), upcoming, event on, asked on…, received on…, expired, no picture received during the event.
 
 - **Marquer demandé** (mark asked), **Marquer reçu** (mark received), **Joindre le diplôme reçu…** (attach the award received: its picture, kept in `diplomes/`), **Masquer** (hide); **Retirer** (remove) for those added by hand.
+- With [web publishing](SatMe-PC-Web-publishing) ready: **Envoyer le diplôme reçu** (send the award received) sends its picture (or PDF) to your site, on that click only; and with the **Diplômes** box ticked under *En direct*, the awards followed and your progress go to your site as soon as they change (never the contacts counted, the pictures' names, the notes or your details).
 
 ## Notices
 
@@ -48,7 +49,7 @@ As for the [upcoming activities](SatMe-PC-Passes-and-Agenda#upcoming-activities-
 
 - callsign and locator (settings), name and e-mail (the **Pour les demandes** card: never guessed, « à remplir » — to fill in — otherwise), the world region;
 - the chosen pictures (the best ticked), with their date, UTC time, frequency, mode and pass;
-- for a log award, the list of grids or entities.
+- for a log award, the list of locators or entities.
 
 Then **Ouvrir le formulaire ↗** (open the form), **Télécharger le pack** (download the pack: the originals and their QSL, as the SSTV options' [ARISS pack](SatMe-PC-SSTV#sstv-options)) and **Marquer demandé**.
 

@@ -29,7 +29,7 @@ SatMe demande chaque autorisation au moment où une fonction en a besoin, pas au
 
 | Autorisation | À quoi elle sert |
 |---|---|
-| Localisation | ton QTH : passages, Doppler, carré. Tu peux saisir un locator à la place. |
+| Localisation | ton QTH : passages, Doppler, locator. Tu peux saisir un locator à la place. |
 | Micro | enregistrement des passages (MP3), décodage SSTV et APRS en direct |
 | Notifications | alertes de passage, notification d'enregistrement, fêtes APRS |
 | Périphériques USB | câbles CAT, carte son USB, clé SDR, poste KISS, rotor — demandée au branchement |

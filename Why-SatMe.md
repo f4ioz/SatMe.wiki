@@ -44,7 +44,7 @@ With an IC-9700 under CAT, the **S-meter** is kept too, and comes back on the re
 
 ## Share it in one tap
 
-The moment you liked becomes a **picture**, a **video with its sound**, a **GIF** or a **sound**: a title with the satellite and the time, your callsign and your square, the SatMe logo. Ready for the club, the forum or the ARISS gallery.
+The moment you liked becomes a **picture**, a **video with its sound**, a **GIF** or a **sound**: a title with the satellite and the time, your callsign and your locator, the SatMe logo. Ready for the club, the forum or the ARISS gallery.
 
 <p align="center">
 <img src="images/en-55-journal-export-iss.webp" width="360" alt="A picture made by SatMe: the ISS over Europe, the SSTV picture arriving, the caption">
@@ -65,7 +65,7 @@ Plug the phone into the PC (or share the same Wi-Fi), open the address it shows:
 - **Doppler** on both sides, linear transponders and FM, the rig tuned **before** the satellite rises: IC-9700, TS-2000, TH-D72, FT-817, IC-705, an SDR dongle.
 - **Antennas**: the phone's compass, a Bluetooth module on the boom, or a GS-232 / rotctld rotator that plans a pass over its end stop.
 - **Prepare the pass**: nine lights check the station before AOS, each one leading to what fixes it.
-- **The log** with one hand: a callsign keypad, the new square flagged as you type, QRZ.com, Wavelog / Cloudlog sent by itself.
+- **The log** with one hand: a callsign keypad, the new locator flagged as you type, QRZ.com, Wavelog / Cloudlog sent by itself.
 - **APRS** through the ISS: SatMe cheers when the ISS repeats your frame, and tells who else was on the pass.
 
 ## And nothing to give in return

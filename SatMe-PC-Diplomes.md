@@ -30,13 +30,14 @@ Tout se vérifie dans le formulaire avant **Ajouter le diplôme**.
 ## Comparé à ce que la station a
 
 - **Un diplôme d'événement** : les images de la galerie SSTV reçues pendant la période (le bon satellite, deux heures de marge, les versions corrigées et fusionnées écartées), les mieux notées d'abord. La période d'une session ARISS s'étend à l'agenda ARISS ou à la campagne qui la chevauche (deux jours au plus).
-- **Un diplôme du carnet** : carrés, entités DXCC, États (Alaska et Hawaï par le préfixe, sinon la ville notée « Dallas, TX »), stations ou contacts par satellite — **contactés, pas confirmés** : l'émetteur vérifie les QSL / LoTW.
+- **Un diplôme du carnet** : locators, entités DXCC, États (Alaska et Hawaï par le préfixe, sinon la ville notée « Dallas, TX »), stations ou contacts par satellite — **contactés, pas confirmés** : l'émetteur vérifie les QSL / LoTW.
 
 ## L'état de chacun
 
-« Obtenable — à demander avant le 30/10 », « En cours : 37/100 carrés », « À venir », « Événement en cours », « Demandé le… », « Reçu le… », « Expiré », « Aucune image reçue pendant l'événement ».
+« Obtenable — à demander avant le 30/10 », « En cours : 37/100 locators », « À venir », « Événement en cours », « Demandé le… », « Reçu le… », « Expiré », « Aucune image reçue pendant l'événement ».
 
 - **Marquer demandé**, **Marquer reçu**, **Joindre le diplôme reçu…** (son image, gardée dans `diplomes/`), **Masquer** ; **Retirer** pour ceux ajoutés à la main.
+- Avec la [Publication web](SatMe-PC-Publication-web) prête : **Envoyer le diplôme reçu** envoie son image (ou son PDF) à votre site, seulement sur ce clic ; et, la case **Diplômes** cochée sous *En direct*, les diplômes suivis et votre progression partent vers votre site dès qu'ils changent (jamais les contacts comptés, les noms d'images, les notes ni vos coordonnées).
 
 ## Prévenir
 
@@ -48,7 +49,7 @@ Comme pour les [activités à venir](SatMe-PC-Passages-et-Agenda#activités-à-v
 
 - indicatif et locator (Réglages), nom et courriel (carte **Pour les demandes** : jamais devinés, « à remplir » sinon), la région du monde ;
 - les images choisies (les meilleures cochées), avec leur date, heure UTC, fréquence, mode et passage ;
-- pour un diplôme du carnet, la liste des carrés ou des entités.
+- pour un diplôme du carnet, la liste des locators ou des entités.
 
 Puis **Ouvrir le formulaire ↗**, **Télécharger le pack** (les originaux et leur QSL, comme le [pack ARISS](SatMe-PC-SSTV-fr#options-sstv) des options SSTV) et **Marquer demandé**.
 

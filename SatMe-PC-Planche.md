@@ -44,7 +44,7 @@ Onglet **Images** :
 - **Remplir par ordre de réception** : les images montrées dans l'ordre où elles sont arrivées, une copie par diapo.
 - **À la main** : choisir une case, puis cliquer une image (la sélection passe à la case suivante) ; ou glisser la vignette sur la case. **◀ Avant** / **Après ▶** échangent la case choisie avec sa voisine, **Vider la case**, **Tout vider**.
 - **Images sur la planche** : **Modèle (12)**, ou 1, 2, 3, 4, 6, 8, 9… images : la planche est **ajustée** pour que ces images soient les plus grandes possible (sur une image ARISS importée, les cases en trop sont cachées). Sur une planche ajustée, un clic sur une image l'ajoute ou la retire.
-- **Relancer l'analyse** : mesure à nouveau les images, relit les numéros, refait les groupes (avec *Oublier aussi les numéros et groupes donnés à la main*, après confirmation).
+- **Relancer l'analyse** : mesure à nouveau les images, relit les numéros, refait les groupes — **seulement les images de l'événement** de la planche (d'origine quand elle en a un) ou **toutes les images**, au choix à côté du bouton (avec *Oublier aussi les numéros et groupes donnés à la main*, après confirmation).
 
 Chaque case porte dans l'éditeur le numéro de la diapo qu'elle a reçue (« 7/12 », « ≈5/12 »), qui suit l'image si on la déplace.
 
@@ -133,6 +133,7 @@ La police, l'effet et le cadre partent avec un **modèle exporté** (`.satme-pla
 
 - **Télécharger la planche (PNG)** : en pleine résolution (la largeur de l'image ARISS importée, sinon 2400 px), nommée `SatMe_Planche_<satellite>_<date>.png`.
 - **L'émettre en SSTV** : SSTV › Émission › *Image* : *Planche SSTV* (voir [Émettre une image](SatMe-PC-SSTV-fr#émettre-une-image)).
+- **Vers votre site** (avec la [Publication web](SatMe-PC-Publication-web) prête) : **🌐 Planche vers le site** et **🌐 Rapport vers le site** (le rapport en PDF). La planche dit tout de sa série : le satellite, l'événement ou la campagne, les dates, les diapos reçues et manquantes, la meilleure image de chaque diapo, les passages qui ont apporté des images avec leur vidéo du journal, et le lien vers son rapport. En *Automatique*, les planches qui ont des images partent d'elles-mêmes, 2 min après la dernière image reçue.
 
 ## Partager un modèle (.satme-planche)
 

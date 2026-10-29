@@ -22,6 +22,10 @@ Receiving SSTV (ISS, cubesats, QO-100), sorting the pictures by slide, scoring t
 
 The live picture is drawn at its true size from the first line (the lines to come dark, the arriving one marked). Every picture is kept from an eighth of its lines, **with its own sound** (`sstv/<name>.png`, `.meta` and `.wav`): it can be decoded again or corrected later. The live decoder no longer gets stuck on a wrong line length after a noisy stretch or a jump in the sound. The ISS's SSTV is on **437.550 MHz FM in Robot 36** since the 2026 series.
 
+### The satellite followed, in an inset
+
+Beside the live picture (above the sub-tabs; under it on a phone), an inset recalls **the satellite followed**: its name, the 🤖 when an auto-pilot campaign takes the pass, the SSTV mode and downlink frequency when known, the Doppler-corrected receive frequency; the pass's **sky** as in Suivi (the arc, AOS, LOS, the highest point, the satellite now), a small **globe** (ground track, footprint, the station); **AOS, TCA, LOS** in local time and UTC, max elevation, azimuth and elevation now, range, time left — or the next pass. **▾** folds it, **✕** hides it (back from *SSTV › Réglages › Affichage*), both kept per browser. With no satellite followed: « Aucun satellite suivi » and a link to choose one.
+
 ### Reception quality, live
 
 Under the live picture, during reception (measured on the sound, without changing anything in the decoded picture):
@@ -35,7 +39,7 @@ Under the live picture, during reception (measured on the sound, without changin
 
 ## The pictures
 
-**Where**: SSTV › **Images**. Two lists at the top: the **satellite** (*tous les satellites*, all satellites, or a single one) and the **view**: *par diapo* (by slide; the default) or *par réception* (by reception: all pictures, the most recent first). **Planche SSTV ›** leads to the [sheet](SatMe-PC-SSTV-sheet).
+**Where**: SSTV › **Images**. Two lists at the top: the **satellite** (*tous les satellites*, all satellites, or a single one) and the **view**: *par diapo* (by slide; the default) or *par réception* (by reception: all pictures, the most recent first). **Planche SSTV ›** leads to the [sheet](SatMe-PC-SSTV-sheet). The **SSDV pictures** of the last three days are there too, under way or complete, with their packets received and missing and the passes that brought them (see [SSDV](SatMe-PC-SSDV)).
 
 ### By slide: groups, scores, badges
 
@@ -43,11 +47,12 @@ An ARISS series sends its 12 slides in a loop for days: a week of passes gives d
 
 - **One group per slide**: « Diapo 7/12 (lue) · ISS · 5 réceptions · meilleure ★★★★☆ 87 » (slide 7/12, read · ISS · 5 receptions · best), the best copy first; a click on the header unfolds the group (« ▸ voir les 5 » / « ▾ replier », see the 5 / fold). The groups of the current series first, in slide order; the groups without a number (« Diapo ? ») after. The pictures are compared small, shared dark sky left aside, with any vertical offset (a picture started late is the bottom of the slide): the copies of the same slide end up together.
 - **The score from 0 to 100** on each thumbnail (badge at top left; yellow from 70, orange from 40 to 69, pink under 40): 100, minus the share of missing lines, minus 1.1 × the share of damaged lines (speckle from weak FM, green bands, streaks), minus 4 per sync slip (20 at most). Hovering gives the detail: « Note 87/100 · 2 % manquant · 5 % de lignes abîmées · lue 7/12 » (score · missing · damaged lines · read 7/12).
-- **The slide badge** (at top right, also on the sheet and in the viewer): **« 2/12 »** read at the bottom of the slide (the « SLIDE n/12 » of ARISS slides, compared with the digits seen — no OCR); **« 2/12✎ »** given by hand (amber stroke); **« ≈2/12 »** estimated from the series' schedule (grey, slanted).
+- **The slide badge** (at top right, also on the sheet and in the viewer): **« 2/12 »** read at the bottom of the slide (the « SLIDE n/12 » of ARISS slides, compared with the digits seen — no OCR; each series has its own way: **series 34** white and bold, **series 33** yellow and thin, often cut by the picture's bottom edge or moved up mid-picture when the picture began late — 31 pictures out of 34 numbered for 3 and 4 October 2026, an unreadable copy taking the number of its slide's other copies); **« 2/12✎ »** given by hand (amber stroke); **« ≈2/12 »** estimated from the series' schedule (grey, slanted).
+- **The series' number** (« СЕРИЯ 33 ») is read too: a picture of another series no longer counts in a series' event (« ARISS SSTV Series 34 »).
 - **✨** on a thumbnail: a corrected version exists (kept apart).
 - **⧉ Fusionner** (merge) in the header of a group of 2 copies or more; once done, « ⧉ fusion 96 » opens it.
 
-**⟳ Relancer l'analyse** (run the analysis again) measures each picture again, reads the numbers again and rebuilds the groups; numbers and groups given by hand stay. **Shift + click** on that button forgets them too (after confirmation). Sorting updates by itself (« tri : N images à mesurer… », sorting: N pictures to measure).
+**⟳ Relancer l'analyse** (run the analysis again) measures each picture again, reads the numbers again and rebuilds the groups; numbers and groups given by hand stay. **Shift + click** on that button forgets them too (after confirmation). Sorting updates by itself (« tri : N images à mesurer… », sorting: N pictures to measure). On the [Planche](SatMe-PC-SSTV-sheet) page, chosen beside the button: **only the pictures of the sheet's event** (the default when it has one) or **all the pictures**.
 
 ### The « Diapos de la série » card
 

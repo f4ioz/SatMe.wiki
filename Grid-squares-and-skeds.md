@@ -1,26 +1,26 @@
 🇫🇷 [Version française](Carres-et-skeds)
 
-# Grid squares, POTA and skeds
+# Locators, POTA and skeds
 
-Where you are in Maidenhead terms, which squares are next door, which parks are around, and when you can meet another station on a satellite.
+Where you are in Maidenhead terms, which locators are next door, which parks are around, and when you can meet another station on a satellite.
 
 <p>
-<img src="images/en-29-locator.webp" width="270" alt="Grid square page"> <img src="images/en-30-locator-map.webp" width="270" alt="Grid map">
+<img src="images/en-29-locator.webp" width="270" alt="Locator page"> <img src="images/en-30-locator-map.webp" width="270" alt="Locator map">
 </p>
 
-*The grid square page · its map*
+*The locator page · its map*
 
-## The grid square page
+## The locator page
 
 Tap your locator under the app title (e.g. **JN18FT**).
 
 - Your locator in big type, your coordinates, and the **Field / Square / Subsquare** breakdown.
-- **Neighbouring squares — all 8, nearest first**: direction, square and distance to its border. Marks: ★ never worked on satellite · ✓ already done · ✓✓ confirmed (from your log, the online logbook or LoTW).
-- An interactive map: tap any point to read its square; pinch and drag to move. Squares you have worked are painted on it.
+- **Neighbouring locators — all 8, nearest first**: direction, locator and distance to its border. Marks: ★ never worked on satellite · ✓ already done · ✓✓ confirmed (from your log, the online logbook or LoTW).
+- An interactive map: tap any point to read its locator; pinch and drag to move. Locators you have worked are painted on it.
 
 Map backgrounds: offline drawing (no network needed), OpenStreetMap, Topo, Dark, Satellite.
 
-**Tip** — hunting grid lines portable: the distances tell you how far you are from the next square, and in GPS mode they follow you as you drive.
+**Tip** — hunting grid lines portable: the distances tell you how far you are from the next locator, and in GPS mode they follow you as you drive.
 
 ## POTA — Parks on the Air
 
@@ -52,5 +52,5 @@ Meetups and activations announced on hams.at show up on the passes and the satel
 
 ## Tips
 
-- Squares announced with yours (QRV photo, log, ADIF) are shown in amber on the map.
-- The QRV photo (📷 on a pass page) puts your square and the satellite on a picture to share before an activation.
+- Locators announced with yours (QRV photo, log, ADIF) are shown in amber on the map.
+- The QRV photo (📷 on a pass page) puts your locator and the satellite on a picture to share before an activation.

@@ -12,7 +12,7 @@ The **Orbites** tab (**Ciel** workspace, key **1**): the Earth in 3D with your s
 
 ## The page
 
-- **On the left**: the **Satellites** list. **Favoris** (by default: your ★ satellites) or **Tous (filtre)** (all, with a filter: type a name, ISS, RS-44, AO-…). Tick to show; a click on a name **chooses** it (the globe follows it, the Passage view shows its passes). Each line gives the distance, or the elevation and azimuth when the satellite is up. **Suivre le satellite choisi** (follow the chosen satellite) makes it the Suivi tab's satellite (Doppler, rotator).
+- **On the left**: the **Satellites** list. **Favoris** (by default: your ★ satellites) or **Tous (filtre)** (all, with a filter: type a name, ISS, RS-44, AO-…). Tick to show; a click on a name **chooses** it (the globe follows it, the Passage view shows its passes). Each line gives the distance, or the elevation and azimuth when the satellite is up. **Suivre le satellite choisi** (follow the chosen satellite) makes it the Suivi tab's satellite (Doppler, rotator). The list's help unfolds under a small **?**, leaving room for the satellites.
 - **Under the list**: the chosen satellite's **card** (see below).
 - **At the top**: the view (**Globe 3D**, **Carte 2D**, **Passage**), **⛶ Tableau** (dashboard), **📺 ISS en direct** (ISS live), the look (six, see below), **Détails** (details), **Villes** (cities), **Noms** (names), **Contacts**, **Monuments** (landmarks), **Taille** (size), **Types ▾**, the **Traces** slider (tracks).
 - **On the right**: the time. **⏸** (pause), the speed (**×1 réel**, real time, to ×1200), **Maintenant** (now: back to the present time), the time shown.
@@ -48,7 +48,7 @@ The same card is a panel of the [dashboard](#-tableau-full-screen).
 
 - **Détails**: *simples* (simple), *normaux* (normal), *riches* (rich). **Cities** on the globe and the map; the Earth's **relief** shaded and, on the cartoon, **mountains** set on the real summits (NOAA's ETOPO1 relief), **boats** sailing, and in *riches*, whales, forests and penguins. **Come closer with the wheel** to see them.
 - **Villes**: *toutes* (all), only the *capitales* (capitals), or *aucune* (none). **Noms**: the city's *nom* (name), its country's *drapeau* (flag; capitals), or *nom et drapeau* (both).
-- **Contacts**: the log's contacts that have a locator, as *points* (dots), *points et indicatifs* (dots and callsigns) or *carrés locators* (locator squares); *aucun* (none) by default.
+- **Contacts**: the log's contacts that have a locator, as *points* (dots), *points et indicatifs* (dots and callsigns) or *locators*; *aucun* (none) by default.
 - **Monuments** (landmarks; nearly 250, drawn by family): *aucun* (none), the *principaux* (main ones, about sixty, the default) or *tous* (all, one to a few per country). The Eiffel Tower, the Statue of Liberty, the pyramids… have their own drawing; their names show when coming closer.
   - **Types ▾**: the families to show — towers and lighthouses, bridges, castles and palaces, temples and churches, ancient sites, statues, natural wonders, modern architecture, space centres and observatories.
   - **Taille** (size): *petite*, *normale*, *grande*, *très grande* (small to very big, readable from afar). On the globe as on the map, kept in this browser.
@@ -120,7 +120,7 @@ For a **club fair**, an open day, a club's stand: an animated poster, nothing to
 
 The time and the club at the top, the ticker at the bottom. The text shrinks to fit the card, never cut off. Every 90 s the globe spends 30 s [seen from the satellite](#seen-from-the-satellite). The bar and the cursor vanish after a few seconds.
 
-<p align="center"><img src="images/pc-orbites-vitrine.webp" width="100%" alt="The dashboard in the Vitrine look: at the top « Radio-club de l'Essonne · F6KXX » (an example) and the time; a big card « Bientôt ici — RS-44 passe au-dessus de nous dans 17 min 53, jusqu'à 58° au-dessus de l'horizon · venez écouter ! » (with « Réception sur le stand » ticked; a screenshot from an earlier version, where the globe stood behind the card); the cartoon globe behind, the ticker of the next passes at the bottom"></p>
+<p align="center"><img src="images/pc-orbites-vitrine.webp" width="100%" alt="The dashboard in the Vitrine look (demonstration): at the top « Radio-club de démonstration · QF4DMO » and the time; on the left a big card « Bientôt ici — FO-29 passe au-dessus de nous à 18:52 (dans 20 min 34), jusqu'à 39° au-dessus de l'horizon »; beside it the cartoon globe with the ISS chosen and the favourites; the ticker at the bottom"></p>
 
 **Setting it up**:
 

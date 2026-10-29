@@ -29,7 +29,7 @@ SatMe asks for each permission when a feature needs it, not at startup.
 
 | Permission | What it is for |
 |---|---|
-| Location | your QTH: passes, Doppler, grid square. You can type a locator instead. |
+| Location | your QTH: passes, Doppler, locator. You can type a locator instead. |
 | Microphone | recording passes (MP3), live SSTV and APRS decoding |
 | Notifications | pass alerts, recording notification, APRS cheers |
 | USB devices | CAT cables, USB sound card, SDR dongle, KISS radio, rotator — asked when the device is plugged in |

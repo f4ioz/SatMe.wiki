@@ -44,7 +44,7 @@ At the top of the **Images** tab, the **Événement** (event) box: an auto-pilot
 - **Remplir par ordre de réception** (fill in order of reception): the pictures shown in the order they arrived, one copy per slide.
 - **By hand**: select a box, then click a picture (the selection moves to the next box); or drag the thumbnail onto the box. **◀ Avant** / **Après ▶** (before / after) swap the selected box with its neighbour, **Vider la case** (empty the box), **Tout vider** (empty all).
 - **Images sur la planche** (pictures on the sheet): **Modèle (12)**, or 1, 2, 3, 4, 6, 8, 9… pictures: the sheet is **fitted** so that these pictures are as large as possible (on an imported ARISS picture, the boxes too many are hidden). On a fitted sheet, a click on a picture adds or removes it.
-- **Relancer l'analyse** (run the analysis again): measures the pictures again, reads the numbers again, rebuilds the groups (with *Oublier aussi les numéros et groupes donnés à la main*, also forget the numbers and groups given by hand, after confirmation).
+- **Relancer l'analyse** (run the analysis again): measures the pictures again, reads the numbers again, rebuilds the groups — **only the pictures of the sheet's event** (the default when it has one) or **all the pictures**, chosen beside the button (with *Oublier aussi les numéros et groupes donnés à la main*, also forget the numbers and groups given by hand, after confirmation).
 
 In the editor each box carries the number of the slide it received (« 7/12 », « ≈5/12 »), which follows the picture if it is moved.
 
@@ -133,6 +133,7 @@ The font, the effect and the frame go with an **exported template** (`.satme-pla
 
 - **Télécharger la planche (PNG)**: at full resolution (the width of the imported ARISS picture, else 2400 px), named `SatMe_Planche_<satellite>_<date>.png`.
 - **Transmitting it in SSTV**: SSTV › Émission › *Image*: *Planche SSTV* (see [Transmitting a picture](SatMe-PC-SSTV#transmitting-a-picture)).
+- **To your site** (with [web publishing](SatMe-PC-Web-publishing) ready): **🌐 Planche vers le site** and **🌐 Rapport vers le site** (the report as a PDF). The planche says everything about its series: the satellite, the event or campaign, the dates, slides received and missing, the best picture of each slide, the passes that brought pictures with their journal video, and the link to its report. In *Automatique*, the planches with pictures go by themselves, 2 min after the last picture received.
 
 ## Sharing a template (.satme-planche)
 

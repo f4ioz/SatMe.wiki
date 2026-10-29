@@ -8,9 +8,9 @@ La carte commune, sans Internet ; l'ADS-B (1090 MHz) et la diffusion par avions 
 
 ## La carte
 
-**Où** : espace **Ciel** › **Carte**. Les couches se cochent en haut : *Satellites*, *APRS*, *Sondes*, *Avions (ADS-B)*, *Navires (AIS)*, *Stations DATV*, *Carrés contactés*, *Ma station*, *Jour et nuit*, *Aurore prévue*, *Diffusion par avions* ; **Cercles** (100 à 1000 km) ; *Fond OpenStreetMap (Internet)*. Glisser, molette ; un clic sur un objet donne sa fiche.
+**Où** : espace **Ciel** › **Carte**. Les couches se cochent en haut : *Satellites*, *APRS*, *Sondes*, *Avions (ADS-B)*, *Navires (AIS)*, *Stations DATV*, *Locators contactés*, *Ma station*, *Jour et nuit*, *Aurore prévue*, *Diffusion par avions* ; **Cercles** (100 à 1000 km) ; *Fond OpenStreetMap (Internet)*. Glisser, molette ; un clic sur un objet donne sa fiche.
 
-La carte commune, **sans Internet** (le trait de côte que SatMe porte). Couches : satellites (empreinte, trace au sol), APRS, la sonde suivie, les avions, les navires, les stations DATV dont on connaît le locator, les carrés contactés, sa station, jour et nuit, l'aurore prévue, la diffusion par avions, des cercles de distance. *Fond OpenStreetMap* (décoché d'origine) : les tuiles chargées par le navigateur, rien ne passe par SatMe-PC.
+La carte commune, **sans Internet** (le trait de côte que SatMe porte). Couches : satellites (empreinte, trace au sol), APRS, la sonde suivie, les avions, les navires, les stations DATV dont on connaît le locator, les locators contactés, sa station, jour et nuit, l'aurore prévue, la diffusion par avions, des cercles de distance. *Fond OpenStreetMap* (décoché d'origine) : les tuiles chargées par le navigateur, rien ne passe par SatMe-PC.
 
 <p align="center"><img src="images/pc-carte.png" width="100%" alt="La carte commune : les avions autour de la station, le trajet de diffusion vers JO22, l'ovale d'aurore prévu au nord, les cercles de 500 km"></p>
 

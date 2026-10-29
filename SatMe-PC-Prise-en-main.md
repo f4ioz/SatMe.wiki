@@ -46,7 +46,7 @@ Lancer SatMe-PC, le premier lancement (configuration rapide, « Quoi de neuf »,
 À la **première installation** (aucun réglage encore), la fenêtre **Configuration rapide** s'ouvre d'elle-même. Cinq étapes, **Suivant ›** / **‹ Précédent**, **Terminer** à la dernière :
 
 1. **Ta station** : l'*Indicatif* (vérifié : lettres, chiffres, « / ») et le *Nom* (écrit sous l'indicatif sur les planches SSTV, facultatif).
-2. **Où est la station** : le *Locator (carré Maidenhead)*, vérifié (« ✓ carré reconnu ») ; ou, dans *ou le calculer depuis la latitude et la longitude (plus précis)*, la latitude et la longitude en degrés décimaux — le carré de six caractères en est tiré sur place, sans Internet, et les passages partent de ce point exact. Puis *Passages au-dessus de (° d'élévation)*.
+2. **Où est la station** : le *Locator (Maidenhead)*, vérifié (« ✓ locator reconnu ») ; ou, dans *ou le calculer depuis la latitude et la longitude (plus précis)*, la latitude et la longitude en degrés décimaux — le locator de six caractères en est tiré sur place, sans Internet, et les passages partent de ce point exact. Puis *Passages au-dessus de (° d'élévation)*.
 3. **Affichage** : les *Heures* (*heure locale de ce PC* ou *UTC*, comme le carnet) et la *Langue des rapports PDF, des messages et des notes de version* (*celle du système*, *français*, *anglais* ; la page elle-même est en français). **Le poste et le rotor** ne se règlent pas ici : un lien, *Terminer et y aller*, mène à *Réglages › Poste et rotor*.
 4. **Ce qui t'intéresse** : un profil des modules (*Satellites FM/SSB*, *SSTV ARISS*, *Parabole QO-100 / DATV*, *Météo et non-sat*, *Tout* d'origine) ; à affiner ensuite dans *Réglages › Modules*.
 5. **Démarrage** : **Accès depuis le réseau** (la page ouverte aux autres machines, avec le même avertissement que dans les Réglages) et le *Port de la page* — pris en compte au prochain démarrage ; seulement depuis ce PC ou une session ouverte avec le mot de passe. Et *Me prévenir quand une nouvelle version de SatMe-PC est publiée* (cochée).
@@ -84,7 +84,7 @@ La page a quatre parties fixes :
 
 | Touche | Espace | Onglets |
 |---|---|---|
-| **1** | **Ciel** | Suivi, Agenda, Frise, Sked, Carrés, Carte, Avions, Navires, Météo spatiale, METEOR, Sondes |
+| **1** | **Ciel** | Suivi, Agenda, Frise, Sked, Locators, Carte, Avions, Navires, Météo spatiale, METEOR, Sondes |
 | **2** | **QO-100** | le cockpit QO-100 |
 | **3** | **DATV** | réception et émission DATV |
 | **4** | **Modes** | SSTV, APRS, FT8/FT4, Télémesure |
@@ -145,6 +145,8 @@ On y trouve :
 ## Le manuel intégré (F1) et les « ? »
 
 **F1** ouvre le manuel de SatMe-PC au chapitre de l'onglet en cours (le guide complet, en français) ; on y cherche des mots (tous les mots, **↑ ↓** dans les résultats, **Entrée** l'occurrence suivante). **Échap** le ferme. Le **?** à côté du titre d'une carte en donne l'explication courte (survol, clic ou Entrée), avec **En savoir plus** vers le manuel.
+
+**⤓ Télécharger le manuel (PDF)**, en haut du manuel : ce guide mis en page pour l'impression — couverture, sommaire avec les numéros de page, le chapitre en haut de chaque page, les captures. Joint aussi à chaque version sur GitHub, en [français](https://github.com/f4ioz/SatMe/releases/latest/download/SatMe-manuel-fr.pdf) et en [anglais](https://github.com/f4ioz/SatMe/releases/latest/download/SatMe-manuel-en.pdf).
 
 <p align="center"><img src="images/pc-manuel.png" width="100%" alt="Le manuel intégré (F1) ouvert sur le chapitre du récepteur SDR : le sommaire à gauche, la recherche en haut"></p>
 

@@ -1,26 +1,26 @@
 🇬🇧 [English version](Grid-squares-and-skeds)
 
-# Carrés, POTA et skeds
+# Locators, POTA et skeds
 
-Où tu es en Maidenhead, quels carrés sont à côté, quels parcs sont autour, et quand tu peux retrouver une autre station sur un satellite.
+Où tu es en Maidenhead, quels locators sont à côté, quels parcs sont autour, et quand tu peux retrouver une autre station sur un satellite.
 
 <p>
-<img src="images/fr-29-locator.webp" width="270" alt="Page du carré"> <img src="images/fr-30-locator-map.webp" width="270" alt="Carte des carrés">
+<img src="images/fr-29-locator.webp" width="270" alt="Page du locator"> <img src="images/fr-30-locator-map.webp" width="270" alt="Carte des locators">
 </p>
 
-*La page du carré · sa carte*
+*La page du locator · sa carte*
 
-## La page du carré
+## La page du locator
 
 Touche ton locator sous le titre de l'appli (ex. **JN18FT**).
 
-- Ton locator en grand, tes coordonnées, et le découpage **Champ / Carré / Subsquare**.
-- **Carrés voisins — les 8, du plus proche** : direction, carré et distance jusqu'à sa limite. Marques : ★ jamais travaillé en satellite · ✓ déjà fait · ✓✓ confirmé (d'après ton carnet, le carnet en ligne ou LoTW).
-- Une carte interactive : touche un point pour lire son carré ; pince et glisse pour te déplacer. Les carrés déjà travaillés y sont peints.
+- Ton locator en grand, tes coordonnées, et le découpage en **locators à 2, 4 et 6 caractères**.
+- **Locators voisins — les 8, du plus proche** : direction, locator et distance jusqu'à sa limite. Marques : ★ jamais travaillé en satellite · ✓ déjà fait · ✓✓ confirmé (d'après ton carnet, le carnet en ligne ou LoTW).
+- Une carte interactive : touche un point pour lire son locator ; pince et glisse pour te déplacer. Les locators déjà travaillés y sont peints.
 
 Fonds de carte : dessin hors ligne (sans réseau), OpenStreetMap, Topo, Sombre, Satellite.
 
-**Astuce** — chasse aux lignes de carrés en portable : les distances disent à quelle distance est le carré suivant et, en mode GPS, elles te suivent en roulant.
+**Astuce** — chasse aux lignes de locators en portable : les distances disent à quelle distance est le locator suivant et, en mode GPS, elles te suivent en roulant.
 
 ## POTA — Parks on the Air
 
@@ -52,5 +52,5 @@ Les rendez-vous et activations annoncés sur hams.at apparaissent sur les passag
 
 ## Astuces
 
-- Les carrés annoncés avec le tien (photo QRV, carnet, ADIF) apparaissent en orange sur la carte.
-- La photo QRV (📷 sur la page d'un passage) met ton carré et le satellite sur une image à partager avant une activation.
+- Les locators annoncés avec le tien (photo QRV, carnet, ADIF) apparaissent en orange sur la carte.
+- La photo QRV (📷 sur la page d'un passage) met ton locator et le satellite sur une image à partager avant une activation.

@@ -19,7 +19,7 @@ Ouvre **Paramètres** (roue dentée, en haut à droite) › **Station / QTH**.
    - **Manuel (locator Maidenhead)** : saisis ton locator (4 ou 6 caractères, ex. `JN18FT`), cherche une ville, ou touche un point de la carte.
 2. Saisis ton **Indicatif**. Il sert au carnet, à l'export ADIF, à la photo QRV et aux trames APRS que tu émets — il n'est jamais envoyé nulle part de lui-même.
 
-Ton locator s'affiche toujours sous le titre de l'appli ; touche-le pour ouvrir la [page du carré](Carres-et-skeds).
+Ton locator s'affiche toujours sous le titre de l'appli ; touche-le pour ouvrir la [page du locator](Carres-et-skeds).
 
 ## 2. Choisir tes satellites
 

@@ -32,15 +32,15 @@
 
 ## Modules
 
-**Where**: Réglages › **Modules**. Tick what interests you, one box per part of SatMe-PC: SDR, QO-100, DATV, FT8 / FT4, CW, Phonie → texte (voice to text), spoken announcements, APRS / KISS, telemetry, SSTV (with the Planche and the Agenda's auto-pilot), Orbites, space weather, upcoming activities, METEOR, radiosondes, planes, ships, Montage, SatMe-Node, phone.
+**Where**: Réglages › **Modules**. Tick what interests you, one box per part of SatMe-PC: SDR, QO-100, DATV, FT8 / FT4, CW, Phonie → texte (voice to text), spoken announcements, APRS / KISS, telemetry, SSTV (with the Planche and the Agenda's auto-pilot), Orbites, space weather, upcoming activities, METEOR, radiosondes, planes, ships, Montage, SatMe-Node, phone, polarisation, and **Publication web** (web publishing; off by default, see below).
 
-The core is always there: Suivi, Agenda, Frise, Carrés, Sked, Carte, the rig, the rotator and Doppler, the log, the Journal, Son, Réglages, remote access, updates.
+The core is always there: Suivi, Agenda, Frise, Locators, Sked, Carte, the rig, the rotator and Doppler, the log, the Journal, Son, Réglages, remote access, updates.
 
-- **Profiles**, in one click: **Satellites FM/SSB**, **SSTV ARISS**, **Parabole QO-100 / DATV** (dish), **Météo et non-sat** (weather and non-sat), **Tout** (everything). Then tick or untick module by module.
+- **Profiles**, in one click: **Satellites FM/SSB**, **SSTV ARISS**, **Parabole QO-100 / DATV** (dish), **Météo et non-sat** (weather and non-sat), **Tout** (everything). No profile ticks **Publication web**, nor unticks it when it is ticked. Then tick or untick module by module.
 - **A module unticked** leaves the rail (an empty workspace too), the palette (Ctrl+K), the map's layers, its settings cards and its status-bar items. Its address shows « Ce module est désactivé · Réglages › Modules » (this module is off). Unticked while receiving or transmitting, it stops after confirmation and gives its receiver back.
 - **Beside each box**, what it needs: METEOR, radiosondes, planes and ships go through the SDR (or a SatMe-Node).
 - The choice is kept by SatMe-PC: the same menu in every browser.
-- **On updating**, everything stays ticked (except planes, ships and radiosondes if they were unticked). A module added later comes ticked. The [quick setup](#quick-setup) offers the profiles.
+- **On updating**, everything stays ticked (except planes, ships and radiosondes if they were unticked). A module added later comes ticked, except **Publication web**: unticked, unless the station had already set its site (address and token). The [quick setup](#quick-setup) offers the profiles.
 
 ## The rig (CAT)
 
@@ -115,7 +115,7 @@ The **Émission IC-9700** panel (Suivi tab, and the QO-100 cockpit while it is s
 <p align="center"><img src="images/pc-reglages-rotor.webp" width="45%" alt="The Rotor card (simulated rotator): Déconnecter, Suivre le satellite, Parquer, Stop, Aller; the mast at 0° / 0°; Calibrer le rotor…; the rotator settings open: 450° travel, north end stop, 90° at most, parking, minimum elevation, offset before moving, wait before AOS, hidden zones and the small sky with the next pass's plan, the software correction"></p>
 
 1. The **link**: *GS-232 (port série)* (serial port: the port, speed 9600 by default), *rotctld (réseau)* (network: host, port 4533) or *Rotor simulé* (simulated rotator).
-2. **Connecter** / **Déconnecter**; **Suivre le satellite** (follow the satellite); **Parquer** (park), **Stop**, or an *az* / *el* position then **Aller** (go). The card shows the **Mât** (mast) and the **Cible** (target).
+2. **Connecter** / **Déconnecter**; **Suivre le satellite** (follow the satellite); **Parquer** (park), **Stop**, or an *az* / *el* position then **Aller** (go). The card shows the **Pylône** (mast) and the **Cible** (target).
 3. **Réglages du rotor** (rotator settings; collapsed): **Course en azimut** (azimuth travel: *360° (un tour)* (one turn), *450° (recouvrement 90°)* (90° overlap), *540° (recouvrement 180°)*), **Butée** (end stop: *au nord* (north), *au sud* (south)), **Monte à 180° ?** (goes up to 180°?: *non : 90° au plus* (no: 90° at most), *oui : 180° (retournement)* (yes: 180°, flip)), *compte depuis la butée* (counts from the end stop), *retournement (flip)*, *azimut seul* (azimuth only), **Parking az / el**, **Élévation min**, **Écart avant de bouger** (offset before moving; 4° by default), **Attente avant AOS (min)** (wait before AOS), **Zones cachées** (hidden zones; ✕ clears them), then **Appliquer** (apply).
 
 **The pass plan**: the **azimuth travel** (360°, or 450° / 540° with an overlap), **Monte à 180° ?** (only a rotator that goes to 180° can flip), the north or south end stop, the **wait before AOS**, and **hidden zones** (roof, tree, hill: `170-190<20 ; 300-330<10`, or drawn by dragging on the small sky) — the plan gives them almost no weight and puts its unwinds there. It keeps the most of the pass, weighed by elevation (a minute at 60° is worth far more than at 5°), then the shortest travel, then the fewest changes. The small sky shows the next pass's plan with the settings applied. The rotator's speed is measured while the mast runs far from its command. The plan is drawn on the Suivi sky (see [The rotator's plan](SatMe-PC-Passes-and-Agenda#the-rotators-plan)).
@@ -141,7 +141,7 @@ The **Émission IC-9700** panel (Suivi tab, and the QO-100 cockpit while it is s
 
 <p align="center"><img src="images/pc-reglages.webp" width="80%" alt="Réglages: orbital elements (server, sources), QRZ.com, the online log with the automatic upload"></p>
 
-- **AMSAT Live OSCAR Status** (*Services en ligne*): *Signaler tout seul chaque passage où j'ai fait un contact* (report by itself each pass where I made a contact; « Heard » on amsat.org, with my callsign and my square, once the pass is over).
+- **AMSAT Live OSCAR Status** (*Services en ligne*): *Signaler tout seul chaque passage où j'ai fait un contact* (report by itself each pass where I made a contact; « Heard » on amsat.org, with my callsign and my locator, once the pass is over).
 - **QO-100 at start**: *Reprendre la réception QO-100 au démarrage* (resume QO-100 reception at start; otherwise a banner offers it in the cockpit). Reception only.
 
 ## Interfaces
@@ -214,8 +214,9 @@ When the session ends on the station (*Fermer les autres sessions*, log out the 
 
 - **QRZ.com**: user name and password (an XML subscription is needed; the password stays on this PC and is never shown again), **Enregistrer**, **Essayer**; *Fiche QRZ dans le carnet : photo, distance, carte* (QRZ record in the log: photo, distance, map).
 - **AMSAT Live OSCAR Status**: see above.
-- **PSK Reporter** (off by default): the FT8 / FT4 stations heard sent every 5 minutes with their square, the frequency and the satellite, with your callsign and your square — only when the frequency is sure (rig on CAT).
+- **PSK Reporter** (off by default): the FT8 / FT4 stations heard sent every 5 minutes with their locator, the frequency and the satellite, with your callsign and your locator — only when the frequency is sure (rig on CAT).
 - **Carnet en ligne (Wavelog / Cloudlog)** (online log): the address, the API key (read and write), **Enregistrer**, **Lire les profils** (read the profiles; « Ici → » (here →) the station profile of the place you operate from; if it is missing, create it: DXCC, country, CQ and ITU zones); *Envoyer chaque nouveau contact au carnet en ligne* (send each new contact to the online log) **after** a delay (30 s to 30 min). Only contacts entered after it is switched on are sent. See [the log](SatMe-PC-Logbook-and-Journal#exporting-uploading-importing).
+- **Envoyer vers un site web** (send to a web site; only with the **Publication web** module ticked): an address of your site or a folder, an optional token, **Tester**, each kind *Sur clic* / *Automatique* / *Jamais*, the **En direct** parts, the queue. See [Web publishing](SatMe-PC-Web-publishing).
 - **Skeds annoncés (hams.at)** (announced skeds): *Montrer les skeds annoncés sur hams.at* (show the skeds announced on hams.at) and an optional API key (the common window with you); fetched every 5 minutes.
 
 ## Voice to text, phone, fine tuning
@@ -246,7 +247,7 @@ The command line options, set from the page: **Accès depuis le réseau** (acces
 - **The startup file**: `~/.config/satme/satme-pc.properties` on Linux and macOS (`$XDG_CONFIG_HOME/satme/` when set), `%APPDATA%\SatMe\satme-pc.properties` on Windows; its path is written under the card (*Fichier de démarrage : …*, « pas encore écrit », not written yet, until something is saved). Outside the data folder, since it says where that folder is. Lines `port=8090`, `reseau=true`, `dossier=/path`, editable by hand while SatMe-PC is stopped. See also [Install SatMe-PC](Install-SatMe-PC#the-startup-options-command-line-file-settings).
 - **Taken into account at the next start** (« Enregistré : pris en compte au prochain démarrage de SatMe-PC »). The **⟳ Redémarrer SatMe-PC** button (restart) only appears where SatMe-PC can start itself again safely: started by the icon on Windows or by `lance-satme.sh` on Linux. Otherwise the page says what to do: under systemd, `systemctl --user restart satme-pc`; in a terminal, Ctrl+C and start it again. Refused while transmitting; before it, a confirmation recalls that the transmission, the rig, the rotator and the receptions stop as when closing. The page comes back by itself (at the new port if it changed).
 - **Accès depuis le réseau** on *oui*: a warning recalls the password the other machines must give (with none yet, one is drawn at the start) and that without HTTPS everything travels in clear — home network only, never open to the Internet; see [Remote access](#remote-access-https-remote-mode). A confirmation before saving.
-- **Dossier des données**: a full path SatMe-PC can write to, outside the current folder. Two choices appear: *copier mes données dans le nouveau dossier au prochain démarrage* (copy my data into the new folder at the next start; it must be empty or new) or *commencer avec un dossier vide* (start with an empty folder). **The old folder is never deleted.**
+- **Dossier des données**: a full path SatMe-PC can write to, outside the current folder. Two choices appear: *copier mes données dans le nouveau dossier au prochain démarrage* (copy my data into the new folder at the next start; it must be empty or new) or *commencer avec un dossier vide* (start with an empty folder). **The old folder is never deleted.** A folder **inside the program's folder** is refused (on Windows, the installer replaces it at each update: see [On Windows](Install-SatMe-PC#on-windows-your-data-kept-safe)).
 - **From this PC only** (127.0.0.1, ::1) or a session opened with the remote access password; elsewhere the fields are greyed out (« Seulement depuis le PC de la station, ou une session ouverte avec le mot de passe »). A request coming from another site is refused.
 
 ### Update

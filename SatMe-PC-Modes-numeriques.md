@@ -8,16 +8,16 @@ FT8 / FT4, APRS, la télémesure des satellites (paquets, SSDV, FUNcube), la pho
 
 ## FT8 / FT4
 
-**Où** : espace **Modes** (touche **4**) › **FT8/FT4** (tout sur une page : la cascade, les lignes décodées et « Qui appeler maintenant » à gauche, la carte **Émission FT8/FT4** et le radar à droite). En haut : **Écouter** / **Arrêter**, **FT8** ou **FT4**, **Effacer**, *Filtrer* (indicatif, pays, carré…), *CQ seulement*, **📊 Tableau** ou **💬 Messages**, et **👁 Stations guettées** (les indicatifs à surveiller, « K1ABC EA8/F4XYZ »). Le son : celui du poste par la carte son (onglet Son) ou la clé SDR ; l'horloge du PC doit être juste à la seconde (NTP). Sur QO-100, le cockpit a son propre décodeur FT8 (voir [QO-100](SatMe-PC-QO-100-fr#le-décodeur)).
+**Où** : espace **Modes** (touche **4**) › **FT8/FT4** (tout sur une page : la cascade, les lignes décodées et « Qui appeler maintenant » à gauche, la carte **Émission FT8/FT4** et le radar à droite). En haut : **Écouter** / **Arrêter**, **FT8** ou **FT4**, **Effacer**, *Filtrer* (indicatif, pays, locator…), *CQ seulement*, **📊 Tableau** ou **💬 Messages**, et **👁 Stations guettées** (les indicatifs à surveiller, « K1ABC EA8/F4XYZ »). Le son : celui du poste par la carte son (onglet Son) ou la clé SDR ; l'horloge du PC doit être juste à la seconde (NTP). Sur QO-100, le cockpit a son propre décodeur FT8 (voir [QO-100](SatMe-PC-QO-100-fr#le-décodeur)).
 
 Un onglet pensé pour voir la bande, pas seulement la lire :
 
 - **L'anneau du créneau** : les 15 s en cercle, le compte à rebours, en cyan si le créneau est pair, en orange s'il est impair ; à côté, **l'horloge** lue d'après le DT des stations.
 - **La cascade qui parle** : 46 s, les limites des créneaux et leur heure. **Chaque indicatif décodé est écrit avec son drapeau, à sa fréquence, dans son créneau.** Une **place libre** pour émettre est trouvée toute seule (le coin le plus calme entre 500 et 2 500 Hz, loin des stations décodées ; sur QO-100, seulement dans les segments numériques).
 - **Le radar** : chaque station est un point à son azimut et à sa distance depuis ton QTH, qui pâlit avec le temps et pulse quand elle vient d'être entendue. Vert pour un CQ, ★ pour un pays nouveau pour ton carnet, rose si elle t'appelle.
-- **Qui appeler maintenant** : les stations des 5 dernières minutes, classées par ce qu'elles apporteraient (nouveau pays, nouveau carré, distance, force, CQ, rareté) ; un clic prépare le contact dans le carnet.
-- Des **marques** pareilles partout (liste, messages, cascade) : m'appelle, guettée, nouveau pays, nouveau carré, déjà contactée. **Stations guettées** : les indicatifs à surveiller. Un **bandeau** quand la réception va mal (pas de son, silence numérique, rien de décodé depuis 40 créneaux).
-- **💬 Messages**, comme une messagerie : les conversations entre deux stations (drapeaux, dernier message, ✓ quand le QSO est bouclé), chacune en bulles, ou tout au fil de l'eau. Chaque message dit ce qu'il est : 📣 appel, 📍 carré, 📶 report, ✅ report reçu, 🤝 RR73 / 73.
+- **Qui appeler maintenant** : les stations des 5 dernières minutes, classées par ce qu'elles apporteraient (nouveau pays, nouveau locator, distance, force, CQ, rareté) ; un clic prépare le contact dans le carnet.
+- Des **marques** pareilles partout (liste, messages, cascade) : m'appelle, guettée, nouveau pays, nouveau locator, déjà contactée. **Stations guettées** : les indicatifs à surveiller. Un **bandeau** quand la réception va mal (pas de son, silence numérique, rien de décodé depuis 40 créneaux).
+- **💬 Messages**, comme une messagerie : les conversations entre deux stations (drapeaux, dernier message, ✓ quand le QSO est bouclé), chacune en bulles, ou tout au fil de l'eau. Chaque message dit ce qu'il est : 📣 appel, 📍 locator, 📶 report, ✅ report reçu, 🤝 RR73 / 73.
 
 **Le décodeur**, mesuré sur un corpus de créneaux entiers (stations faibles jusqu'à −22 dB, chevauchements, pentes Doppler, FT4) : la **dérive Doppler** connue du satellite retirée avant le décodage ; chaque candidat lu dans son propre canal étroit (début au 1/32 de symbole, fréquence au 1/16 de ton) ; les signaux décodés **soustraits** et le reste fouillé à nouveau ; la dérive résiduelle cherchée, et celle d'un LNB qui bouge (jusqu'à ±15 Hz/s, voir [Un LNB qui dérive](SatMe-PC-QO-100-fr#un-lnb-qui-dérive)) ; les **indicatifs hachés** retrouvés (`<INDICATIF>` quand il est connu) ; pendant un QSO, le **décodage par attente** des réponses possibles du correspondant (marqué *ap*). SatMe-PC creuse plus quand le satellite est bas ou qu'il reste du temps dans le créneau. L'écoute FT8 (en marche ou non) et le mode FT8 / FT4 sont gardés d'un redémarrage à l'autre.
 
@@ -25,7 +25,9 @@ Les reports s'affichent comme envoyés : « R-12 » avec son R, « -07 » sur de
 
 **Émettre en FT8 / FT4** par l'IC-9700 (carte **Émission FT8/FT4** : répondre d'un double-clic, **📣 Appeler CQ**, séquence automatique, USB-D, jamais sans opérateur, premier essai pas à pas) : sa page, [FT8 / FT4 : réception et émission](SatMe-PC-FT8-FT4-fr).
 
-**PSK Reporter** (*Réglages › Services en ligne*, coupé d'origine) : les stations FT8 / FT4 entendues envoyées toutes les 5 minutes avec leur carré, la fréquence et le satellite — seulement quand la fréquence est sûre (poste en CAT).
+**Sur votre site** ([Publication web](SatMe-PC-Publication-web), un module facultatif) : la carte **Passages FT8/FT4 sur le site** envoie un passage du journal avec ses messages, et la partie **FT8/FT4** du direct chaque créneau une fois décodé — voir [FT8 / FT4 › Sur votre site](SatMe-PC-FT8-FT4-fr#sur-votre-site).
+
+**PSK Reporter** (*Réglages › Services en ligne*, coupé d'origine) : les stations FT8 / FT4 entendues envoyées toutes les 5 minutes avec leur locator, la fréquence et le satellite — seulement quand la fréquence est sûre (poste en CAT).
 
 <p align="center">
 <img src="images/pc-ft8.webp" width="49%" alt="FT8 sur QO-100 : l'anneau du créneau, la cascade avec les indicatifs à leur fréquence, le radar des stations, qui appeler maintenant">
@@ -34,7 +36,7 @@ Les reports s'affichent comme envoyés : « R-12 » avec son R, « -07 » sur de
 
 ## APRS
 
-**Où** : espace **Modes** › **APRS**. Les trames entendues (par la carte son, la clé SDR, ou une radio KISS), le compte des stations et de celles passées par l'ISS, la carte (onglet **Carte**, couche APRS), et les **🏆 Trophées APRS** — le jeu du téléphone : chaque station entendue, chaque carré, chaque pays, ta trame revenue par l'ISS ; records, badges, contacts APRS, dernières fêtes.
+**Où** : espace **Modes** › **APRS**. Les trames entendues (par la carte son, la clé SDR, ou une radio KISS), le compte des stations et de celles passées par l'ISS, la carte (onglet **Carte**, couche APRS), et les **🏆 Trophées APRS** — le jeu du téléphone : chaque station entendue, chaque locator, chaque pays, ta trame revenue par l'ISS ; records, badges, contacts APRS, dernières fêtes.
 
 - **Décoder** : *Décoder l'APRS (AFSK 1200 bauds)* dans l'onglet **Son** (ou la puce **Son** du bandeau), sur la carte son du poste ou la clé SDR. *Filtrer* (indicatif, message), *par l'ISS seulement*.
 - **Radio APRS en KISS** (TH-D72, TM-D710, Mobilinkd… ; repli *Radio APRS en KISS*) : le **port**, la **vitesse**, **Connecter** / **Déconnecter**. *Lever RTS/DTR à l'ouverture* seulement si ce TNC l'exige — jamais sur l'interface d'un poste (il passerait en émission). **Écoute** : *l'ISS quand elle passe, sinon 144,800*, *l'ISS (145,825)*, *au sol (144,800)*, *la fréquence de la radio, sans y toucher* ; *Doppler de l'ISS (pas de 5 kHz)*. La radio décode elle-même ; ses trames arrivent avec les autres ; déconnectée, elle revient comme avant. Sur le câble du TH-D72 : le CAT ou le KISS, pas les deux à la fois.
@@ -44,9 +46,9 @@ Voir aussi le [guide APRS](Guide-APRS) du téléphone.
 
 ## Télémesure
 
-**Où** : espace **Modes** › **Télémesure**, sous-onglets **Paquets**, **Images SSDV**, **BPSK**.
+**Où** : espace **Modes** › **Télémesure**, sous-onglets **Paquets**, **SSDV en BLU**, **Images SSDV**, **BPSK**.
 
-L'onglet **Télémesure** décode ce que les satellites envoient d'eux-mêmes : paquets FSK / GMSK de 1200 à 9600 bit/s, images SSDV, télémesure BPSK au format FUNcube. Trois sous-onglets : **Paquets**, **Images SSDV**, **BPSK**. Tout est coupé d'origine ; réception seulement. Les trames reçues sont gardées sur le PC (`telemesure/`) ; rien ne part sur Internet sans la case *Partager avec SatNOGS DB*.
+L'onglet **Télémesure** décode ce que les satellites envoient d'eux-mêmes : paquets FSK / GMSK de 1200 à 9600 bit/s, images SSDV, télémesure BPSK au format FUNcube. Quatre sous-onglets : **Paquets**, **SSDV en BLU**, **Images SSDV**, **BPSK**. Tout est coupé d'origine ; réception seulement. Les trames reçues sont gardées sur le PC (`telemesure/`) ; rien ne part sur Internet sans la case *Partager avec SatNOGS DB*.
 
 ### Paquets FSK · GMSK
 
@@ -60,16 +62,12 @@ Le sous-onglet **Paquets** décode les cubesats en FSK ou GMSK de 1200 à 9600 b
 
 <p align="center"><img src="images/pc-telemesure-paquets.png" width="100%" alt="Télémesure, sous-onglet Paquets après un essai : des trames AX.25 à 9600 bit/s (G3RUH) marquées essai, et l'image SSDV reconstituée paquet par paquet"></p>
 
-### Images SSDV
+### SSDV : SSDV en BLU et Images SSDV
 
-Le sous-onglet **Images SSDV** reconstitue les images SSDV (JPEG en paquets de 256 octets, CRC-32 et Reed-Solomon) trouvées dans les trames décodées, au fil des paquets ; les blocs des paquets manquants restent gris.
+Le SSDV a sa page : **[SSDV](SatMe-PC-SSDV-fr)** — d'où viennent les paquets selon le satellite, le poste en USB-D et **Autre fréquence…**, le sous-onglet **SSDV en BLU** (la FSK à deux tons de SO-127, **Capturer les bits**, **Relire** un WAV, **Essai**), les **Images SSDV** complétées sur plusieurs passages, les images SSDV dans l'onglet SSTV, les campagnes SSDV de l'auto-pilote et le 🌐 vers votre site.
 
-- **Sur plusieurs passages** : les satellites renvoient souvent une image, ou sa suite, une orbite ou un jour plus tard. Un paquet de même indicatif et même numéro d'image qu'une image reçue dans les 3 derniers jours, de même taille et qualité, la complète ; le numéro d'image tient sur un octet et revient, donc un numéro de paquet déjà là avec d'autres octets, ou un paquet au-delà de la fin d'une image finie, commence une nouvelle image. Les doublons (les deux lectures des bits, un rejeu, un import) ne sont gardés qu'une fois ; le CRC de chaque paquet est vérifié.
-- Chaque image affiche **N/M paquets, X %** (M estimé, « ≈ », tant que le dernier paquet n'est pas arrivé), **en cours** ou **complète**, une **bande** de ses paquets colorés selon le passage qui les a apportés (foncé : manquant) et la liste des passages (heure, paquets, source). L'image se met à jour en direct pendant le passage.
-- **Gardé sur le disque** : les paquets de chaque image dans `telemesure/ssdv/paquets/<id>.jsonl` (une ligne par paquet, relus au démarrage : une image en cours survit à un redémarrage). Une image complète est écrite en JPEG dans `telemesure/ssdv/` et rejoint la galerie.
-- **⤓ PNG / ⤓ JPEG** exportent une image telle qu'elle est (blocs manquants en gris) ; **Abandonner** oublie une image en cours et ses paquets.
-- **Importer des paquets…** : les paquets d'un passage manqué depuis un fichier — paquets SSDV bruts à la suite, fichier KISS, ou journal de trames de SatMe (`telemesure/paquets/*.jsonl`, avec ses heures). Ils rejoignent les images comme des paquets reçus, en passage à part au nom du fichier. (Les enregistrements I/Q ou WAV rejoués dans le SDR sont traités comme des essais et n'alimentent pas les images.)
-- En démonstration (`--demo`), deux images fictives assemblées sur deux passages : l'une complète, l'autre à quelques paquets près.
+- **SSDV en BLU** : le SSDV de **SO-127 (HADES-SA)**, FSK à deux tons (800 bit/s, 1600 Hz d'écart, ou 200 bit/s, 1125 Hz) décodée depuis le son en USB — la carte son du poste (IC-9700 en USB-D) ou le récepteur SDR.
+- **Images SSDV** : les images reconstituées au fil des paquets, de tous les décodeurs — **Paquets**, **SSDV en BLU**, l'AFSK 1200 d'**IO-86** (par le décodeur APRS de la carte son) et les morceaux de JPEG des satellites **Geoscan** ; complétées sur **plusieurs passages** (même indicatif, même numéro, dans les 3 jours), gardées sur le disque, **⤓ PNG / JPEG**, **Abandonner**, **Importer des paquets…**.
 
 ### BPSK : FUNcube et la balise QO-100
 
@@ -84,7 +82,7 @@ Le sous-onglet **BPSK** décode la télémesure au format FUNcube : AO-73 (FUNcu
 
 ## Phonie → texte
 
-Ce que la station entend en BLU ou en FM — la carte son, le son de la clé SDR, ou celui d'un flux DATV — écrit passage par passage : la BLU de QO-100 d'abord. Une fenêtre **Phonie → texte** dans les onglets **SDR**, **QO-100** et **Carnet** montre chaque passage en bulle : heure, fréquence (la descente de QO-100 quand on y est), langue, texte (plus pâle quand le moteur est moins sûr), et sa traduction si on la demande. Les indicatifs (écrits ou épelés : « Sierra Papa five Alfa Bravo Charlie », « Fox quatre Italie Oscar Zoulou », en anglais, français, allemand, espagnol, italien, polonais), les carrés (« Juliette Novembre un huit ») et les reports (« cinq neuf », « five nine ») sont mis en couleur ; la puce d'un indicatif prépare le contact dans le carnet, avec le carré et le report entendus.
+Ce que la station entend en BLU ou en FM — la carte son, le son de la clé SDR, ou celui d'un flux DATV — écrit passage par passage : la BLU de QO-100 d'abord. Une fenêtre **Phonie → texte** dans les onglets **SDR**, **QO-100** et **Carnet** montre chaque passage en bulle : heure, fréquence (la descente de QO-100 quand on y est), langue, texte (plus pâle quand le moteur est moins sûr), et sa traduction si on la demande. Les indicatifs (écrits ou épelés : « Sierra Papa five Alfa Bravo Charlie », « Fox quatre Italie Oscar Zoulou », en anglais, français, allemand, espagnol, italien, polonais), les locators (« Juliette Novembre un huit ») et les reports (« cinq neuf », « five nine ») sont mis en couleur ; la puce d'un indicatif prépare le contact dans le carnet, avec le locator et le report entendus.
 
 - **Où** : la fenêtre **Phonie → texte** des onglets **SDR**, **QO-100** (décodeur *Phonie*) et **Carnet** : cocher *Phonie → texte* ; la **langue** (*langue trouvée seule*, ou imposée), la **source** (*clé SDR si elle joue, sinon carte son*, *carte son*, *clé SDR*), *Traduire en* et la langue, **⤓** (le texte du jour), **✕** (vider la fenêtre). Le moteur s'installe dans *Réglages › Phonie → texte*.
 - **Coupé par défaut.** Rien n'écoute et rien ne démarre tant que la case de la fenêtre n'est pas cochée.

@@ -1,6 +1,6 @@
 # Installer SatMe-PC sous Linux
 
-*[English version](Install-SatMe-PC) · Ce que fait SatMe-PC : [SatMe-PC](SatMe-PC-fr)*
+*[English version](Install-SatMe-PC) · Sous Windows : [plus bas](#sous-windows--les-données-à-labri) · Ce que fait SatMe-PC : [SatMe-PC](SatMe-PC-fr)*
 
 SatMe-PC, c'est toute la station dans un navigateur. Un seul paquet, `satme-pc.tar`, pour Debian, Ubuntu, Linux Mint, Raspberry Pi OS… Rien à compiler.
 
@@ -116,6 +116,17 @@ Les options viennent du fichier de démarrage (*Réglages › Démarrage*) : pas
 - **Mettre à jour** : relancer `bash installe-satme.sh`, ou les mêmes commandes qu'à l'étape 2 (arrêter SatMe-PC d'abord). Réglages, carnet, journal et enregistrements restent dans `~/.satme`. SatMe-PC dit lui-même qu'une version plus récente est publiée : un badge **⬆ 2026.10.NN** dans le bandeau (voir [Une nouvelle version](SatMe-PC-Prise-en-main#une-nouvelle-version)) ; il ne télécharge ni n'installe rien tout seul.
 - **Désinstaller** : `rm -rf ~/satme` (et `~/.satme` pour effacer aussi vos données).
 
+## Sous Windows : les données à l'abri
+
+Sous Windows, SatMe-PC vient tout en un (Java, ffmpeg, rtl_tcp) : **`satme-pc-windows.msi`**, l'installateur (pour votre compte, sans droits d'administrateur), ou **`satme-pc-windows.zip`**, la même chose sans installation. Les étapes : [Installer SatMe-PC sous Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.fr.md).
+
+- **Installé par le MSI, SatMe-PC garde ses données dans `%APPDATA%\SatMe`** (réglages, carnet, journal, enregistrements, `satme-pc.log`) — **jamais dans le dossier du programme**, que l'installateur remplace à chaque mise à jour.
+- **Une mise à jour n'efface plus rien de vos fichiers** (depuis la 2026.10.34) : l'installateur ne retire que ses propres fichiers. Quitter SatMe-PC (icône près de l'horloge → Quitter), puis installer le nouveau `.msi`.
+- **Avant d'installer la 2026.10.34 par-dessus la 2026.10.33 ou une plus ancienne** : si vous aviez posé un dossier `donnees` dans le dossier du programme, **copiez-le d'abord ailleurs** — l'ancien installateur le vide encore une dernière fois en se retirant.
+- Un dossier `donnees` trouvé dans le dossier du programme est copié au démarrage dans `%APPDATA%\SatMe` (ou `%APPDATA%\SatMe-portable-<date>` si celui-ci sert déjà), vérifié, puis utilisé ; l'original est gardé et une fenêtre dit où sont vos données. *Réglages › Démarrage* refuse un dossier des données placé dans celui du programme.
+- **Le mode portable est celui du ZIP** (une clé USB), pas de l'installateur : voir plus bas.
+- **Désinstaller** : *Paramètres → Applications → SatMe-PC → Désinstaller* ; supprimer aussi `%APPDATA%\SatMe` pour effacer vos données.
+
 ## SatMe-PC portable (sur une clé USB)
 
 Un dossier **`donnees`** à côté du programme, et SatMe-PC y garde **tous ses réglages et fichiers** (carnet, journal, enregistrements, images, options de démarrage) ; **rien n'est écrit ailleurs** sur le PC. Idéal sur une clé USB. Le bandeau de la page affiche alors **Portable** (au survol : le dossier des données).
@@ -126,7 +137,7 @@ Un dossier **`donnees`** à côté du programme, et SatMe-PC y garde **tous ses 
   mkdir /media/$USER/MACLE/satme/donnees
   /media/$USER/MACLE/satme/bin/satme
   ```
-- **Windows** : décompresser `satme-pc-windows.zip` (Java et ffmpeg dedans), créer le dossier `donnees` dans `SatMe-PC`, à côté de `SatMe-PC.exe`, et lancer `SatMe-PC.exe`. Voir [sous Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.fr.md).
+- **Windows** : décompresser `satme-pc-windows.zip` (Java et ffmpeg dedans), créer le dossier `donnees` dans `SatMe-PC`, à côté de `SatMe-PC.exe`, et lancer `SatMe-PC.exe` — le ZIP seulement : installé par le MSI, SatMe-PC garde ses données dans `%APPDATA%\SatMe` (voir [plus haut](#sous-windows--les-données-à-labri)). Voir [sous Windows](https://github.com/f4ioz/SatMe/blob/main/docs/installer-satme-pc-windows.fr.md).
 
 Sans dossier `donnees`, SatMe-PC fait comme d'habitude (`~/.satme`, `%APPDATA%\SatMe`).
 

@@ -16,7 +16,7 @@ Tap a pass on the home screen. The top bar holds:
 
 | Icon | Action |
 |---|---|
-| 📷 | QRV photo: a picture with the satellite, your grid and callsign on it |
+| 📷 | QRV photo: a picture with the satellite, your locator and callsign on it |
 | ★ | follow / unfollow the satellite |
 | 🔒 | lock the screen against stray touches in the field |
 | ● (red) | start recording the pass — see [Audio recording](Audio-recording) |

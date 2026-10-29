@@ -4,7 +4,7 @@
 
 ← [SatMe-PC guide](SatMe-PC) · *October 2026*
 
-The **Ciel** workspace (key **1**): the passes, the followed satellite and its Doppler, recording, the agenda and the automatic mode, SSTV campaigns on auto-pilot, the upcoming activities read online, the awards, the timeline, the skeds and the squares.
+The **Ciel** workspace (key **1**): the passes, the followed satellite and its Doppler, recording, the agenda and the automatic mode, SSTV campaigns on auto-pilot, the upcoming activities read online, the awards, the timeline, the skeds and the locators.
 
 ## Suivi: the passes and the followed satellite
 
@@ -17,7 +17,7 @@ The **Ciel** workspace (key **1**): the passes, the followed satellite and its D
 **In the middle, Satellite suivi** (followed satellite):
 
 - *Suivre un satellite* (follow a satellite: QO-100, AO-7…) then **Suivre**; **☆** makes it a favourite.
-- **The AMSAT box** beside the name: what stations have reported; **Entendu** / **Pas entendu** (heard / not heard) tell amsat.org in one click (your callsign and your square).
+- **The AMSAT box** beside the name: what stations have reported; **Entendu** / **Pas entendu** (heard / not heard) tell amsat.org in one click (your callsign and your locator).
 - Azimuth, elevation, range, radial speed; « AOS dans 8 h 44 »; **Ciel** or **Carte**: the pass on the sky (and the **rotator's plan**, below) or on the map.
 - **● Enregistrer le son** (record the sound: a WAV named after the satellite, `SatMe_RS-44_20261013_203051Z.wav`) and *couper à la fin du passage* (stop at the end of the pass: even started by hand, it stops 30 s after the LOS of the pass it caught).
 - **⚡ Préparer le passage** (prepare the pass; key **P**): for this satellite, the sound source that hears it, its transmitter's decoders (SSTV, APRS, FT8, CW…), the recording armed for AOS. Receive only.
@@ -25,7 +25,8 @@ The **Ciel** workspace (key **1**): the passes, the followed satellite and its D
 
 **On the right, Fréquences (Doppler)**:
 
-- the satellite's **transmitter** (list); **RX** and **TX** corrected for Doppler;
+- the satellite's **transmitter** (list): **every live transmitter** of the satellite (SatNOGS DB), whatever its mode (« SSDV », « GENESIS FSK »…), each with its frequency and the mode the rig takes — slow FSK (under 1200 bit/s), SSDV and SO-127's « GENESIS FSK » put the IC-9700 in **USB-D** (USB in data mode), no longer FM; **RX** and **TX** corrected for Doppler;
+- **Autre fréquence…** (another frequency), at the bottom of the list: a downlink in MHz, an optional uplink (SatMe never transmits by itself) and the rig's mode (USB, USB-D, LSB, LSB-D, FM, FM-D, CW); Doppler-corrected like the others and kept for that satellite, **Oublier** (forget) removes it. The page served to the phone does the same (see [SSDV](SatMe-PC-SSDV#tuning-the-rig-every-transmitter-or--autre-fréquence-));
 - **Calage RX** and **Décalage TX** (RX trim and TX offset: −50, −10, +10, +50 Hz); **Mémoriser** (memorise) keeps these two values for this satellite, **Revenir à la référence** (back to the reference) takes them back;
 - **Doppler en pause** (Doppler paused);
 - for a linear transponder, **Dans le transpondeur** (in the transponder: −5 k … +5 k): where you are in the passband;
@@ -92,12 +93,12 @@ An SSTV event — an ARISS series, a satellite sending its pictures for a few da
 **Creating a campaign** (*Campagne SSTV nouvelle* card):
 
 1. **Nom** (name: « ARISS SSTV Series 34 »), **Satellite** (ISS, UMKA-1…).
-2. The satellite's **Émetteur** (transmitter), or *Fréquence personnalisée…* (custom frequency): the **Fréquence** in MHz (the Doppler is followed), FM or NFM, the width in kHz.
+2. The satellite's **Émetteur** (transmitter), or *Fréquence personnalisée…* (custom frequency): the **Fréquence** in MHz (the Doppler is followed), FM or NFM (USB or USB-D for SSDV), the width in kHz.
 3. **Mode SSTV**: *Auto (l'en-tête VIS le dit)* (the VIS header says it) or a mode.
 4. **Début** and **Fin** (start and end); *horaire à confirmer* (schedule to be confirmed) takes whole days.
 5. **Élévation**: N° at least, *préparer N min avant l'AOS* (prepare N min before AOS) (10° and 2 min by default).
 6. **Rythme** (rhythm: « 36 s on / 2 min off », as a reminder), **Lien** (link: the gallery, nothing is sent), **Notes**.
-7. **Chaîne de réception** (receive chain): a **Profil** from the [Montage](SatMe-PC-Montage#functions-and-profiles), or box by box — **Son** (*Le son du poste (IC-9700 réseau ou carte USB)* (the rig's sound, IC-9700 network or USB card), *Le récepteur SDR*, a sound card, *Ne pas toucher au son* (leave the sound alone)), **Poste (CAT, Doppler)** and *le connecter tout seul* (connect it by itself), **Rotor suit le satellite** (rotator follows the satellite) and *le connecter tout seul*, **Enregistrer le son**, **Parquer le rotor après** (park the rotator afterwards), **Décodeur SSTV prêt** (SSTV decoder ready), **Annonce vocale** (spoken announcement). *Le connecter tout seul*: the rig only over the IC-9700's network link or the Icom's own USB port; the rotator only through rotctld, or the GS-232 controller that was connected just before.
+7. **Chaîne de réception** (receive chain): a **Profil** from the [Montage](SatMe-PC-Montage#functions-and-profiles), or box by box — **Son** (*Le son du poste (IC-9700 réseau ou carte USB)* (the rig's sound, IC-9700 network or USB card), *Le récepteur SDR*, a sound card, *Ne pas toucher au son* (leave the sound alone)), **Poste (CAT, Doppler)** and *le connecter tout seul* (connect it by itself), **Rotor suit le satellite** (rotator follows the satellite) and *le connecter tout seul*, **Enregistrer le son**, **Parquer le rotor après** (park the rotator afterwards), **Décodeur SSTV prêt** (SSTV decoder ready), **Décodeur SSDV en BLU (SO-127)** (ticked by itself for a satellite that sends SSDV this way: see [SSDV](SatMe-PC-SSDV#with-the-auto-pilot-ssdv-campaigns); the pass's report then says how many packets came), **Annonce vocale** (spoken announcement). *Le connecter tout seul*: the rig only over the IC-9700's network link or the Icom's own USB port; the rotator only through rotctld, or the GS-232 controller that was connected just before.
 8. **Enregistrer la campagne** (save the campaign; or **Effacer**, clear the form).
 
 **Importing a flyer**: **🖼 Choisir une image…** (choose a picture: JPEG, PNG, 10 MB at most) or its `https://…` address then **Lire** (read): the flyer is read on this PC by **tesseract** (`sudo apt install tesseract-ocr`); frequency, mode, dates, satellite, rhythm and link fill the form, **to be checked** before saving (*Texte lu sur l'affiche*, text read on the flyer, shows what was read).
@@ -130,20 +131,20 @@ What the satellites are going to transmit and SatMe decodes, from public sources
 
 **Where**: Ciel › **Agenda** › **Diplômes** sub-tab. The awards the station can claim — each session's ARISS SSTV award, the certificates announced by AMSAT, AMSAT-UK and AMSAT-F, the standing awards (VUCC, DXCC, WAS satellite, AMSAT…) — and where it stands for each, from the SSTV gallery and the log. SatMe prepares the request; **nothing is ever sent**. All on its own page: [Awards](SatMe-PC-Awards).
 
-## Frise, Sked and Carrés
+## Frise, Sked and Locators
 
 - **Frise** (timeline; Ciel › Frise): the passes of the ★ favourites, of the followed satellite and of the agenda on a timeline of **6 h, 12 h, 24 h or 48 h**; 🤖 the auto-pilot's passes; a click follows the satellite.
-- **Sked** (Ciel › Sked): *Son carré* (their square: IN80, FN31…), the **satellite**, *Il voit au-dessus de N°* (they see above N°), **Chercher** (search): the windows within 48 h when you both see the satellite (one minute at least), with the maximum elevation on each side. **▶** replays a window on the map or the globe and both skies (⏸, the slider), **Vidéo** makes it into an MP4 (see [Sked](#sked-a-common-window-on-the-map-or-the-globe)) to send to the other station. *Réglages › Services en ligne › Skeds annoncés (hams.at)* also shows the skeds announced on hams.at.
-- **Carrés** (squares; Ciel › Carrés): the squares worked on a map (drag, wheel; double-click: reframe), the filterable list (square, QSOs, km, stations).
+- **Sked** (Ciel › Sked): *Son locator* (their locator: IN80, FN31…), the **satellite**, *Il voit au-dessus de N°* (they see above N°), **Chercher** (search): the windows within 48 h when you both see the satellite (one minute at least), with the maximum elevation on each side. **▶** replays a window on the map or the globe and both skies (⏸, the slider), **Vidéo** makes it into an MP4 (see [Sked](#sked-a-common-window-on-the-map-or-the-globe)) to send to the other station. *Réglages › Services en ligne › Skeds annoncés (hams.at)* also shows the skeds announced on hams.at.
+- **Locators** (Ciel › Locators): the locators worked on a map (drag, wheel; double-click: reframe), the filterable list (locator, QSOs, km, stations), the count of locators and of 2-letter locators (fields).
 
 <p align="center">
 <img src="images/pc-sked.webp" width="49%" alt="Sked: the common windows with another station, replayed on the map">
-<img src="images/pc-carres.webp" width="49%" alt="Squares worked, on the map">
+<img src="images/pc-carres.webp" width="49%" alt="Locators worked, on the map">
 </p>
 
 ## Sked: a common window, on the map or the globe
 
-**Where**: Ciel › **Sked**. The other station's square (IN80, FN31…), the satellite, the elevation above which it sees it, **Chercher** (search): the windows of the next 48 h when you both see the satellite (one minute at least), with the highest elevation on each side. **▶** replays one, with both skies (*Moi*, *Lui*); the slider and ⏸ drive it.
+**Where**: Ciel › **Sked**. The other station's locator (IN80, FN31…), the satellite, the elevation above which it sees it, **Chercher** (search): the windows of the next 48 h when you both see the satellite (one minute at least), with the highest elevation on each side. **▶** replays one, with both skies (*Moi*, *Lui*); the slider and ⏸ drive it.
 
 - **Carte** or **Globe**: the window replayed on the map (the default) or on the [Orbites](SatMe-PC-Orbits) tab's globe — both stations named, the satellite's track with the part you both see in green, its footprint. Drag to turn, wheel to zoom, double-click to frame it again. The choice is kept.
 - **Réglages du globe** (globe settings): the look (the Orbites tab's six), the camera (*les deux stations* — both stations, *poursuite du satellite* — chase, *depuis ma station* — from my station, *vue du satellite*: the Earth seen straight below the satellite — see [Seen from the satellite](SatMe-PC-Orbits#seen-from-the-satellite)), details, cities and their names, landmarks (their size and families) and **Traces**.

@@ -22,6 +22,10 @@ Recevoir la SSTV (ISS, cubesats, QO-100), ranger les images par diapo, les noter
 
 L'image en direct est dessinée à sa vraie taille dès la première ligne (les lignes à venir sombres, celle qui arrive marquée). Chaque image est gardée dès un huitième de ses lignes, **avec son propre son** (`sstv/<nom>.png`, `.meta` et `.wav`) : elle pourra être redécodée ou corrigée plus tard. Le décodeur en direct ne se piège plus sur une durée de ligne fausse après un moment bruité ou un saut du son. La SSTV de l'ISS est sur **437,550 MHz FM en Robot 36** depuis les séries de 2026.
 
+### Le satellite suivi, dans un encart
+
+À côté de l'image en direct (au-dessus des sous-onglets ; dessous sur un téléphone), un encart rappelle **le satellite suivi** : son nom, le 🤖 quand une campagne de l'auto-pilote prend le passage, le mode SSTV et la fréquence de la descente quand on les connaît, la réception corrigée du Doppler ; le **ciel** du passage comme dans Suivi (l'arc, AOS, LOS, le point le plus haut, le satellite maintenant), un petit **globe** (trace au sol, empreinte, la station) ; **AOS, TCA, LOS** en heure locale et UTC, élévation max, azimut et élévation maintenant, distance, temps restant — ou le prochain passage. **▾** le replie, **✕** le masque (le remettre : *SSTV › Réglages › Affichage*), gardés par navigateur. Sans satellite suivi : « Aucun satellite suivi » et un lien pour en choisir un.
+
 ### La qualité de réception, en direct
 
 Sous l'image en direct, pendant la réception (mesurée sur le son, sans rien changer à l'image décodée) :
@@ -35,7 +39,7 @@ Sous l'image en direct, pendant la réception (mesurée sur le son, sans rien ch
 
 ## Les images
 
-**Où** : SSTV › **Images**. Deux listes en tête : le **satellite** (*tous les satellites*, ou un seul) et la **vue** : *par diapo* (d'origine) ou *par réception* (toutes les images, la plus récente d'abord). **Planche SSTV ›** mène à la [planche](SatMe-PC-Planche).
+**Où** : SSTV › **Images**. Deux listes en tête : le **satellite** (*tous les satellites*, ou un seul) et la **vue** : *par diapo* (d'origine) ou *par réception* (toutes les images, la plus récente d'abord). **Planche SSTV ›** mène à la [planche](SatMe-PC-Planche). Les **images SSDV** des trois derniers jours y sont aussi, en cours ou complètes, avec leurs paquets reçus et manquants et les passages qui les ont apportées (voir [SSDV](SatMe-PC-SSDV-fr)).
 
 ### Par diapo : groupes, notes, badges
 
@@ -43,11 +47,12 @@ Une série ARISS envoie ses 12 diapos en boucle pendant des jours : une semaine 
 
 - **Un groupe par diapo** : « Diapo 7/12 (lue) · ISS · 5 réceptions · meilleure ★★★★☆ 87 », la meilleure copie en tête ; un clic sur l'en-tête déplie le groupe (« ▸ voir les 5 » / « ▾ replier »). Les groupes de la série en cours d'abord, dans l'ordre des diapos ; les groupes sans numéro (« Diapo ? ») après. Les images sont comparées en petit, ciel sombre commun laissé de côté, avec n'importe quel décalage vertical (une image commencée en retard est le bas de la diapo) : les copies d'une même diapo se retrouvent ensemble.
 - **La note de 0 à 100** sur chaque vignette (pastille en haut à gauche ; jaune à partir de 70, orange de 40 à 69, rose sous 40) : 100, moins la part de lignes manquantes, moins 1,1 × la part de lignes abîmées (moucheté d'un FM faible, bandes vertes, traînées), moins 4 par glissement de synchro (20 au plus). Le survol détaille : « Note 87/100 · 2 % manquant · 5 % de lignes abîmées · lue 7/12 ».
-- **Le badge de la diapo** (en haut à droite, aussi sur la planche et dans la visionneuse) : **« 2/12 »** lu au bas de la diapo (les « SLIDE n/12 » des diapos ARISS, comparés aux chiffres vus — pas d'OCR) ; **« 2/12✎ »** donné à la main (trait ambre) ; **« ≈2/12 »** estimé d'après l'horaire de la série (gris, penché).
+- **Le badge de la diapo** (en haut à droite, aussi sur la planche et dans la visionneuse) : **« 2/12 »** lu au bas de la diapo (les « SLIDE n/12 » des diapos ARISS, comparés aux chiffres vus — pas d'OCR ; chaque série a sa façon : **série 34** blanc et gras, **série 33** jaune et fin, souvent coupé par le bas de l'image ou remonté au milieu quand l'image a commencé en retard — 31 images sur 34 numérotées pour les 3 et 4 octobre 2026, une copie illisible prenant le numéro des autres copies de sa diapo) ; **« 2/12✎ »** donné à la main (trait ambre) ; **« ≈2/12 »** estimé d'après l'horaire de la série (gris, penché).
+- **Le numéro de série** (« СЕРИЯ 33 ») est lu aussi : une image d'une autre série n'est plus comptée dans l'événement d'une série (« ARISS SSTV Series 34 »).
 - **✨** sur une vignette : une version corrigée existe (à part).
 - **⧉ Fusionner** dans l'en-tête d'un groupe de 2 copies ou plus ; une fois faite, « ⧉ fusion 96 » l'ouvre.
 
-**⟳ Relancer l'analyse** mesure à nouveau chaque image, relit les numéros et refait les groupes ; les numéros et groupes donnés à la main restent. **Maj + clic** sur ce bouton les oublie aussi (après confirmation). Le tri se met à jour seul (« tri : N images à mesurer… »).
+**⟳ Relancer l'analyse** mesure à nouveau chaque image, relit les numéros et refait les groupes ; les numéros et groupes donnés à la main restent. **Maj + clic** sur ce bouton les oublie aussi (après confirmation). Le tri se met à jour seul (« tri : N images à mesurer… »). Sur la page [Planche](SatMe-PC-Planche), on choisit à côté du bouton : **seulement les images de l'événement** de la planche (d'origine quand elle en a un) ou **toutes les images**.
 
 ### La carte « Diapos de la série »
 

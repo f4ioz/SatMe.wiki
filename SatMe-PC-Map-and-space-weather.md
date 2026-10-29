@@ -8,9 +8,9 @@ The shared map, without Internet; ADS-B (1090 MHz) and aircraft scatter; AIS (16
 
 ## The map
 
-**Where**: **Ciel** workspace › **Carte**. The layers are ticked at the top: *Satellites*, *APRS*, *Sondes*, *Avions (ADS-B)* (aircraft), *Navires (AIS)* (ships), *Stations DATV*, *Carrés contactés* (worked squares), *Ma station* (my station), *Jour et nuit* (day and night), *Aurore prévue* (forecast aurora), *Diffusion par avions* (aircraft scatter); **Cercles** (rings; 100 to 1000 km); *Fond OpenStreetMap (Internet)* (OpenStreetMap background). Drag, wheel; a click on an object gives its details.
+**Where**: **Ciel** workspace › **Carte**. The layers are ticked at the top: *Satellites*, *APRS*, *Sondes*, *Avions (ADS-B)* (aircraft), *Navires (AIS)* (ships), *Stations DATV*, *Locators contactés* (worked locators), *Ma station* (my station), *Jour et nuit* (day and night), *Aurore prévue* (forecast aurora), *Diffusion par avions* (aircraft scatter); **Cercles** (rings; 100 to 1000 km); *Fond OpenStreetMap (Internet)* (OpenStreetMap background). Drag, wheel; a click on an object gives its details.
 
-The shared map, **without Internet** (SatMe's own coastlines). Layers: satellites (footprint, ground track), APRS, the followed sonde, aircraft, ships, DATV stations whose locator is known, worked squares, your station, day and night, the forecast aurora, aircraft scatter, range rings. *Fond OpenStreetMap* (unticked by default): tiles loaded by the browser, nothing goes through SatMe-PC.
+The shared map, **without Internet** (SatMe's own coastlines). Layers: satellites (footprint, ground track), APRS, the followed sonde, aircraft, ships, DATV stations whose locator is known, worked locators, your station, day and night, the forecast aurora, aircraft scatter, range rings. *Fond OpenStreetMap* (unticked by default): tiles loaded by the browser, nothing goes through SatMe-PC.
 
 <p align="center"><img src="images/pc-carte.png" width="100%" alt="The shared map: aircraft around the station, the scatter path towards JO22, the forecast aurora oval in the north, 500 km rings"></p>
 

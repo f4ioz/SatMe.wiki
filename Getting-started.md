@@ -19,7 +19,7 @@ Open **Settings** (gear icon, top right) › **Station / QTH**.
    - **Manual (Maidenhead locator)**: type your locator (4 or 6 characters, e.g. `JN18FT`), search for a city, or tap a point on the map.
 2. Type your **Callsign**. It is used by the logbook, ADIF export, QRV photo and the APRS frames you send — never sent anywhere by itself.
 
-Your locator is always shown under the app title; tap it to open the [grid square page](Grid-squares-and-skeds).
+Your locator is always shown under the app title; tap it to open the [locator page](Grid-squares-and-skeds).
 
 ## 2. Choose your satellites
 
