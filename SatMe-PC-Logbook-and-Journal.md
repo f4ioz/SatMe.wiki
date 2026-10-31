@@ -46,8 +46,21 @@ Three views on the right: **Station en direct** (station live), **Contacts**, **
 ### Exporting, uploading, importing
 
 - **Exporter en ADIF** (export as ADIF: `carnet.adi`); **Déposer au carnet en ligne** (upload to the online log: the contacts not uploaded yet).
+- **Contrôle ADIF** (ADIF check, under *Exporter en ADIF*): the number of **blocking** issues — what LoTW, eQSL or Wavelog would refuse: no uplink frequency (so no BAND), out-of-band frequency, missing or unknown mode, forbidden characters in the callsign — and **warnings** — unusual callsign, malformed locator (left out of the export), grid line in the locator field ("JN06,JN16", fixed at export as `MY_VUCC_GRIDS`), satellite missing from the LoTW list SatMe knows (with the expected name: ARISS for the ISS), accents in the name, QTH or note, duplicate within 2 min, date in the future, contact without callsign (not exported). Unfold the list; **a click on a line opens the contact** to fix it.
+- The export follows the ADIF 3.1.4 enumeration: FT8 as `MODE=FT8`, FT4 and JS8 as MFSK, PSK31 as PSK, FreeDV / C4FM / D-STAR / DMR as DIGITALVOICE; the callsign in capitals.
 - **The online log** (Wavelog / Cloudlog) is set in *Réglages › Services en ligne*: the address, the API key, **Lire les profils** (read the profiles: the station profile for the place you operate from, chosen or **created**), and *Envoyer chaque nouveau contact au carnet en ligne* (send each new contact to the online log) after a delay of your choice (30 s to 30 min), time to correct it or hold it back (⏸).
 - **Importer** (import; folded under the log): **Depuis le carnet en ligne (Wavelog)…** (from the online log: tick the profiles, *Importer les contacts satellite*) or **an ADIF file** (Wavelog export, LoTW…); *ces contacts sont déjà dans le carnet en ligne* (these contacts are already in the online log) avoids uploading them again. Satellite contacts missing from the log come in with the satellite's position at their time; their passes are rebuilt in the Journal.
+
+### QSLs received (LoTW, eQSL, paper)
+
+The **QSL reçues** card reads from Wavelog / Cloudlog, **read only** with the key already set, each satellite contact's confirmation state: LoTW, eQSL, paper card.
+
+- **Relever les QSL** (read the QSLs): the contacts new since last time, and the whole log once a day; **tout relire** (read everything again): at once — a confirmation arrives on an *old* contact.
+- The summary: confirmed and waiting, per service; the contacts not (yet) found in Wavelog.
+- In **Contacts**, under the callsign: "LoTW ✓", "eQSL …" (sent, waiting), "papier ✓" (paper). The **en attente seulement** box (waiting only) filters the list.
+- Each contact finds its own: same callsign (without /P or prefix), same satellite, within 5 minutes.
+- **Wavelog only learns of a confirmation after its own LoTW / eQSL sync**: run it (or wait for its scheduled task) before reading here.
+- SatMe-PC logs into neither LoTW nor eQSL: it would be possible (LoTW `lotwreport.adi`, eQSL `DownloadInBox`), but it would have to keep those passwords. Wavelog has them already.
 
 ## SatMe on the phone
 

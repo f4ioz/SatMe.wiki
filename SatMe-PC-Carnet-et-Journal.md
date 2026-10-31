@@ -46,8 +46,21 @@ Trois vues à droite : **Station en direct**, **Contacts**, **🏆 Records**.
 ### Exporter, déposer, importer
 
 - **Exporter en ADIF** (`carnet.adi`) ; **Déposer au carnet en ligne** (les contacts pas encore déposés).
+- **Contrôle ADIF** (sous *Exporter en ADIF*) : le nombre de **bloquants** — ce que LoTW, eQSL ou Wavelog refuseraient : pas de fréquence montante (donc pas de BAND), fréquence hors bande, mode absent ou inconnu, caractères interdits dans l'indicatif — et d'**avertissements** — indicatif inhabituel, locator mal formé (omis à l'export), ligne de locators dans le champ locator (« JN06,JN16 », corrigée à l'export en `MY_VUCC_GRIDS`), satellite absent de la liste LoTW connue de SatMe (avec le nom attendu : ARISS pour l'ISS), accents dans le nom, le QTH ou la note, doublon à moins de 2 min, date dans le futur, contact sans indicatif (non exporté). Dépliez la liste ; **un clic sur une ligne ouvre le contact** pour le corriger.
+- L'export suit l'énumération ADIF 3.1.4 : FT8 en `MODE=FT8`, FT4 et JS8 en MFSK, PSK31 en PSK, FreeDV / C4FM / D-STAR / DMR en DIGITALVOICE ; l'indicatif en capitales.
 - **Le carnet en ligne** (Wavelog / Cloudlog) se règle dans *Réglages › Services en ligne* : l'adresse, la clé d'API, **Lire les profils** (le profil de station de l'endroit d'où l'on trafique, choisi ou **créé**), et *Envoyer chaque nouveau contact au carnet en ligne* après un délai au choix (30 s à 30 min), le temps de le corriger ou de le retenir (⏸).
 - **Importer** (repli sous le carnet) : **Depuis le carnet en ligne (Wavelog)…** (cocher les profils, *Importer les contacts satellite*) ou **un fichier ADIF** (export Wavelog, LoTW…) ; *ces contacts sont déjà dans le carnet en ligne* évite de les y redéposer. Les contacts satellite absents du carnet y entrent avec la position du satellite à leur heure ; leurs passages sont reconstitués dans le Journal.
+
+### QSL reçues (LoTW, eQSL, papier)
+
+La carte **QSL reçues** lit dans Wavelog / Cloudlog, **en lecture seule** avec la clé déjà réglée, l'état de confirmation de chaque contact satellite : LoTW, eQSL, carte papier.
+
+- **Relever les QSL** : les contacts nouveaux depuis la dernière fois, et tout le carnet une fois par jour ; **tout relire** : tout de suite — une confirmation arrive sur un *ancien* contact.
+- Le résumé : confirmés et en attente, par service ; les contacts pas (encore) retrouvés dans Wavelog.
+- Dans **Contacts**, sous l'indicatif : « LoTW ✓ », « eQSL … » (envoyé, en attente), « papier ✓ ». La case **en attente seulement** filtre la liste.
+- Chaque contact retrouve le sien : même indicatif (sans /P ni préfixe), même satellite, à 5 minutes près.
+- **Wavelog n'apprend une confirmation qu'après sa propre synchronisation LoTW / eQSL** : lancez-la (ou attendez sa tâche planifiée) avant de relever.
+- SatMe-PC ne se connecte ni à LoTW ni à eQSL : ce serait possible (LoTW `lotwreport.adi`, eQSL `DownloadInBox`), mais il faudrait qu'il garde ces mots de passe. Wavelog les a déjà.
 
 ## SatMe sur le téléphone
 
