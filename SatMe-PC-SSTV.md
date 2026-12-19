@@ -107,7 +107,7 @@ A measurement, not a ranking: **one station** (F4IOZ, JN18), **one mode** (Robot
 | SatMe, live (pictures kept on 23–24/10) | 82.8 | 13.2 |
 | SatMe, live, new decoder | 84.4 | 12.2 |
 | SatMe, live + decoded again at the end (best version kept) | **90.2** | **10.1** |
-| OscarWatch 1.1.4 (40 pictures found out of 42) | 79.2 | 15.0 |
+| Another decoder (40 pictures found out of 42) | 79.2 | 15.0 |
 | QSSTV 9.5.8 (39 out of 42) | 85.5 | 17.0 |
 
 On strong signals (≥ 23 dB, 30 pictures) all are within a few points (92.5 to 96.4); the gap comes from the weak pictures. The mark is SatMe's own: it counts what SatMe can measure (missing or damaged lines, slips) and may favour it; the distance does not depend on any decoder. Other stations, other modes and other settings of the other programs may give something else.

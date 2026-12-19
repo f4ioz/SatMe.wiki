@@ -107,7 +107,7 @@ Une mesure, pas un classement : **une seule station** (F4IOZ, JN18), **un seul m
 | SatMe, en direct (images gardées les 23–24/10) | 82,8 | 13,2 |
 | SatMe, en direct, nouveau décodeur | 84,4 | 12,2 |
 | SatMe, en direct + re-décodage à la fin (meilleure version gardée) | **90,2** | **10,1** |
-| OscarWatch 1.1.4 (40 images trouvées sur 42) | 79,2 | 15,0 |
+| Un autre décodeur (40 images trouvées sur 42) | 79,2 | 15,0 |
 | QSSTV 9.5.8 (39 sur 42) | 85,5 | 17,0 |
 
 Sur les signaux forts (≥ 23 dB, 30 images), tous se tiennent à quelques points (92,5 à 96,4) ; l'écart vient des images faibles. La note est celle de SatMe : elle compte ce que SatMe sait mesurer (lignes manquantes ou abîmées, glissements) et peut l'avantager ; la distance, elle, ne dépend d'aucun décodeur. D'autres stations, d'autres modes et d'autres réglages des autres logiciels peuvent donner autre chose.
